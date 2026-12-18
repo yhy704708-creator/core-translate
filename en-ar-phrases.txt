@@ -1,0 +1,15 @@
+in a local cache|في ذاكرة تخزين مؤقت محلية
+frequently requested data|البيانات المطلوبة بكثرة
+the application should store|يجب أن يخزن التطبيق
+the previous cached result|النتيجة السابقة المخزنة مؤقتاً
+the user's experience|تجربة المستخدم
+without interrupting|دون مقاطعة
+fallback matrix|المصفوفة الاحتياطية
+primary matrix|المصفوفة الأساسية
+the provider|مزود الخدمة
+proxy fails|فشل البروكسي
+local cache|ذاكرة التخزين المؤقت المحلية
+cache provider|مزود التخزين المؤقت
+service provider|مزود الخدمة
+backup services|الخدمات الاحتياطية
+temporarily return|يرجع مؤقتاً

@@ -1,0 +1,233 @@
+بروكسي|proxy
+البروكسي|the proxy
+بروكسيات|proxies
+البروكسيات|the proxies
+مصفوفة|matrix
+المصفوفة|the matrix
+مصفوفات|matrices
+المصفوفات|the matrices
+مصفوفة اساسية|primary matrix
+المصفوفة الاساسية|the primary matrix
+مصفوفة احتياطية|fallback matrix
+المصفوفة الاحتياطية|the fallback matrix
+مصفوفة احتياطيه|fallback matrix
+احتياطي|fallback;backup
+احتياطيه|fallback;backup
+الاحتياطي|the fallback
+الاحتياطيه|the fallback
+اساسي|primary;basic
+الاساسي|the primary
+اساسية|primary;basic
+الاساسية|the primary
+مرحله|stage
+المرحله|the stage
+مراحل|stages
+المراحل|the stages
+مرحله اولي|first stage
+المرحله الاولي|the first stage
+مرحله تانيه|second stage
+المرحله التانيه|the second stage
+مرحله اخيره|final stage
+المرحله الاخيره|the final stage
+ترتيب|order;arrangement
+الترتيب|the order
+ترتيب المراحل|stage order
+تسلسل|sequence
+التسلسل|the sequence
+تسلسل احتياطي|fallback sequence
+فشل|failure;failed
+الفشل|the failure
+يفشل|fails
+فشلت|failed
+اعاده المحاوله|retry
+اعادة المحاولة|retry
+اعاده|retry;repeat
+محاوله|attempt
+المحاوله|the attempt
+محاولات|attempts
+حاول|try
+يحاول|tries
+هيحاول|will try
+تحويل|redirect;conversion
+التحويل|the redirect
+تحويل الطلب|request redirect
+طلب|request
+الطلب|the request
+طلبات|requests
+استجابه|response
+الاستجابه|the response
+رد|response;reply
+خطا|error
+الخطا|the error
+اخطاء|errors
+كود الخطا|error code
+حاله|case;status
+الحاله|the status
+حالات|cases
+شرط|condition
+الشروط|the conditions
+شرط اساسي|a primary condition
+تشغيل|running;operation
+التشغيل|the operation
+ظروف التشغيل|operating conditions
+سجل|log;record
+السجل|the log
+لوج|log
+اللوج|the log
+تسجيل|logging;registration
+يسجل|logs;records
+سجل المحاولات|attempt log
+اتصال|connection
+الاتصال|the connection
+فحص الاتصال|connection check
+فحص|check
+الفحص|the check
+فحص|inspect;check
+مهله|timeout
+المده|the duration
+اعاده الارسال|resend
+خدمه|service
+الخدمه|the service
+خدمات|services
+الخدمات|the services
+بنيه|structure
+البنيه|the structure
+هندسه|architecture
+الهندسه|the architecture
+هندسه معماريه|system architecture
+نظام|system
+النظام|the system
+انظمه|systems
+مسار|path;pipeline
+المسار|the pipeline
+مسارات|pipelines
+خط انتاج|pipeline
+سلسله|chain
+السلسله|the chain
+سبب|reason
+السبب|the reason
+نتيجه|result
+بالتالي|therefore
+لذلك|therefore
+ولذلك|and therefore
+بسبب|because of
+نتيجه لـ|as a result of
+في حاله|in case of
+لو|if
+اذا|if
+في حالة فشل|in case of failure
+غير كده|otherwise
+والا|otherwise
+بعد ما|after
+قبل ما|before
+بعد فشل|after a failure
+قبل الاعلان|before declaring
+يعلن|declares
+اعلان|declaration
+تلقائيا|automatically
+تلقائي|automatic
+يدويا|manually
+افتراضي|default
+الافتراضي|the default
+قيمه|value
+القيمه|the value
+قيم|values
+اعداد|configuration;setup
+الاعداد|the configuration
+تكوين|configuration
+المتغير|the variable
+متغيرات|variables
+مسار بديل|alternative path
+بديل|alternative
+البديل|the alternative
+بدائل|alternatives
+نسخه|version
+النسخه|the version
+اصدار|release
+الاصدار|the release
+رقم الاصدار|version number
+واجهه|interface
+الواجهه|the interface
+تصميم|design
+التصميم|the design
+تعليمات التصميم|design instructions
+الوان|colors
+الالوان|the colors
+ايقونات|icons
+الايقونات|the icons
+ماتغيرش|do not change
+ماتغيروش|do not change them
+ماتعملش|do not do
+متحركش|do not move
+متمسحش|do not delete
+ماتنساش|do not forget
+ماتنساش|don't forget
+خلي بالك|be careful
+ركّز|focus
+حافظ على|keep
+حافظ|keep
+التزم|stick to
+بنفس|with the same
+نفس|same
+بالظبط|exactly
+زي ما هي|as they are
+زي ما هو|as it is
+من غير|without
+بدون|without
+كمان|also
+اضافه|addition
+بالاضافه|in addition
+وخصوصا|especially
+خصوصا|especially
+اهم|most important
+الاهم|the most important
+مهم جدا|very important
+اولا|firstly
+ثانيا|secondly
+ثالثا|thirdly
+اخيرا|finally
+في الاخر|finally
+في الاول|at first
+للبروكسي|to the proxy
+بالبروكسي|with the proxy
+والبروكسي|and the proxy
+بروكسى|proxy
+البروكسى|the proxy
+والبروكسيات|and the proxies
+تحافظ|keep
+تحافظ على|keep
+احافظ|keep
+عايزك|i want you to
+عايزك تعمل|i want you to make
+تعمل|to make;make
+هتعمل|you will make
+في الاخر|finally
+وفي الاخر|and finally
+يسجل|logs
+يسجل المحاوله|logs the attempt
+الاساسي|the primary
+الاساسى|the primary
+اساسى|primary
+بعدين يحاول|then it tries
+يروح|goes
+يروح للبروكسي|goes to the proxy
+يرجع|returns
+لو رجع|if it returns
+ماتغيرش الالوان|do not change the colors
+نفس الالوان|the same colors
+نفس الاصدار|the same version
+نفس الايقونات|the same icons
+بعد ما تخلص|after you finish
+ابعتلي|send me
+المصادر|the sources
+الأساسي|the primary
+أساسي|primary
+أساسية|primary
+الأساسية|the primary
+الأساسى|the primary
+المصفوفة الأساسية|the primary matrix
+المصفوفة الاحتياطية|the fallback matrix
+مصفوفة أساسية|primary matrix
+مصفوفة احتياطية|fallback matrix
+البروكسي الأساسي|the primary proxy
+البروكسي الاحتياطي|the fallback proxy

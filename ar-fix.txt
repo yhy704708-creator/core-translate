@@ -1,0 +1,119 @@
+البيت|the house
+بيت|house
+الطاولة|the table
+طاولة|table
+عين|eye
+العين|the eye
+الحسود|the envious
+حالك|your health
+حال|condition;health
+صديقي|my friend
+أعطني|give me
+اعطني|give me
+أعطى|gave
+يعرف|knows
+أعرف|know
+يفعل|does
+يفعلون|they do
+ماذا|what
+هو|he
+هي|she
+أنا|I
+نحن|we
+هم|they
+أنت|you
+المدرسة|the school
+مدرسة|school
+أمس|yesterday
+السوق|the market
+سوق|market
+خبزا|bread
+خبز|bread
+اشتريت|I bought
+أشتري|buy
+أتعلم|learn
+تعلم|learn
+اللغة|the language
+لغة|language
+الإنجليزية|English
+الانجليزية|English
+أريد|I want
+أرید|I want
+كبير|big
+صغيرة|small
+الغرفة|the room
+غرفة|room
+ولكن|but
+لم|didn't
+لا|doesn't
+لن|won't
+ما|didn't
+ليس|is not
+ذاهب|going
+ذاهبة|going
+ذهبت|I went
+ذهب|went
+رحت|I went
+جيت|I came
+قلت|I said
+شفت|I saw
+عرفت|I knew
+فهمت|I understood
+خلصت|I finished
+عملت|I made
+كتبت|I wrote
+قرأت|I read
+أكلت|I ate
+شربت|I drank
+لعبت|I played
+درست|I studied
+سافرت|I traveled
+وصلت|I arrived
+رجعت|I came back
+بدأت|I started
+انتهيت|I finished
+حاولت|I tried
+سألت|I asked
+رديت|I answered
+يا صديقي|my friend
+اللغة الإنجليزية|the English language
+اللغة الانجليزية|the English language
+عين الحسود فيها عذاب|the envious eye brings torment
+عين الحسود|the envious eye
+واشتريت|and I bought
+اشتريت خبزا|I bought bread
+ماذا يفعل|what he does
+لا يعرف|doesn't know
+لا يعرف ماذا يفعل|doesn't know what to do
+كيف حالك|how are you
+كيف حالك يا صديقي|how are you my friend
+أنا ذاهب|I am going
+ذاهب إلى|going to
+وزارة التربية والتعليم|the Ministry of Education
+التربية والتعليم|education
+وزارة|ministry
+التربية|education
+التعليم|education
+المناهج الدراسية|the school curricula
+المناهج|the curricula
+الدراسية|academic
+ستوفر|will provide
+توفر|provides
+الأشهر القادمة|the coming months
+الأشهر|the months
+القادمة|coming
+للمعلمين|for teachers
+المعلمين|teachers
+المعلمون|teachers
+وأوضح|and explained
+أوضح|explained
+وأضاف|and added
+أضاف|added
+وأشار|and pointed out
+وأكد|and confirmed
+وشدد|and stressed
+ونفى|and denied
+وأعلن|and announced
+وقال|and said
+ذكر|mentioned
+أفاد|reported

@@ -1,0 +1,192 @@
+طبقة|layer
+الطبقة|the layer
+طبقات|layers
+موزعة|distributed
+موزع|distributed
+المسؤوليات|responsibilities
+مسؤولية|responsibility
+استقبال|receiving
+الطلبات|requests
+توجيهها|routing them
+توجيه|routing
+المناسبة|appropriate
+الاحتفاظ|keeping
+بسجل|with a log
+محاولة|attempt
+فاشلة|failed
+مسؤولة|responsible
+تنفيذ|execution
+المنطق|the logic
+منطق|logic
+قواعد العمل|business rules
+تحكم|govern
+عملية|operation
+التخزين|storage
+تُحفظ|are stored
+البيانات|the data
+قاعدة بيانات|database
+مركزية|central
+تُنسخ|are copied
+احتياطيا|as a backup
+احتياطيًا|as a backup
+يتحول|switches
+تلقائيا|automatically
+تلقائيًا|automatically
+المصفوفة|the matrix
+الاحتياطية|the fallback
+يعلن|declares
+النهائي|final
+التسلسل|the sequence
+ضروري|necessary
+يمنع|prevents
+تعطل|downtime
+بالكامل|completely
+يضمن|ensures
+استمرار|continuity
+أسوأ|worst
+الظروف|conditions
+واضحا|clear
+واضحًا|clear
+تُسجّل|are logged
+وقتها|its time
+فشلها|its failure
+الأداء|performance
+تقليل|reducing
+الخادم|the server
+يقلل|reduces
+التكلفة|the cost
+يسرّع|speeds up
+الاستجابة|the response
+التخزين المؤقت|caching
+نسخة|a copy
+محلية|local
+الأكثر|the most
+استخداما|used
+حدود|limits
+غير صحيحة|incorrect
+تُحدّث|are updated
+بانتظام|regularly
+سياسة|policy
+صارمة|strict
+نراقب|we monitor
+تعارض|conflict
+النسخ|the copies
+الأمان|security
+عنصر|element
+أساسي|essential
+التصميم|the design
+تشفير|encryption
+الاتصالات|communications
+التحقق|verification
+هوية|identity
+تقييد|restricting
+الصلاحيات|permissions
+بحسب|according to
+الدور|the role
+يكفي|is enough
+كلمة مرور|password
+قوية|strong
+مراقبة|monitoring
+المشبوهة|suspicious
+تنبيه|alerting
+الفريق|the team
+نشاط|activity
+طبيعي|normal
+التجربة|experience
+أثبتت|proved
+الاختراقات|breaches
+تحدث|happen
+إعدادات|settings
+خاطئة|wrong
+ثغرات|vulnerabilities
+معقدة|complex
+عجوز|old man
+الرجل العجوز|the old man
+مقعده|his seat
+الخشبي|wooden
+تأخرت|was late
+يتذكر|remembers
+أيامه|his days
+القرية|the village
+ترابية|dirt
+يعرفون|know
+بعضهم|each other
+بالاسم|by name
+تغيّر|changed
+بقي|stayed
+يحرس|guards
+ذكرياته|his memories
+يرفض|refuses
+يبيع|sell
+أرضه|his land
+بصوت|in a voice
+هادئ|calm
+الدنيا|the world
+غرور|vanity
+تنسى|forgets
+بسرعة|quickly
+أضاف|added
+سقاها|watered it
+سألته|I asked him
+أولاده|his children
+فصمت|he was silent
+قليلا|a little
+قليلًا|a little
+سافروا|traveled
+جميعا|all
+جميعًا|all
+ألومهم|blame them
+صعبة|hard
+هنا|here
+ينتظر|waits
+رسالة|message
+مكالمة|call
+يذكره|reminds him
+يتذكرونه|remember him
+أشرقت|rose
+الشمس|the sun
+قام|stood
+ببطء|slowly
+دخل|entered
+أعدّ|prepared
+كوب شاي|a cup of tea
+النافذة|the window
+يكتب|writes
+دفتر|notebook
+قديم|old
+صفحة|page
+واحدة|one
+ينشر|publish
+يخاف|is afraid
+ينسى|forget
+الكلام|words
+يتكتبش|is not written
+يضيع|is lost
+الناس|people
+يفتكرهم|remembers them
+خرجت|I left
+أفكر|thinking
+كلامه|his words
+الطريق|the road
+أطفالا|children
+يلعبون|playing
+الشارع|the street
+ضحكهم|their laughter
+فأدركت|then I realized
+الحياة|life
+تستمر|continues
+الحكايات|stories
+القديمة|the old
+يحملها|carries them
+تأخر|is late
+الوقت|time
+البرنامج|the program
+برنامج|program
+موجه|directed
+فرصا|opportunities
+فرص|opportunities
+أفضل|better
+أخي|my brother
+مدرسته|his school
+كتابي|my book
+بيتنا|our house

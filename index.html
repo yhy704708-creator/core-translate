@@ -1,0 +1,272 @@
+<!doctype html>
+<html lang="ar" dir="rtl" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Core Translate — نواة ترجمة عربية/إنجليزية</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0B0E14;--bg2:#101319;--panel:#1B2230;--line:rgba(255,255,255,.08);--ink:#E8EDF5;--mute:#9AA7BD;--blue:#3478E8;--blue2:#8AB4FF;--ok:#3DDC97;--warn:#F0B429;--r:14px;--mono:'JetBrains Mono',ui-monospace,monospace;--sans:'IBM Plex Sans Arabic','Inter',system-ui,sans-serif}
+*{box-sizing:border-box}
+body{margin:0;background:radial-gradient(1200px 600px at 80% -10%,rgba(52,120,232,.18),transparent 60%),var(--bg);color:var(--ink);font-family:var(--sans);line-height:1.7;-webkit-font-smoothing:antialiased;padding-bottom:84px}
+a{color:var(--blue2);text-decoration:none}
+.hd{position:sticky;top:0;z-index:20;display:flex;align-items:center;gap:12px;padding:14px 20px;background:rgba(11,14,20,.82);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.brand{display:flex;align-items:center;gap:10px;font-weight:700;letter-spacing:.2px}
+.logo{width:30px;height:30px;border-radius:9px;background:linear-gradient(135deg,var(--blue),#7C3AED);display:grid;place-items:center;font-family:var(--mono);font-size:13px;color:#fff}
+.chip{font-family:var(--mono);font-size:11px;color:var(--blue2);border:1px solid rgba(52,120,232,.4);background:rgba(52,120,232,.12);padding:2px 8px;border-radius:999px}
+.hd .sp{flex:1}
+.hd a.gh{font-size:13px;color:var(--mute);border:1px solid var(--line);padding:6px 12px;border-radius:9px}
+main{max-width:1000px;margin:0 auto;padding:22px 18px 10px}
+.page{display:none;animation:fade .25s ease}
+.page.on{display:block}
+@keyframes fade{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+h1{font-size:clamp(28px,6vw,44px);line-height:1.25;margin:18px 0 10px;letter-spacing:-.5px}
+h1 em{font-style:normal;background:linear-gradient(100deg,var(--blue2),var(--blue));-webkit-background-clip:text;background-clip:text;color:transparent}
+h2{font-size:20px;margin:0 0 12px}
+h3{font-size:15px;color:var(--mute);margin:22px 0 8px;font-weight:600}
+p{color:#C7D0DE;margin:0 0 12px}
+.lead{color:var(--mute);font-size:16px;max-width:60ch}
+.card{background:linear-gradient(180deg,rgba(27,34,48,.9),rgba(16,19,25,.9));border:1px solid var(--line);border-radius:var(--r);padding:18px;margin:14px 0}
+.grid{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(150px,1fr))}
+.stat{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:14px}
+.stat b{display:block;font-family:var(--mono);font-size:22px;color:var(--blue2)}
+.stat span{font-size:12px;color:var(--mute)}
+pre{font-family:var(--mono);font-size:12.5px;background:#0D1119;border:1px solid var(--line);border-radius:12px;padding:14px;overflow:auto;direction:ltr;text-align:left;color:#CFE0FF}
+textarea,input{width:100%;font-family:var(--sans);font-size:15px;background:#0D1119;color:var(--ink);border:1px solid var(--line);border-radius:12px;padding:12px;outline:none}
+textarea:focus,input:focus{border-color:rgba(52,120,232,.6);box-shadow:0 0 0 3px rgba(52,120,232,.15)}
+textarea{min-height:96px;resize:vertical}
+button{font-family:var(--sans);font-size:15px;font-weight:600;cursor:pointer;border:0;border-radius:12px;padding:12px 20px;background:var(--blue);color:#fff;transition:.15s}
+button:hover{background:#2f6ad4}
+button.ghost{background:transparent;color:var(--ink);border:1px solid var(--line)}
+.out{background:#0D1119;border:1px solid var(--line);border-radius:12px;padding:14px;min-height:56px;font-size:15.5px;direction:ltr;text-align:left;color:#E8EDF5;white-space:pre-wrap}
+.meta{font-family:var(--mono);font-size:12px;color:var(--mute);margin-top:8px}
+.sug{font-size:13px;color:var(--warn);margin-top:8px;line-height:1.9}
+/* neural decision flow */
+.net{margin-top:14px;display:none}
+.net.on{display:block}
+.net-row{display:grid;grid-template-columns:auto 1fr auto;align-items:center;gap:10px;padding:7px 0;border-bottom:1px dashed rgba(255,255,255,.06)}
+.net-row:last-child{border:0}
+.src{font-family:var(--mono);font-size:12px;color:var(--mute);min-width:70px;text-align:right}
+.cands{display:flex;flex-wrap:wrap;gap:6px;direction:ltr}
+.cand{font-family:var(--mono);font-size:11.5px;padding:3px 9px;border-radius:999px;border:1px solid var(--line);color:var(--mute);background:#0D1119}
+.cand.on{color:#fff;background:linear-gradient(90deg,rgba(52,120,232,.9),rgba(124,58,237,.85));border-color:transparent;box-shadow:0 0 0 3px rgba(52,120,232,.15)}
+.lv{font-family:var(--mono);font-size:10.5px;padding:2px 7px;border-radius:6px;background:rgba(61,220,151,.12);color:var(--ok);border:1px solid rgba(61,220,151,.3)}
+.lv.dict{background:rgba(154,167,189,.12);color:var(--mute);border-color:var(--line)}
+.lv.fuzzy{background:rgba(240,180,41,.12);color:var(--warn);border-color:rgba(240,180,41,.3)}
+table{width:100%;border-collapse:collapse;font-size:13.5px}
+td,th{padding:8px 6px;border-bottom:1px solid var(--line);text-align:right}
+th{color:var(--mute);font-weight:600;font-size:12px}
+.tabs{position:fixed;inset:auto 0 0 0;z-index:30;display:flex;justify-content:center;gap:4px;padding:8px 8px calc(8px + env(safe-area-inset-bottom));background:rgba(11,14,20,.92);backdrop-filter:blur(14px);border-top:1px solid var(--line)}
+.tabs button{background:transparent;color:var(--mute);font-size:11.5px;font-weight:500;padding:8px 10px;border-radius:10px;display:flex;flex-direction:column;align-items:center;gap:3px;min-width:62px;line-height:1.2}
+.tabs button .ic{font-size:17px;line-height:1}
+.tabs button.on{color:var(--blue2);background:rgba(52,120,232,.14)}
+.tabs button span.tx{white-space:nowrap}
+@media(max-width:420px){.tabs button{min-width:56px;font-size:10.5px;padding:7px 6px}}
+.ft{margin:26px 0 6px;padding-top:16px;border-top:1px solid var(--line);color:var(--mute);font-size:12.5px;display:flex;gap:14px;flex-wrap:wrap}
+</style>
+</head>
+<body>
+<header class="hd">
+  <div class="brand"><span class="logo">T</span> Core Translate <span class="chip" id="ver">v0.5</span></div>
+  <span class="sp"></span>
+  <a class="gh" href="https://github.com/yhy704708-creator/core-translate" target="_blank" rel="noopener">GitHub</a>
+</header>
+
+<main>
+<section class="page on" id="p-start">
+  <h1>ترجمة <em>بدون سيرفر</em>، تفهم العامية والمصطلحات.</h1>
+  <p class="lead">نواة ترجمة عربي↔إنجليزي تعمل في المتصفح: قاموس موسّع، طبقة عامية، عبارات، وذاكرة جمل من كوربوس موازي. كل كلمة تختار ترجمتها أمامك في مسار واضح.</p>
+  <div class="grid" style="margin:18px 0">
+    <div class="stat"><b id="s-words">—</b><span>كلمة عربي → إنجليزي</span></div>
+    <div class="stat"><b id="s-enar">—</b><span>كلمة إنجليزي → عربي</span></div>
+    <div class="stat"><b id="s-phr">—</b><span>عبارة</span></div>
+    <div class="stat"><b id="s-sen">—</b><span>جملة موازية</span></div>
+  </div>
+  <div class="card">
+    <h2>بداية سريعة</h2>
+    <pre>await CoreTranslate.loadDict('ar&gt;en','ar-en-dict.txt');
+await CoreTranslate.loadExtra('ar&gt;en','ar-colloquial.txt');
+const r = CoreTranslate.translate('شوف يا صاحبي دلوقتي', {to:'en', explain:true});
+r.text        // "Look my friend now"
+r.trace       // كل كلمة: البدائل والاختيار</pre>
+    <button onclick="go('demo')">جرّب الآن</button>
+  </div>
+</section>
+
+<section class="page" id="p-demo">
+  <h2>جرّب</h2>
+  <p class="lead" style="font-size:14px">اكتب عربي أو إنجليزي — الاتجاه يتحدد تلقائيًا.</p>
+  <div class="card">
+    <textarea id="in" placeholder="اكتب هنا…">ازيك يا صاحبي، عايز اروح البيت دلوقتي</textarea>
+    <div style="display:flex;gap:8px;margin-top:10px;flex-wrap:wrap">
+      <button id="go">ترجم</button>
+      <button class="ghost" id="netToggle">مسار القرار</button>
+    </div>
+    <div class="out" id="out" style="margin-top:14px">النتيجة تظهر هنا…</div>
+    <div class="meta" id="meta"></div>
+    <div class="sug" id="sug"></div>
+    <div class="net" id="net"></div>
+  </div>
+</section>
+
+<section class="page" id="p-docs">
+  <h2>التوثيق</h2>
+  <div class="card">
+    <h3>١. أضف النواة</h3>
+    <pre>&lt;script src="core-translate.js"&gt;&lt;/script&gt;</pre>
+    <h3>٢. حمّل البيانات</h3>
+    <pre>await CoreTranslate.loadDict('ar&gt;en','ar-en-dict.txt');
+await CoreTranslate.loadPhrases('ar&gt;en','ar-en-phrases.txt');
+await CoreTranslate.loadExtra('ar&gt;en','ar-colloquial.txt');   // عامية
+await CoreTranslate.loadExtra('ar&gt;en','ar-tech.txt');        // تقني وعام
+await CoreTranslate.loadSentences('ar&gt;en','ar-en-sentences.txt');</pre>
+    <h3>٣. ترجم</h3>
+    <pre>CoreTranslate.translate(text, {to:'en', explain:true})</pre>
+    <h3>ترتيب القرار</h3>
+    <table>
+      <tr><th>الطبقة</th><th>ماذا تفعل</th></tr>
+      <tr><td>phrase</td><td>عبارة كاملة من جدول العبارات (١٩٠٦)</td></tr>
+      <tr><td>sentence</td><td>جملة من ذاكرة الكوربوس (١٢٥٧٤) بتشابه ≥ ٠٫٨</td></tr>
+      <tr><td>colloquial</td><td>طبقة العامية (مصري/خليجي/شامي) + التقني</td></tr>
+      <tr><td>func</td><td>كلمات وظيفية عالية التكرار</td></tr>
+      <tr><td>exact / normalized / prefix / suffix</td><td>القاموس بعد تطبيع الحروف وتجريد السوابق واللواحق</td></tr>
+      <tr><td>fuzzy</td><td>أقرب كلمة عند وجود حرف ناقص أو همزة مختلفة</td></tr>
+    </table>
+  </div>
+</section>
+
+<section class="page" id="p-api">
+  <h2>API</h2>
+  <div class="card">
+    <pre>CoreTranslate.version
+CoreTranslate.detectLang(text)            → 'ar' | 'en' | …
+CoreTranslate.loadDict(pair, url)         → {size}
+CoreTranslate.loadPhrases(pair, url)      → {size, maxLen}
+CoreTranslate.loadExtra(pair, url)        → طبقة أعلى أولوية (تندمج)
+CoreTranslate.loadSentences(pair, url)    → ذاكرة جمل
+CoreTranslate.translate(text, {to, explain}) → {text, from, stats, trace, suggestions}
+CoreTranslate.suggest(word)               → بدائل قريبة</pre>
+    <h3>شكل trace</h3>
+    <pre>[{ w:'يا صاحبي', out:'my friend', cands:['my friend'], level:'phrase' },
+ { w:'دلوقتي',   out:'now',       cands:['now'],         level:'colloquial' }]</pre>
+  </div>
+</section>
+
+<section class="page" id="p-en">
+  <h2>English</h2>
+  <div class="card">
+    <p>A dependency-free Arabic↔English translation core. It loads a compact dictionary once, then answers locally: phrases first, then a 12.5k-sentence parallel memory, then a colloquial layer, then the dictionary with normalization, affix stripping and fuzzy matching. Nothing leaves the browser.</p>
+    <pre>const r = CoreTranslate.translate('i want to go home', {to:'ar'});
+r.text   // Arabic output</pre>
+    <p style="color:var(--mute);font-size:14px">Every decision is inspectable: <code>trace</code> lists the candidates for each word and the one that won.</p>
+  </div>
+</section>
+
+<div class="ft"><span>Core Translate</span><span>·</span><span>بدون سيرفر، بدون مفاتيح</span><span>·</span><a href="https://github.com/yhy704708-creator/core-translate" target="_blank" rel="noopener">المستودع</a></div>
+</main>
+
+<nav class="tabs" id="tabs">
+  <button data-p="start" class="on"><span class="ic">◆</span><span class="tx">البداية</span></button>
+  <button data-p="demo"><span class="ic">⇄</span><span class="tx">التجربة</span></button>
+  <button data-p="docs"><span class="ic">▤</span><span class="tx">التوثيق</span></button>
+  <button data-p="api"><span class="ic">{}</span><span class="tx">API</span></button>
+  <button data-p="en"><span class="ic">EN</span><span class="tx">English</span></button>
+</nav>
+
+<script src="core-translate.js"></script>
+<script src="neuron.js"></script>
+<script>
+function go(id){
+  document.querySelectorAll('.page').forEach(function(p){p.classList.toggle('on',p.id==='p-'+id)});
+  document.querySelectorAll('#tabs button').forEach(function(b){b.classList.toggle('on',b.dataset.p===id)});
+  window.scrollTo({top:0,behavior:'smooth'});
+}
+document.querySelectorAll('#tabs button').forEach(function(b){b.onclick=function(){go(b.dataset.p)}});
+
+var ready=false;
+var D=CoreTranslate.loadDict('ar>en','ar-en-dict.txt');
+var P=CoreTranslate.loadPhrases('ar>en','ar-en-phrases.txt');
+var C=CoreTranslate.loadExtra('ar>en','ar-colloquial.txt');
+var T=CoreTranslate.loadExtra('ar>en','ar-tech.txt');
+var G=CoreTranslate.loadExtra('ar>en','ar-glossary.txt');
+var F=CoreTranslate.loadExtra('ar>en','ar-fix.txt');
+var DM=CoreTranslate.loadExtra('ar>en','ar-domain.txt');
+var S=CoreTranslate.loadSentences('ar>en','ar-en-sentences.txt');
+var E=CoreTranslate.loadDict('en>ar','en-ar-dict.txt').then(function(){return CoreTranslate.loadExtra('en>ar','en-ar-tech.txt')}).then(function(){return CoreTranslate.loadPhrases('en>ar','en-ar-phrases.txt')});
+var X=CoreTranslate.loadExtra('en>ar','en-ar-curated.txt');
+var N=(typeof Neuron!=='undefined')?Neuron.load('neuron-weights.json').catch(function(){}):Promise.resolve();
+Promise.all([D,P,C,T,G,F,DM,S,E,X,N]).then(function(res){
+  ready=true;
+  document.getElementById('s-words').textContent=(res[0].size||0).toLocaleString();
+  document.getElementById('s-enar').textContent=(res[5].size||0).toLocaleString();
+  document.getElementById('s-phr').textContent=(res[1].size||0).toLocaleString();
+  document.getElementById('s-sen').textContent=((res[4].size||(res[4].map&&res[4].map.size)||0)).toLocaleString();
+  document.getElementById('meta').textContent='القاموس: '+(res[0].size||0).toLocaleString()+' كلمة | عامية: '+(res[2].size||0)+' | تقني: '+(res[3].size||0)+' | عبارات: '+(res[1].size||0)+' | جمل: '+((res[4].size||(res[4].map&&res[4].map.size)||0)).toLocaleString();
+}).catch(function(e){document.getElementById('meta').textContent='تعذر تحميل البيانات: '+e.message});
+
+function renderNet(trace){
+  var net=document.getElementById('net');
+  if(!trace||!trace.length){net.innerHTML='<div class="meta">لا يوجد مسار قرار لهذا النص.</div>';return}
+  var html='';
+  trace.forEach(function(t){
+    var pr={};(t.p||[]).forEach(function(x){pr[x.c]=x.p});
+    var cands=(t.cands||[]).map(function(c){var pp=pr[c];return '<span class="cand'+(c===t.out?' on':'')+'">'+String(c).replace(/</g,'&lt;')+(pp!==undefined?' <b style="opacity:.75">'+Math.round(pp*100)+'%</b>':'')+'</span>'}).join('');
+    var lv=(t.level||'').toLowerCase();
+    var cls=(lv.indexOf('fuzz')>=0)?' fuzzy':(lv==='exact'||lv==='normalized'||lv==='prefix'||lv==='suffix'||lv==='dict')?' dict':'';
+    html+='<div class="net-row"><span class="src">'+String(t.w).replace(/</g,'&lt;')+'</span><span class="cands">'+cands+'</span><span class="lv'+cls+'">'+(t.level||'')+'</span></div>';
+  });
+  net.innerHTML=html;
+}
+document.getElementById('netToggle').onclick=function(){
+  var net=document.getElementById('net');
+  net.classList.toggle('on');
+  if(net.classList.contains('on')) renderNet(window.__lastTrace);
+};
+document.getElementById('go').onclick=function(){
+  if(!ready){document.getElementById('meta').textContent='لحظة، البيانات بتتحمل…';return}
+  var t=document.getElementById('in').value||'';
+  var isAr=/[\u0600-\u06FF]/.test(t);
+  var r=CoreTranslate.translate(t,{to:isAr?'en':'ar',explain:true});
+  document.getElementById('out').textContent=r.text||'—';
+  document.getElementById('meta').textContent='الاتجاه: '+r.from+' → '+r.to+' | تغطية: '+r.stats.coverage+'% ('+r.stats.covered+'/'+r.stats.words+')'+(r.stats.unknown&&r.stats.unknown.length?' | مجهول: '+r.stats.unknown.join('، '):'');
+  var s=document.getElementById('sug');
+  var keys=Object.keys(r.suggestions||{});
+  s.textContent=keys.length?('هل تقصد: '+keys.map(function(k){return k+' ← '+(r.suggestions[k]||[]).join(' / ')}).join(' • ')):'';
+  window.__lastTrace=r.trace||[];
+  if(document.getElementById('net').classList.contains('on')) renderNet(window.__lastTrace);
+};
+</script>
+<div id="i3rab" style="margin-top:14px;padding:12px 14px;border:1px solid #dde4ee;border-radius:12px;background:#F7F9FC;font-size:14px;line-height:2;display:none"></div>
+<script src="nahw.js"></script>
+<script>
+(function(){
+  var out=document.getElementById('out'), box=document.getElementById('i3rab');
+  if(!out||!box||!window.CoreNahw) return;
+  function render(){
+    var src=document.querySelector('textarea');
+    var txt=src?src.value:'';
+    if(!/[ء-ي]/.test(txt)){box.style.display='none';return;}
+    if(!/[\u0621-\u064A]/.test(txt) && /[A-Za-z]/.test(txt) && window.CoreNahw.parseEn){
+      var pe=window.CoreNahw.parseEn(txt);
+      if(pe){
+        var oh='<b>English grammar ('+pe.type+', '+pe.tense+')</b><div style="margin-top:8px">'+pe.words.map(function(r){return '<span style="color:#101319">'+r.w+'</span> <span style="color:#6b7787">'+r.role+'</span>';}).join(' \u2022 ')+'</div>';
+        var ord=window.CoreNahw.toArabicOrder(pe);
+        if(ord) oh+='<div style="margin-top:6px;color:#3478E8">Arabic order: '+ord+'</div>';
+        box.innerHTML=oh; box.style.display='block'; return;
+      }
+    }
+    var p=window.CoreNahw.parse(txt);
+    if(!p.count){box.style.display='none';return;}
+    var html='<b>الإعراب والنحو ('+p.count+' جملة)</b>';
+    p.sentences.forEach(function(sn,i){
+      html+='<div style="margin-top:8px"><span style="color:#3478E8">'+(i+1)+'. جملة '+sn.type+' ('+sn.targetOrder+')</span><br>'+sn.words.map(function(r){return '<span style="color:#101319">'+r.w+'</span> <span style="color:#6b7787">'+r.role+'</span>';}).join(' • ')+'</div>';
+    });
+    box.innerHTML=html; box.style.display='block';
+  }
+  new MutationObserver(render).observe(out,{childList:true,characterData:true,subtree:true});
+  render();
+})();
+</script>
+</body>
+</html>
