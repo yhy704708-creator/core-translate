@@ -1,0 +1,48 @@
+{
+  "id": "ar-it",
+  "from": "ar",
+  "to": "it",
+  "title": "عربي ← الإيطالية",
+  "language": "الإيطالية",
+  "version": "3.0.0",
+  "runner": "core-translate",
+  "runner_min": "4.4.0",
+  "stage": "قاموس مُحاذى + محور إنجليزي",
+  "source": "OPUS: Tatoeba, QED, TED2020, WikiMatrix + قاموس عربي↔إنجليزي",
+  "license": "مفتوح المصدر حسب كل كوربوس (CC-BY / CC-BY-SA)",
+  "files": [
+    {
+      "name": "0-dict-00.txt",
+      "kind": "dict",
+      "priority": 0,
+      "bytes": 511999,
+      "brotli": 154574,
+      "entries": 29408,
+      "sha256": "7a989ec8f62d2d8c55db23f388f987e0ca6f7ebc38904bcf1bac93afcedacac0"
+    },
+    {
+      "name": "0-dict-01.txt",
+      "kind": "dict",
+      "priority": 0,
+      "bytes": 244853,
+      "brotli": 78570,
+      "entries": 13868,
+      "sha256": "23a9978b6b946488d89040ebf184b5abe9cffc0d356364f723cdb2a3cf2ad1ca"
+    }
+  ],
+  "totals": {
+    "files": 2,
+    "bytes": 756852,
+    "brotli": 233144,
+    "entries": 43276
+  },
+  "model_mb": 0.72,
+  "model_mb_compressed": 0.22,
+  "bundle": {
+    "name": "model.coremodel",
+    "bytes": 757443,
+    "mb": 0.72,
+    "sha256": "caba3d5cafe196089aa66c20d786b175aaad30947c0ab184afe3b3d0cf7ff015"
+  },
+  "coverage": 90
+}

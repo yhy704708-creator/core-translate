@@ -1,0 +1,38 @@
+{
+  "id": "cs-ar",
+  "from": "cs",
+  "to": "ar",
+  "title": "التشيكية ← عربي",
+  "language": "التشيكية",
+  "version": "3.0.0",
+  "runner": "core-translate",
+  "runner_min": "4.4.0",
+  "stage": "قاموس مُحاذى + محور إنجليزي",
+  "source": "OPUS: Tatoeba, QED, TED2020, WikiMatrix + قاموس عربي↔إنجليزي",
+  "license": "مفتوح المصدر حسب كل كوربوس (CC-BY / CC-BY-SA)",
+  "files": [
+    {
+      "name": "0-dict-00.txt",
+      "kind": "dict",
+      "priority": 0,
+      "bytes": 65156,
+      "brotli": 25942,
+      "entries": 2888,
+      "sha256": "6bc96bdaa4395aa9ba5bbaf766e082bc4fa1c36c2d6723846fc1832df4eb4ee0"
+    }
+  ],
+  "totals": {
+    "files": 1,
+    "bytes": 65156,
+    "brotli": 25942,
+    "entries": 2888
+  },
+  "model_mb": 0.06,
+  "model_mb_compressed": 0.02,
+  "bundle": {
+    "name": "model.coremodel",
+    "bytes": 65657,
+    "mb": 0.06,
+    "sha256": "63e0056be03bd920906a383bfa7e83b0a0a2b4e92cdfb7b8541515d900b7c4e7"
+  }
+}

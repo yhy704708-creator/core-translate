@@ -1,0 +1,48 @@
+{
+  "id": "ar-uk",
+  "from": "ar",
+  "to": "uk",
+  "title": "عربي ← الأوكرانية",
+  "language": "الأوكرانية",
+  "version": "3.0.0",
+  "runner": "core-translate",
+  "runner_min": "4.4.0",
+  "stage": "قاموس مُحاذى + محور إنجليزي",
+  "source": "OPUS: Tatoeba, QED, TED2020, WikiMatrix + قاموس عربي↔إنجليزي",
+  "license": "مفتوح المصدر حسب كل كوربوس (CC-BY / CC-BY-SA)",
+  "files": [
+    {
+      "name": "0-dict-00.txt",
+      "kind": "dict",
+      "priority": 0,
+      "bytes": 512000,
+      "brotli": 136532,
+      "entries": 25448,
+      "sha256": "8712e038d3f25432b49bcd0b836b0ea4024d2944ac02274d6b2ac79fbc54aa2d"
+    },
+    {
+      "name": "0-dict-01.txt",
+      "kind": "dict",
+      "priority": 0,
+      "bytes": 352807,
+      "brotli": 99248,
+      "entries": 17400,
+      "sha256": "26b406dceac4417607917bff8aaa84afe98365a546024d2788b964c46895911e"
+    }
+  ],
+  "totals": {
+    "files": 2,
+    "bytes": 864807,
+    "brotli": 235780,
+    "entries": 42848
+  },
+  "model_mb": 0.82,
+  "model_mb_compressed": 0.22,
+  "bundle": {
+    "name": "model.coremodel",
+    "bytes": 865400,
+    "mb": 0.83,
+    "sha256": "9a904ff326e5cba1e0042eac555b7d49349a54954654d4a443b60d4fdc5640a5"
+  },
+  "coverage": 90
+}

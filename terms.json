@@ -1,0 +1,431 @@
+{
+ "version": "1.0.0",
+ "note": "multiword terms and phrasal verbs; used before the phrase and dictionary layers",
+ "terms": [
+  {
+   "en": "machine learning",
+   "ar": "تعلم الآلة",
+   "type": "technical"
+  },
+  {
+   "en": "artificial intelligence",
+   "ar": "الذكاء الاصطناعي",
+   "type": "technical"
+  },
+  {
+   "en": "cloud computing",
+   "ar": "الحوسبة السحابية",
+   "type": "technical"
+  },
+  {
+   "en": "user interface",
+   "ar": "واجهة المستخدم",
+   "type": "technical"
+  },
+  {
+   "en": "operating system",
+   "ar": "نظام التشغيل",
+   "type": "technical"
+  },
+  {
+   "en": "neural network",
+   "ar": "شبكة عصبية",
+   "type": "technical"
+  },
+  {
+   "en": "deep learning",
+   "ar": "التعلم العميق",
+   "type": "technical"
+  },
+  {
+   "en": "data base",
+   "ar": "قاعدة بيانات",
+   "type": "technical"
+  },
+  {
+   "en": "database",
+   "ar": "قاعدة بيانات",
+   "type": "technical"
+  },
+  {
+   "en": "source code",
+   "ar": "الشيفرة المصدرية",
+   "type": "technical"
+  },
+  {
+   "en": "open source",
+   "ar": "مفتوح المصدر",
+   "type": "technical"
+  },
+  {
+   "en": "search engine",
+   "ar": "محرك بحث",
+   "type": "technical"
+  },
+  {
+   "en": "web browser",
+   "ar": "متصفح الويب",
+   "type": "technical"
+  },
+  {
+   "en": "mobile application",
+   "ar": "تطبيق جوال",
+   "type": "technical"
+  },
+  {
+   "en": "in terms of",
+   "ar": "من حيث",
+   "type": "expression"
+  },
+  {
+   "en": "as a result",
+   "ar": "نتيجة لذلك",
+   "type": "expression"
+  },
+  {
+   "en": "take into account",
+   "ar": "يأخذ في الاعتبار",
+   "type": "expression"
+  },
+  {
+   "en": "in order to",
+   "ar": "من أجل أن",
+   "type": "expression"
+  },
+  {
+   "en": "according to",
+   "ar": "وفقاً لـ",
+   "type": "expression"
+  },
+  {
+   "en": "due to",
+   "ar": "بسبب",
+   "type": "expression"
+  },
+  {
+   "en": "in addition to",
+   "ar": "بالإضافة إلى",
+   "type": "expression"
+  },
+  {
+   "en": "on the other hand",
+   "ar": "من ناحية أخرى",
+   "type": "expression"
+  },
+  {
+   "en": "as well as",
+   "ar": "وكذلك",
+   "type": "expression"
+  },
+  {
+   "en": "instead of",
+   "ar": "بدلاً من",
+   "type": "expression"
+  },
+  {
+   "en": "such as",
+   "ar": "مثل",
+   "type": "expression"
+  },
+  {
+   "en": "give up",
+   "ar": "يتخلى عن",
+   "type": "phrasal"
+  },
+  {
+   "en": "gave up",
+   "ar": "تخلى عن",
+   "type": "phrasal"
+  },
+  {
+   "en": "look up",
+   "ar": "يبحث عن",
+   "type": "phrasal"
+  },
+  {
+   "en": "looked up",
+   "ar": "بحث عن",
+   "type": "phrasal"
+  },
+  {
+   "en": "carry out",
+   "ar": "ينفذ",
+   "type": "phrasal"
+  },
+  {
+   "en": "carried out",
+   "ar": "نفذ",
+   "type": "phrasal"
+  },
+  {
+   "en": "put off",
+   "ar": "يؤجل",
+   "type": "phrasal"
+  },
+  {
+   "en": "find out",
+   "ar": "يكتشف",
+   "type": "phrasal"
+  },
+  {
+   "en": "turn on",
+   "ar": "يشعل",
+   "type": "phrasal"
+  },
+  {
+   "en": "turn off",
+   "ar": "يطفئ",
+   "type": "phrasal"
+  },
+  {
+   "en": "set up",
+   "ar": "يهيئ",
+   "type": "phrasal"
+  },
+  {
+   "en": "pick up",
+   "ar": "يلتقط",
+   "type": "phrasal"
+  },
+  {
+   "en": "break down",
+   "ar": "يتعطل",
+   "type": "phrasal"
+  },
+  {
+   "en": "run out",
+   "ar": "ينفد",
+   "type": "phrasal"
+  },
+  {
+   "en": "come back",
+   "ar": "يعود",
+   "type": "phrasal"
+  },
+  {
+   "en": "go on",
+   "ar": "يستمر",
+   "type": "phrasal"
+  },
+  {
+   "en": "take off",
+   "ar": "يقلع",
+   "type": "phrasal"
+  },
+  {
+   "en": "work out",
+   "ar": "يحسب",
+   "type": "phrasal"
+  },
+  {
+   "en": "point out",
+   "ar": "يشير إلى",
+   "type": "phrasal"
+  },
+  {
+   "en": "bring up",
+   "ar": "يربي",
+   "type": "phrasal"
+  },
+  {
+   "en": "look after",
+   "ar": "يعتني بـ",
+   "type": "phrasal"
+  },
+  {
+   "en": "get rid of",
+   "ar": "يتخلص من",
+   "type": "phrasal"
+  },
+  {
+   "en": "deal with",
+   "ar": "يتعامل مع",
+   "type": "phrasal"
+  },
+  {
+   "en": "depend on",
+   "ar": "يعتمد على",
+   "type": "phrasal"
+  },
+  {
+   "en": "refer to",
+   "ar": "يشير إلى",
+   "type": "phrasal"
+  },
+  {
+   "en": "focus on",
+   "ar": "يركز على",
+   "type": "phrasal"
+  },
+  {
+   "en": "rely on",
+   "ar": "يعتمد على",
+   "type": "phrasal"
+  },
+  {
+   "en": "result in",
+   "ar": "يؤدي إلى",
+   "type": "phrasal"
+  },
+  {
+   "en": "lead to",
+   "ar": "يؤدي إلى",
+   "type": "phrasal"
+  },
+  {
+   "en": "consist of",
+   "ar": "يتكون من",
+   "type": "phrasal"
+  },
+  {
+   "en": "take part in",
+   "ar": "يشارك في",
+   "type": "phrasal"
+  },
+  {
+   "en": "make sure",
+   "ar": "يتأكد",
+   "type": "phrasal"
+  },
+  {
+   "en": "make a decision",
+   "ar": "يتخذ قراراً",
+   "type": "phrasal"
+  },
+  {
+   "en": "look forward to",
+   "ar": "يتطلع إلى",
+   "type": "phrasal"
+  },
+  {
+   "en": "pay attention to",
+   "ar": "ينتبه إلى",
+   "type": "phrasal"
+  },
+  {
+   "en": "keep in mind",
+   "ar": "يضع في الاعتبار",
+   "type": "phrasal"
+  },
+  {
+   "en": "as soon as possible",
+   "ar": "في أسرع وقت ممكن",
+   "type": "expression"
+  },
+  {
+   "en": "at the same time",
+   "ar": "في الوقت نفسه",
+   "type": "expression"
+  },
+  {
+   "en": "for example",
+   "ar": "على سبيل المثال",
+   "type": "expression"
+  },
+  {
+   "en": "in fact",
+   "ar": "في الواقع",
+   "type": "expression"
+  },
+  {
+   "en": "of course",
+   "ar": "بالطبع",
+   "type": "expression"
+  },
+  {
+   "en": "at least",
+   "ar": "على الأقل",
+   "type": "expression"
+  },
+  {
+   "en": "more than",
+   "ar": "أكثر من",
+   "type": "expression"
+  },
+  {
+   "en": "less than",
+   "ar": "أقل من",
+   "type": "expression"
+  },
+  {
+   "en": "between the two",
+   "ar": "بين الاثنين",
+   "type": "expression"
+  },
+  {
+   "en": "one of the",
+   "ar": "واحد من",
+   "type": "expression"
+  },
+  {
+   "en": "most of the",
+   "ar": "معظم",
+   "type": "expression"
+  },
+  {
+   "en": "all over the world",
+   "ar": "في جميع أنحاء العالم",
+   "type": "expression"
+  },
+  {
+   "en": "the United States",
+   "ar": "الولايات المتحدة",
+   "type": "name"
+  },
+  {
+   "en": "United Nations",
+   "ar": "الأمم المتحدة",
+   "type": "name"
+  },
+  {
+   "en": "European Union",
+   "ar": "الاتحاد الأوروبي",
+   "type": "name"
+  },
+  {
+   "en": "Middle East",
+   "ar": "الشرق الأوسط",
+   "type": "name"
+  },
+  {
+   "en": "Saudi Arabia",
+   "ar": "المملكة العربية السعودية",
+   "type": "name"
+  },
+  {
+   "en": "New York",
+   "ar": "نيويورك",
+   "type": "name"
+  },
+  {
+   "en": "World Health Organization",
+   "ar": "منظمة الصحة العالمية",
+   "type": "name"
+  },
+  {
+   "en": "set the table",
+   "ar": "جهّز الطاولة",
+   "type": "expression"
+  },
+  {
+   "en": "turned off",
+   "ar": "أطفأ",
+   "type": "phrasal"
+  },
+  {
+   "en": "turned off the light",
+   "ar": "أطفأ الضوء",
+   "type": "expression"
+  },
+  {
+   "en": "develops quickly",
+   "ar": "يتطور بسرعة",
+   "type": "expression"
+  },
+  {
+   "en": "is developing quickly",
+   "ar": "يتطور بسرعة",
+   "type": "expression"
+  }
+ ]
+}

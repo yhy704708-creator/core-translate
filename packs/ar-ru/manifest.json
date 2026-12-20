@@ -1,0 +1,48 @@
+{
+  "id": "ar-ru",
+  "from": "ar",
+  "to": "ru",
+  "title": "عربي ← الروسية",
+  "language": "الروسية",
+  "version": "3.0.0",
+  "runner": "core-translate",
+  "runner_min": "4.4.0",
+  "stage": "قاموس مُحاذى + محور إنجليزي",
+  "source": "OPUS: Tatoeba, QED, TED2020, WikiMatrix + قاموس عربي↔إنجليزي",
+  "license": "مفتوح المصدر حسب كل كوربوس (CC-BY / CC-BY-SA)",
+  "files": [
+    {
+      "name": "0-dict-00.txt",
+      "kind": "dict",
+      "priority": 0,
+      "bytes": 511997,
+      "brotli": 136051,
+      "entries": 25808,
+      "sha256": "2cdf3d6d6725bb109e741c8ead43f005f73f163b8da9b3478967556c6e48152f"
+    },
+    {
+      "name": "0-dict-01.txt",
+      "kind": "dict",
+      "priority": 0,
+      "bytes": 366529,
+      "brotli": 102576,
+      "entries": 18346,
+      "sha256": "56fb8cc5be3f8c9a1a9968cc531a0feb244b38979c939234b0015df069e2b13f"
+    }
+  ],
+  "totals": {
+    "files": 2,
+    "bytes": 878526,
+    "brotli": 238627,
+    "entries": 44154
+  },
+  "model_mb": 0.84,
+  "model_mb_compressed": 0.23,
+  "bundle": {
+    "name": "model.coremodel",
+    "bytes": 879113,
+    "mb": 0.84,
+    "sha256": "c74ea0c3880b3262afdbe633fe5fcd56cd3722ab0f5137fe3c6bedc560042ad1"
+  },
+  "coverage": 90
+}

@@ -1,0 +1,38 @@
+{
+  "id": "pl-ar",
+  "from": "pl",
+  "to": "ar",
+  "title": "البولندية ← عربي",
+  "language": "البولندية",
+  "version": "3.0.0",
+  "runner": "core-translate",
+  "runner_min": "4.4.0",
+  "stage": "قاموس مُحاذى + محور إنجليزي",
+  "source": "OPUS: Tatoeba, QED, TED2020, WikiMatrix + قاموس عربي↔إنجليزي",
+  "license": "مفتوح المصدر حسب كل كوربوس (CC-BY / CC-BY-SA)",
+  "files": [
+    {
+      "name": "0-dict-00.txt",
+      "kind": "dict",
+      "priority": 0,
+      "bytes": 51677,
+      "brotli": 20691,
+      "entries": 2239,
+      "sha256": "03502c66850a8d56748573553784b4e18ce12fe328c70a39e942923efe14d24f"
+    }
+  ],
+  "totals": {
+    "files": 1,
+    "bytes": 51677,
+    "brotli": 20691,
+    "entries": 2239
+  },
+  "model_mb": 0.05,
+  "model_mb_compressed": 0.02,
+  "bundle": {
+    "name": "model.coremodel",
+    "bytes": 52180,
+    "mb": 0.05,
+    "sha256": "0c89c002b36f516331f355a290351b1a409d9ac58f3a0321523a27f1acaddd14"
+  }
+}

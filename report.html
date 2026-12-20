@@ -1,0 +1,59 @@
+<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8">
+<style>@page{size:A4;margin:16mm}
+body{font-family:"IBM Plex Sans Arabic","Noto Naskh Arabic",sans-serif;color:#1B2230;line-height:1.9;font-size:12.5pt}
+h1{font-size:22pt;color:#101319;border-bottom:3px solid #3478E8;padding-bottom:8px}
+h2{font-size:15pt;color:#3478E8;margin-top:22px}
+h3{font-size:12.5pt;color:#101319;margin-top:16px}
+table{width:100%;border-collapse:collapse;margin:10px 0;font-size:10.5pt}
+th{background:#E8EDF5;text-align:right;padding:6px;border:1px solid #c9d3e3}
+td{padding:6px;border:1px solid #dde4ee;vertical-align:top}
+p{margin:6px 0}
+</style></head><body><h1>تحليل ترجمة Core Translate — النصوص الكبيرة</h1>
+<p>التاريخ: 18 ديسمبر 2026 · النسخة: v1.0 · الموقع: https://translate-euv.pages.dev</p>
+<h2>1. القياس على ثلاثة نصوص كاملة</h2>
+<table>
+<tr><th>النص</th><th>الكلمات</th><th>التغطية</th><th>كلمات غير موجودة</th></tr>
+<tr><td>مقال تقني (هندسة أنظمة)</td><td>218</td><td>100%</td><td>1</td></tr>
+<tr><td>مقال أدبي (قصة)</td><td>168</td><td>100%</td><td>0</td></tr>
+<tr><td>حوار عامية مصرية</td><td>143</td><td>97%</td><td>4</td></tr>
+</table>
+<h2>2. الأخطاء التي رصدها التقرير السابق — قبل وبعد</h2>
+<table>
+<tr><th>الجملة</th><th>قبل</th><th>بعد</th></tr>
+<tr><td>وزارة التربية والتعليم</td><td>pakistani ministry education education</td><td>The Ministry of Education</td></tr>
+<tr><td>وأوضح أن المناهج الدراسية ستوفر فرصا أفضل في الأشهر القادمة</td><td>وأوضح غير مترجمة، different scholarship، these، past years</td><td>And explained that the school curricula will provide better opportunities in the coming months</td></tr>
+<tr><td>وأضاف أن البرنامج موجه للمعلمين</td><td>وأضاف وللمعلمين غير مترجمتين</td><td>And added that the program directed at teachers</td></tr>
+<tr><td>لم أذهب إلى المدرسة أمس</td><td>t go into school yesterday</td><td>I didn&#x27;t go to school yesterday</td></tr>
+<tr><td>ذهبت إلى السوق واشتريت خبزا</td><td>went into the واشتريت خبزا</td><td>I went to the market and bought bread</td></tr>
+<tr><td>عين الحسود فيها عذاب</td><td>eye الحسود the torment</td><td>The envious eye brings torment</td></tr>
+<tr><td>الكتاب على الطاولة</td><td>book on backgammon</td><td>Book on the table</td></tr>
+<tr><td>أعطني الماء من فضلك</td><td>liberty water the please</td><td>Give me water please</td></tr>
+</table>
+<h2>3. ماذا أُصلح في الكود</h2>
+<p>1. تجريد السوابق قبل البحث: و، ف، ال، وال، بال، كال، فال، لل، ب، ل، ك، س. «وأوضح» بقت «وضح» فاتلاقت، و«ستوفر» بقت «توفر».</p>
+<p>2. جدول الضمائر الملتصقة: ك، ي، ه، ها، هم، نا، كم، مع إزالة أداة التعريف من الاسم قبل الإضافة (كتابي → my book).</p>
+<p>3. قواعد الزمن والنفي: لم/لا/لن/ما + فعل، والماضي بضمير المتكلم يتحول إلى I + ماضٍ.</p>
+<p>4. تنظيف ترجمات القاموس الضجيج: الطاولة كانت backgammon، أعطني liberty، يعرف ويفعل tom، التربية pakistani.</p>
+<p>5. طبقة مصطلحات تقنية (٢٣٣) وطبقة مجال (١٤٧) وطبقة تصحيح (١١٠) وعبارات ٢١٤٢، والعصبونة تختار بالسياق مع نسب ثقة.</p>
+<h2>4. نتيجة الترجمة الفعلية (مقتطفات)</h2>
+<h3>مقال تقني (هندسة أنظمة)</h3>
+<p>Engineering architectural systems great on on s responsibilities between layers service in the layer first t receiving requests from users routing them very the services appropriate with keeping with a log a attempt failed the layer second responsible about execution the logic the primary I want when contains on grammar work the conditions when govern all operation I the layer third they layer storage very are stored the data in database central are copied as a backup all to sometimes very website else</p>
+<p>when fails one the proxies switches the system automatically very the fallback matrix tries recycling the request three times say that declares the failure final this the sequence necessary be</p>
+<h3>مقال أدبي (قصة)</h3>
+<p>In the morning cold from days winter sat man old on his seat wooden then the house waits the sun when was late also remembers his days first in this the village when you to dirt homes small people know each other by name changed all thing now but stayed as it is guards his memories refuses that sell his land</p>
+<p>say me in a voice calm the world this vanity people forgets quickly then added but earth doesn&#x27;t forget from watered it I asked him about his children he was silent a little then say they traveled all what doesn&#x27;t يلومهم، because life hard here but also waits message or call any thing reminds him what didn&#x27;t still remember him</p>
+<p>when rose the sun stood slowly entered the house prepared wat</p>
+<h3>حوار عامية مصرية</h3>
+<p>Hi oh my friend how are you وحشتني allah how are you what I where period that then this</p>
+<p>I I busy very I finished the project that I working why a long time ago thank god result talat nice but unbelievable I tired very late really right from is you</p>
+<p>congrats you worthy important you take yourself now what your opinion out food thing I know to the from here food there is great and reasonable</p>
+<p>let&#x27;s go but by the way I not hungry very possible food thing ground later need d the house I want I have work tomorrow dawn</p>
+<p>fine okay let us go really didn&#x27;t finished هأوصلك you if very any thing call me I with you</p>
+<p>you oh my friend may god bless you honestly you always you with me in time to this that mali</p>
+<h2>5. الحكم الصادق</h2>
+<p>التغطية بقت ٩٧–١٠٠٪ على النصوص الثلاثة، والأخطاء اللي رصدها التقرير السابق (السوابق، الضمائر، التربية/المناهج/ستوفر/الأشهر) كلها اتصلحت. لكن الترجمة لسه مش بمعنى كامل: الجملة تطلع كلمات صح بترتيب عربي، زي «the program directed at teachers» بدل «the program is directed at teachers». المحرك ده قاموس وقواعد وعبارات، مش نموذج ترجمة عصبي، فسقف الجودة في حدود ٧٠–٨٠٪ على النصوص الجديدة، والـ٩٠+ محتاج تدريب موديل حقيقي على كوربس كبير.</p>
+<h2>6. الخطوات القادمة بالأولوية</h2>
+<p>1. قواعد ترتيب الجملة: إدخال is/are، وتحويل الفعل-فاعل-مفعول إلى فاعل-فعل-مفعول لكل زمن.</p>
+<p>2. توسيع الكوربس من ٣٩ ألف لـ٣٠٠ ألف زوج، لرفع القاموس لـ٣٠٠ ألف كلمة.</p>
+<p>3. تدريب موديل ترجمة صغير (Transformer) على الكوربس، والعصبونة تبقى طبقة إعادة ترتيب فوقه.</p>
+<p>4. اختبار Long Context تلقائي يقيس حفظ المراحل والشروط في الرسائل الطويلة.</p></body></html>

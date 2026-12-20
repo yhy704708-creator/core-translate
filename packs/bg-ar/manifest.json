@@ -1,0 +1,38 @@
+{
+  "id": "bg-ar",
+  "from": "bg",
+  "to": "ar",
+  "title": "البلغارية ← عربي",
+  "language": "البلغارية",
+  "version": "3.0.0",
+  "runner": "core-translate",
+  "runner_min": "4.4.0",
+  "stage": "قاموس مُحاذى + محور إنجليزي",
+  "source": "OPUS: Tatoeba, QED, TED2020, WikiMatrix + قاموس عربي↔إنجليزي",
+  "license": "مفتوح المصدر حسب كل كوربوس (CC-BY / CC-BY-SA)",
+  "files": [
+    {
+      "name": "0-dict-00.txt",
+      "kind": "dict",
+      "priority": 0,
+      "bytes": 64208,
+      "brotli": 21419,
+      "entries": 2247,
+      "sha256": "c67380b167b01804efa3793820c15dcd5f6f0ac11767ce03536f4b6b58477aad"
+    }
+  ],
+  "totals": {
+    "files": 1,
+    "bytes": 64208,
+    "brotli": 21419,
+    "entries": 2247
+  },
+  "model_mb": 0.06,
+  "model_mb_compressed": 0.02,
+  "bundle": {
+    "name": "model.coremodel",
+    "bytes": 64711,
+    "mb": 0.06,
+    "sha256": "df9e6577ea21b10424bcbd699d64f59169ff19ca4dfedbbf743b9a5d80d13a8f"
+  }
+}

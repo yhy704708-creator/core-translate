@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Core Translate — اللغات والنماذج</title>
+<meta name="description" content="حزم نماذج Core Translate: كل اتجاه حزمة مستقلة مقسّمة لملفات صغيرة، مفتوحة المصدر، تُحمَّل تدريجيًا وتبدأ الترجمة من أول 500 كيلوبايت.">
+<style>
+  :root{
+    --bg:#101319; --bg2:#161b22; --card:#1B2230; --line:#26303f;
+    --tx:#E8EDF5; --dim:#8f9bb0; --accent:#3478E8; --accent2:#8AB4FF;
+    --ok:#3fb950; --warn:#d29922;
+    --mono:'JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,monospace;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--tx);font-family:'IBM Plex Sans Arabic',Inter,system-ui,sans-serif;line-height:1.65;padding-bottom:84px}
+  a{color:var(--accent2);text-decoration:none}
+  .wrap{max-width:1080px;margin:0 auto;padding:20px 16px 40px}
+  header.top{display:flex;align-items:center;gap:12px;padding:14px 0 20px;border-bottom:1px solid var(--line);margin-bottom:22px;flex-wrap:wrap}
+  .logo{width:38px;height:38px;border-radius:11px;background:linear-gradient(135deg,var(--accent),#1d4fa8);display:grid;place-items:center;font-weight:800;font-size:18px}
+  h1{font-size:22px;margin:0}
+  .ver{font-family:var(--mono);font-size:12px;color:var(--dim);background:var(--bg2);border:1px solid var(--line);border-radius:999px;padding:2px 9px}
+  .grow{flex:1}
+  .btn{background:var(--card);border:1px solid var(--line);color:var(--tx);border-radius:10px;padding:8px 14px;font-size:14px;cursor:pointer;font-family:inherit;white-space:nowrap}
+  .btn:hover{border-color:var(--accent)}
+  .btn.pri{background:var(--accent);border-color:var(--accent);color:#fff;font-weight:600}
+  h2{font-size:17px;margin:30px 0 12px;display:flex;align-items:center;gap:8px}
+  h2 .n{font-family:var(--mono);font-size:12px;color:var(--accent2);border:1px solid var(--line);border-radius:6px;padding:1px 7px}
+  .grid{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
+  .card{background:var(--bg2);border:1px solid var(--line);border-radius:14px;padding:16px}
+  .card h3{margin:0 0 6px;font-size:15px}
+  .meta{font-size:13px;color:var(--dim)}
+  .k{font-family:var(--mono);color:var(--accent2)}
+  table{width:100%;border-collapse:collapse;font-size:14px}
+  th,td{text-align:right;padding:9px 10px;border-bottom:1px solid var(--line)}
+  th{color:var(--dim);font-weight:600;font-size:13px}
+  .pill{display:inline-block;font-size:12px;border-radius:999px;padding:2px 9px;border:1px solid var(--line)}
+  .pill.live{color:var(--ok);border-color:#1f6f36;background:#0f2415}
+  .pill.soon{color:var(--warn);border-color:#5c4a1a;background:#241d0f}
+  .pack{background:var(--bg2);border:1px solid var(--line);border-radius:14px;margin-bottom:14px;overflow:hidden}
+  .pack .hd{display:flex;align-items:center;gap:10px;padding:14px 16px;cursor:pointer;flex-wrap:wrap}
+  .pack .hd strong{font-size:15px}
+  .pack .body{display:none;padding:0 16px 16px}
+  .pack.open .body{display:block}
+  .files{font-size:13px;font-family:var(--mono)}
+  .frow{display:grid;grid-template-columns:1fr auto auto auto;gap:8px;align-items:center;padding:6px 8px;border-bottom:1px dashed var(--line)}
+  .frow:last-child{border-bottom:0}
+  .frow .nm{color:var(--tx);word-break:break-all}
+  .frow .sz{color:var(--dim)}
+  .frow a{font-size:12px}
+  pre{background:#0b0e13;border:1px solid var(--line);border-radius:12px;padding:14px;overflow:auto;font-family:var(--mono);font-size:13px;direction:ltr;text-align:left}
+  textarea,select{width:100%;background:#0b0e13;border:1px solid var(--line);color:var(--tx);border-radius:12px;padding:12px;font-family:inherit;font-size:15px}
+  .row{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-top:10px}
+  .out{margin-top:12px;background:#0b0e13;border:1px solid var(--line);border-radius:12px;padding:14px;min-height:56px;font-size:16px}
+  .note{font-size:13px;color:var(--dim);margin-top:8px}
+  nav.tabs{position:fixed;inset:auto 0 0 0;background:rgba(16,19,25,.96);border-top:1px solid var(--line);display:flex;backdrop-filter:blur(8px);z-index:9}
+  nav.tabs a{flex:1;text-align:center;padding:10px 4px;font-size:11.5px;color:var(--dim);white-space:nowrap}
+  nav.tabs a .ic{display:block;font-size:15px;margin-bottom:2px}
+  nav.tabs a.on{color:var(--accent2)}
+  footer{border-top:1px solid var(--line);margin-top:34px;padding-top:14px;font-size:13px;color:var(--dim);display:flex;gap:14px;flex-wrap:wrap}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <div class="logo">T</div>
+    <h1>Core Translate</h1>
+    <span class="ver" id="ver">v5.0.0</span>
+    <span class="grow"></span>
+    <a class="btn" href="https://github.com/yhy704708-creator/core-translate" target="_blank" rel="noopener">GitHub</a>
+    <a class="btn" href="/">الموقع</a>
+  </header>
+
+  <p class="meta">كل اتجاه حزمة نموذج مستقلة: بيان + ملفات مقسّمة (~500 كيلوبايت للملف). المكتبة تنزّل النواة أولًا (~500 كيلوبايت) وتبدأ الترجمة فورًا، ثم تكمّل الباقي في الخلفية وتخزّنه في كاش المتصفح. المكتبة هي المشغّل الوحيد.</p>
+
+  <h2><span class="n">1</span> اللغات والاتجاهات</h2>
+  <div class="card" style="padding:0;overflow:hidden">
+    <table id="dirs">
+      <thead><tr><th>الاتجاه</th><th>الحزمة</th><th>الإصدار</th><th>المدخلات</th><th>الحجم</th><th>الحالة</th></tr></thead>
+      <tbody><tr><td colspan="6" class="meta" style="padding:16px">بيتحمّل…</td></tr></tbody>
+    </table>
+  </div>
+  <p class="note" id="langNote"><span id="langLine">جارٍ الحساب…</span></p>
+
+  <h2><span class="n">2</span> حزم النماذج وملفاتها</h2>
+  <div class="row" style="margin:0 0 10px">
+    <select id="langFilter" style="max-width:280px"><option value="">كل اللغات</option></select>
+    <span class="meta" id="packsSummary"></span>
+  </div>
+  <div id="packs"></div>
+
+  <h2><span class="n">3</span> الاستخدام من المكتبة</h2>
+  <pre>// كل شيء من المكتبة: هي اللي تحدد الاتجاه وتنزّل الحزمة وتشغّل النموذج
+await CorePacks.open('ar', 'en', {
+  onFirst: p =&gt; console.log('بدأنا الترجمة عند', p.percent + '%'),   // النواة جاهزة
+  onComplete: p =&gt; console.log('اكتملت الحزمة', p.entries, 'مدخل')
+});
+CoreTranslate.translate('الطلاب يدرسون في الجامعات', { to: 'en' });
+
+// أو نداء واحد يضمن جاهزية الحزمة ثم يترجم
+await CorePacks.translate('This book is new', { to: 'ar' });</pre>
+  <p class="note">تحميل ملف واحد مباشرة: <span class="k">packs/ar-en/0-dict-ar-core-00.txt</span> — كل ملف قاموس بصيغة <span class="k">مصدر|هدف</span>، والعبارات والجمل بنفس الصيغة.</p>
+
+  <h2><span class="n">4</span> جرّب الحزم مباشرة</h2>
+  <div class="card">
+    <div class="row" style="margin:0 0 10px">
+      <select id="dirSel" style="max-width:260px"></select>
+      <button class="btn" id="copy">نسخ الترجمة</button>
+      <span class="meta" id="loadState">الحزمة مش محمّلة</span>
+    </div>
+    <textarea id="inp" rows="3">الطلاب يدرسون في الجامعات. هذا كتاب جديد.</textarea>
+    <div class="row">
+      <button class="btn pri" id="go">ترجم بالحزمة</button>
+      <button class="btn" id="clr">مسح الكاش</button>
+    </div>
+    <div class="chips" id="examples" style="display:flex;gap:6px;flex-wrap:wrap;margin-top:10px"></div>
+    <div class="out" id="out">النتيجة تظهر هنا…</div>
+    <div class="note" id="stat"></div>
+  </div>
+
+  <footer>
+    <span>Core Translate</span><span>·</span><span>مفتوح المصدر</span><span>·</span>
+    <a href="/">البداية</a><a href="/#demo">التجربة</a><a href="/#docs">التوثيق</a>
+    <a href="https://github.com/yhy704708-creator/core-translate" target="_blank" rel="noopener">المستودع</a>
+  </footer>
+</div>
+
+<nav class="tabs">
+  <a href="/"><span class="ic">◆</span>البداية</a>
+  <a href="/#demo"><span class="ic">⇄</span>التجربة</a>
+  <a href="/#docs"><span class="ic">▤</span>التوثيق</a>
+  <a href="/#api"><span class="ic">{}</span>API</a>
+  <a href="/#web"><span class="ic">▦</span>المواقع</a>
+  <a href="/models.html" class="on"><span class="ic">▩</span>النماذج</a>
+</nav>
+
+<script src="core-translate.js"></script>
+<script src="pack-loader.js"></script>
+<script>
+(function () {
+  var $ = function (id) { return document.getElementById(id); };
+  var mb = function (b) { return (b / 1048576).toFixed(2) + ' MB'; };
+  var kb = function (b) { return Math.round(b / 1024) + ' KB'; };
+
+  function el(tag, cls, txt) { var e = document.createElement(tag); if (cls) e.className = cls; if (txt != null) e.textContent = txt; return e; }
+
+  fetch('packs/index.json').then(function (r) { return r.json(); }).then(function (idx) {
+    window.__packsIdx = idx;
+    return Promise.all(idx.packs.map(function (p) {
+      return fetch('packs/' + p.id + '/manifest.json').then(function (r) { return r.json(); }).then(function (m) { return { p: p, m: m }; });
+    }));
+  }).then(function (list) {
+    var tb = $('dirs').querySelector('tbody');
+    tb.innerHTML = '';
+    var packsEl = $('packs');
+    packsEl.innerHTML = '';
+    var sel = $('langFilter');
+    if (sel && !sel.dataset.ready) {
+      var langs = {};
+      list.forEach(function (o) {
+        var other = o.m.from === 'ar' ? o.m.to : o.m.from;
+        langs[other] = o.m.language || other;
+      });
+      Object.keys(langs).sort().forEach(function (code) {
+        var op = document.createElement('option');
+        op.value = code; op.textContent = langs[code] + ' (' + code + ')';
+        sel.appendChild(op);
+      });
+      sel.dataset.ready = '1';
+      sel.onchange = function () {
+        var v = sel.value;
+        Array.prototype.forEach.call(document.querySelectorAll('#packs .pack, #dirs tbody tr'), function (n) {
+          var lg = String(n.dataset.lang || '').split('>');
+          n.style.display = (!v || lg.indexOf(v) >= 0) ? '' : 'none';
+        });
+      };
+      var totalMB = list.reduce(function (a, o) { return a + o.m.totals.bytes; }, 0);
+      var totalBr = list.reduce(function (a, o) { return a + o.m.totals.brotli; }, 0);
+      var lineEl = $('langLine');
+      if (lineEl) {
+        var names = Object.keys(langs).map(function (c) { return langs[c]; });
+        lineEl.textContent = 'اللغات المدعومة: ' + names.length + ' (' + names.join('، ') + ') — الاتجاهات: ' + list.length + '، كل اتجاه حزمة مستقلة ببيانها وملفاتها وحزمة .coremodel واحدة.';
+      }
+      $('packsSummary').textContent = list.length + ' حزمة · ' + Object.keys(langs).length + ' لغة · ' + mb(totalMB) + ' خام · ' + mb(totalBr) + ' مضغوط';
+    }
+    list.forEach(function (o) {
+      var m = o.m;
+      var tr = document.createElement('tr');
+      tr.innerHTML = '<td><strong>' + m.title + '</strong></td>' +
+        '<td class="k">' + m.id + '</td>' +
+        '<td class="k">' + m.version + '</td>' +
+        '<td class="k">' + m.totals.entries.toLocaleString('en') + '</td>' +
+        '<td class="k">' + mb(m.totals.bytes) + ' · ' + mb(m.totals.brotli) + ' مضغوط</td>' +
+        '<td><span class="pill live">جاهز</span>' + (m.coverage != null ? ' <span class="pill" style="background:#173a2a;color:#7ee2a8">' + m.coverage + '٪</span>' : '') + '</td>';
+      tr.dataset.lang = m.from + '>' + m.to;
+      tb.appendChild(tr);
+
+      var box = el('div', 'pack');
+      box.dataset.lang = m.from + '>' + m.to;
+      var hd = el('div', 'hd');
+      hd.appendChild(el('strong', null, m.title));
+      hd.appendChild(el('span', 'k', m.id));
+      hd.appendChild(el('span', 'pill live', m.totals.files + ' ملف'));
+      hd.appendChild(el('span', 'meta', mb(m.totals.bytes) + ' (' + mb(m.totals.brotli) + ' مضغوط)'));
+      hd.appendChild(el('span', 'meta', m.totals.entries.toLocaleString('en') + ' مدخل'));
+      if (m.coverage != null) hd.appendChild(el('span', 'pill', 'تغطية ' + m.coverage + '٪'));
+      hd.onclick = function () { box.classList.toggle('open'); };
+      var body = el('div', 'body');
+
+      var files = el('div', 'files');
+      var head = el('div', 'frow');
+      head.innerHTML = '<span class="nm">الملف</span><span class="sz">الحجم</span><span class="sz">مضغوط</span><span class="sz">تنزيل</span>';
+      files.appendChild(head);
+      m.files.forEach(function (f) {
+        var row = el('div', 'frow');
+        var nm = el('span', 'nm', f.name);
+        nm.title = f.label;
+        row.appendChild(nm);
+        row.appendChild(el('span', 'sz', kb(f.bytes)));
+        row.appendChild(el('span', 'sz', kb(f.brotli)));
+        var a = document.createElement('a');
+        a.href = 'packs/' + m.id + '/' + f.name;
+        a.textContent = 'تحميل';
+        a.setAttribute('download', f.name);
+        row.appendChild(a);
+        files.appendChild(row);
+      });
+      body.appendChild(files);
+
+      var acts = el('div', 'row');
+      var man = document.createElement('a');
+      man.className = 'btn'; man.href = 'packs/' + m.id + '/manifest.json';
+      man.textContent = 'البيان manifest.json'; man.setAttribute('download', 'manifest.json');
+      acts.appendChild(man);
+      var first = m.files[0];
+      var core = document.createElement('a');
+      core.className = 'btn'; core.href = 'packs/' + m.id + '/' + first.name;
+      core.textContent = 'النواة (' + kb(first.bytes) + ')'; core.setAttribute('download', first.name);
+      acts.appendChild(core);
+      if (m.bundle) {
+        var bun = document.createElement('a');
+        bun.className = 'btn';
+        bun.style.background = 'var(--blue, #3478E8)';
+        bun.style.color = '#fff';
+        bun.href = 'packs/' + m.id + '/' + m.bundle.name;
+        bun.textContent = 'تحميل الحزمة كاملة · ' + m.bundle.mb + ' MB';
+        bun.setAttribute('download', m.id + '.coremodel');
+        acts.appendChild(bun);
+      }
+      body.appendChild(acts);
+      body.appendChild(el('p', 'note', 'حجم النموذج كامل لهذا الاتجاه: ' + (m.model_mb || mb(m.totals.bytes)) + ' MB خام · ' + (m.model_mb_compressed || mb(m.totals.brotli)) + ' MB مضغوط · ملف واحد بصيغة .coremodel (ليست ZIP)'));
+      body.appendChild(el('p', 'note', "تشغيل الحزمة على جهازك: const buf = await (await fetch('" + m.id + ".coremodel')).arrayBuffer(); await CorePacks.openBundle(buf); CorePacks.translateIn('...','" + m.from + "','" + m.to + "')"));
+      body.appendChild(el('p', 'note', 'الملف الأول يكفي لبدء الترجمة: المكتبة تنزّله وحده أولًا ثم تكمّل بقية الملفات في الخلفية.'));
+
+      box.appendChild(hd);
+      box.appendChild(body);
+      packsEl.appendChild(box);
+    });
+    $('langNote').textContent = 'عدد اللغات المدعومة حاليًا: ٢ (العربية، الإنجليزية) — الاتجاهات: ' + list.length + '. العربية ← الصينية والصينية ← العربية في الخطة التالية بنفس الهيكل (حزمة مستقلة لكل اتجاه).';
+  }).catch(function (e) {
+    $('packs').textContent = 'تعذّر تحميل بيانات الحزم: ' + e.message;
+  });
+
+  var opened = {};
+  var EX = {
+    'ar-en': ['الطلاب يدرسون في الجامعات. هذا كتاب جديد.', 'عايز اروح البيت دلوقتي'],
+    'en-ar': ['The students study at the university. This is a new book.', 'I want to go home now.'],
+    'ar-fr': ['أنا أريد كتاب جديد.', 'المدينة كبيرة.', 'شكرا يا صديقي.'],
+    'fr-ar': ['bonjour, je veux un livre', 'la ville est grande'],
+    'ar-es': ['أنا أريد ماء.', 'الطريق طويل.'],
+    'es-ar': ['hola, quiero un libro', 'la ciudad es grande'],
+    'ar-de': ['أنا أريد كتاب.', 'البيت كبير.'],
+    'de-ar': ['hallo, ich will ein Buch', 'die Stadt ist groß'],
+    'ar-tr': ['أنا طالب.', 'الماء بارد.'],
+    'tr-ar': ['merhaba, bir kitap istiyorum', 'şehir büyük'],
+    'ar-zh': ['مرحبا، أين المستشفى', 'الكتاب جديد.'],
+    'zh-ar': ['你好，我要一本书', '城市很大']
+  };
+
+  function fillSelect(list) {
+    var sel = $('dirSel');
+    sel.innerHTML = '';
+    list.forEach(function (p) {
+      var o = document.createElement('option');
+      o.value = p.from + '|' + p.to;
+      o.textContent = p.title || (p.from + ' ← ' + p.to);
+      sel.appendChild(o);
+    });
+  }
+
+  function showExamples() {
+    var key = $('dirSel').value.replace('|', '-');
+    var box = $('examples');
+    box.innerHTML = '';
+    (EX[key] || []).forEach(function (t) {
+      var b = document.createElement('button');
+      b.className = 'btn';
+      b.style.fontSize = '12px';
+      b.textContent = t.length > 34 ? t.slice(0, 34) + '…' : t;
+      b.onclick = function () { $('inp').value = t; run(); };
+      box.appendChild(b);
+    });
+  }
+
+  function openPack(from, to) {
+    var id = from + '-' + to;
+    if (opened[id]) return Promise.resolve();
+    opened[id] = true;
+    return CorePacks.open(from, to, {
+      onFirst: function (p) { $('loadState').textContent = 'النواة جاهزة (' + p.percent + '%)'; },
+      onComplete: function (p) {
+        $('loadState').textContent = 'الحزمة كاملة ' + p.percent + '% · ' + p.totalEntries.toLocaleString('en') + ' مدخل';
+      },
+      onProgress: function (p) { if (p.status !== 'complete') $('loadState').textContent = 'بينزّل ' + p.percent + '%'; }
+    }).done;
+  }
+
+  async function run() {
+    var parts = $('dirSel').value.split('|');
+    var from = parts[0], to = parts[1];
+    var text = $('inp').value.trim();
+    if (!text) return;
+    $('out').textContent = 'بيترجم…';
+    var t0 = performance.now();
+    await openPack(from, to);
+    var t1 = performance.now();
+    var res = await CorePacks.translateIn(text, from, to);
+    var t2 = performance.now();
+    $('out').textContent = res.text || '—';
+    $('stat').textContent = 'تجهيز الحزمة ' + Math.round(t1 - t0) + 'ms · الترجمة ' + Math.round(t2 - t1) + 'ms' +
+      ' · تغطية ' + (res.coverage == null ? '—' : res.coverage + '%') + ' · المحرك ' + res.engine;
+  }
+
+  $('go').onclick = run;
+  $('dirSel').onchange = function () {
+    var parts = $('dirSel').value.split('|');
+    $('loadState').textContent = opened[parts[0] + '-' + parts[1]] ? 'الحزمة محمّلة' : 'الحزمة مش محمّلة';
+    $('inp').value = (EX[parts[0] + '-' + parts[1]] || [''])[0];
+    showExamples();
+  };
+  $('copy').onclick = function () {
+    var txt = $('out').textContent, btn = this;
+    function done() { btn.textContent = 'اتنسخت ✓'; setTimeout(function () { btn.textContent = 'نسخ الترجمة'; }, 1500); }
+    function fallback() {
+      var ta = document.createElement('textarea');
+      ta.value = txt; document.body.appendChild(ta); ta.select();
+      try { document.execCommand('copy'); done(); } catch (e) { btn.textContent = 'انسخ يدويًا'; }
+      document.body.removeChild(ta);
+    }
+    if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(txt).then(done, fallback);
+    else fallback();
+  };
+  $('clr').onclick = async function () {
+    await CorePacks.clearCache();
+    opened = {};
+    $('loadState').textContent = 'اتمسح الكاش — التحميل هيعيد من الأول';
+    $('stat').textContent = '';
+  };
+
+  /* تعبئة قائمة الاتجاهات من فهرس الحزم بعد ما يتحمّل */
+  var origThen = null;
+  function afterIndex() {
+    if (!window.__packsIdx) return;
+    fillSelect(window.__packsIdx.packs);
+    $('inp').value = (EX['ar-en'] || [''])[0];
+    showExamples();
+  }
+  setInterval(function () { if (window.__packsIdx && !$('dirSel').options.length) afterIndex(); }, 200);
+})();
+</script>
+</body>
+</html>

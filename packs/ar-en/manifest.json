@@ -1,0 +1,191 @@
+{
+  "id": "ar-en",
+  "from": "ar",
+  "to": "en",
+  "title": "عربي ← إنجليزي",
+  "version": "1.0.0",
+  "runner": "core-translate",
+  "runner_min": "4.3.0",
+  "shard_target_bytes": 512000,
+  "files": [
+    {
+      "name": "0-dict-ar-core-00.txt",
+      "kind": "dict",
+      "priority": 0,
+      "label": "نواة الكلمات الوظيفية",
+      "source": "ar-core.txt",
+      "bytes": 10076,
+      "brotli": 3794,
+      "entries": 569,
+      "sha256": "fe2a12f06d269808"
+    },
+    {
+      "name": "1-dict-ar-colloquial-00.txt",
+      "kind": "dict",
+      "priority": 1,
+      "label": "عامية مصرية/خليجية/شامية",
+      "source": "ar-colloquial.txt",
+      "bytes": 8569,
+      "brotli": 2930,
+      "entries": 401,
+      "sha256": "877c3232ca6b90ea"
+    },
+    {
+      "name": "1-dict-ar-domain-00.txt",
+      "kind": "dict",
+      "priority": 1,
+      "label": "مجالات",
+      "source": "ar-domain.txt",
+      "bytes": 3733,
+      "brotli": 1434,
+      "entries": 171,
+      "sha256": "1acf1d95b33dc464"
+    },
+    {
+      "name": "1-dict-ar-fix-00.txt",
+      "kind": "dict",
+      "priority": 1,
+      "label": "تصحيحات",
+      "source": "ar-fix.txt",
+      "bytes": 2198,
+      "brotli": 740,
+      "entries": 91,
+      "sha256": "c2a30d2cbd65abcd"
+    },
+    {
+      "name": "1-dict-ar-glossary-00.txt",
+      "kind": "dict",
+      "priority": 1,
+      "label": "مصطلحات",
+      "source": "ar-glossary.txt",
+      "bytes": 5227,
+      "brotli": 1427,
+      "entries": 192,
+      "sha256": "0fb98c487876776e"
+    },
+    {
+      "name": "1-dict-ar-idioms-00.txt",
+      "kind": "dict",
+      "priority": 1,
+      "label": "تعبيرات اصطلاحية",
+      "source": "ar-idioms.txt",
+      "bytes": 2774,
+      "brotli": 976,
+      "entries": 98,
+      "sha256": "1c069193b12ed366"
+    },
+    {
+      "name": "1-dict-ar-tech-00.txt",
+      "kind": "dict",
+      "priority": 1,
+      "label": "تقني",
+      "source": "ar-tech.txt",
+      "bytes": 6232,
+      "brotli": 1970,
+      "entries": 259,
+      "sha256": "8fcd71de70e7e019"
+    },
+    {
+      "name": "2-dict-ar-knowledge-00.txt",
+      "kind": "dict",
+      "priority": 2,
+      "label": "معرفة عامة",
+      "source": "ar-knowledge.txt",
+      "bytes": 10254,
+      "brotli": 3432,
+      "entries": 393,
+      "sha256": "4594602bfc7689ed"
+    },
+    {
+      "name": "2-phrase-ar-en-phrases-00.txt",
+      "kind": "phrase",
+      "priority": 2,
+      "label": "عبارات",
+      "source": "ar-en-phrases.txt",
+      "bytes": 63333,
+      "brotli": 16959,
+      "entries": 1929,
+      "sha256": "ac4ff52bdf229752"
+    },
+    {
+      "name": "3-dict-ar-en-dict-00.txt",
+      "kind": "dict",
+      "priority": 3,
+      "label": "القاموس الكبير — جزء 1",
+      "source": "ar-en-dict.txt",
+      "bytes": 511997,
+      "brotli": 182593,
+      "entries": 18088,
+      "sha256": "1b43b627d72e3988"
+    },
+    {
+      "name": "3-dict-ar-en-dict-01.txt",
+      "kind": "dict",
+      "priority": 3,
+      "label": "القاموس الكبير — جزء 2",
+      "source": "ar-en-dict.txt",
+      "bytes": 511997,
+      "brotli": 183184,
+      "entries": 22055,
+      "sha256": "291de6f974055f1a"
+    },
+    {
+      "name": "3-dict-ar-en-dict-02.txt",
+      "kind": "dict",
+      "priority": 3,
+      "label": "القاموس الكبير — جزء 3",
+      "source": "ar-en-dict.txt",
+      "bytes": 511985,
+      "brotli": 181400,
+      "entries": 23971,
+      "sha256": "80ee04a56b29310a"
+    },
+    {
+      "name": "3-dict-ar-en-dict-03.txt",
+      "kind": "dict",
+      "priority": 3,
+      "label": "القاموس الكبير — جزء 4",
+      "source": "ar-en-dict.txt",
+      "bytes": 45219,
+      "brotli": 15623,
+      "entries": 1792,
+      "sha256": "87d9ca38f1ee60a8"
+    },
+    {
+      "name": "4-sentence-ar-en-sentences-00.txt",
+      "kind": "sentence",
+      "priority": 4,
+      "label": "ذاكرة الجمل — جزء 1",
+      "source": "ar-en-sentences.txt",
+      "bytes": 511921,
+      "brotli": 126370,
+      "entries": 8730,
+      "sha256": "d99b135a11102091"
+    },
+    {
+      "name": "4-sentence-ar-en-sentences-01.txt",
+      "kind": "sentence",
+      "priority": 4,
+      "label": "ذاكرة الجمل — جزء 2",
+      "source": "ar-en-sentences.txt",
+      "bytes": 321180,
+      "brotli": 85617,
+      "entries": 3036,
+      "sha256": "686716e6c2d76254"
+    }
+  ],
+  "totals": {
+    "bytes": 2526695,
+    "brotli": 808449,
+    "entries": 81775,
+    "files": 15
+  },
+  "bundle": {
+    "name": "model.coremodel",
+    "bytes": 2528403,
+    "mb": 2.41,
+    "sha256": "3c2f1a8c87208be7df4e4a74b6e839d2a09f64acc554c27a53c61d5138423edd"
+  },
+  "model_mb": 2.41,
+  "model_mb_compressed": 0.77
+}

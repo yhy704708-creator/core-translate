@@ -1,0 +1,259 @@
+قسم|section;part;department
+أقسام|sections
+مرتبط|linked;related;connected
+مرتبطة|linked;related
+بمحرك|with the engine
+محرك|engine;motor
+محرك البحث|search engine
+البحث|search
+فلتر|filter
+فلاتر|filters
+خصائص|features;properties
+خاصية|feature;property
+وظائف|functions;features
+واجهة|interface;front end
+واجهات|interfaces
+قاعدة بيانات|database
+قواعد بيانات|databases
+مستخدم|user
+مستخدمين|users
+حساب|account;calculation
+حسابات|accounts
+إعدادات|settings
+اعدادات|settings
+خيارات|options
+خيار|option
+نتائج|results
+صفحة|page
+صفحات|pages
+موقع|website;site
+تطبيق|app;application
+تطبيقات|apps;applications
+منصة|platform
+منصات|platforms
+مشاريع|projects
+كود|code
+برمجة|programming
+مبرمج|programmer;developer
+مطور|developer
+تطوير|development
+نسخة|version;copy
+إصدار|release;version
+تحديث|update
+تحميل|download
+رفع|upload
+رابط|link
+روابط|links
+ملف|file
+ملفات|files
+مجلد|folder
+صور|images
+نص|text
+نصوص|texts
+لغة|languages;language
+لغات|languages
+ترجمة|translation
+مترجم|translator
+كلمة|word
+كلمات|words
+جملة|sentence
+جمل|sentences
+فقرة|paragraph
+فقرات|paragraphs
+معنى|meaning
+سياق|context
+قواعد|grammar;rules
+قاعدة|rule;base
+أخطاء|errors
+دقيق|accurate;precise
+دقة|accuracy;precision
+سرعة|speed
+أداء|performance
+جودة|quality
+محرك بحث داخلي|internal search engine
+هنعمل|we will make;we will do
+هعمل|i will do;i will make
+هيكون|will be
+هتكون|will be
+هتيجي|she will come
+هنسأل|we will ask
+هنجرب|we will try
+هيبقى|will be
+هتفضل|will stay
+أساسي|basic;essential
+أساسية|basic;essential
+متقدم|advanced
+مجاني|free
+مدفوع|paid
+سحابي|cloud
+أونلاين|online
+أوفلاين|offline
+انترنت|internet
+شبكة|network
+اتصال|connection
+أمان|security
+خصوصية|privacy
+صلاحية|permission
+تسجيل|registration;login
+دخول|login;entry
+خروج|logout
+كلمة المرور|password
+بريد|email;mail
+إشعار|notification
+تنبيه|alert
+قائمة|list;menu
+جدول|table;schedule
+تقارير|reports
+سجل|log;record
+تاريخ|date;history
+عدد|number;count
+نسبة|percentage;ratio
+مثال|example
+أمثلة|examples
+بحث علمي|research paper
+عالم|world;scientist
+تقنية|technology
+تكنولوجيا|technology
+ذكاء|intelligence
+اصطناعي|artificial
+ذكاء اصطناعي|artificial intelligence
+شبكة عصبية|neural network
+شبكات عصبية|neural networks
+تدريب|training
+نموذج|model
+نماذج|models
+بيانات تدريب|training data
+خوارزمية|algorithm
+دالة|function
+متغير|variable
+مصفوفة|array;matrix
+كائن|object
+حلقة|loop
+شرط|condition
+حزمة|package
+واجهة برمجة|API
+سيرفر|server
+خادم|server
+استضافة|hosting
+نطاق|domain
+نسخ احتياطي|backup
+أداء عالي|high performance
+مفتوح المصدر|open source
+مغلق|closed
+قيد التنفيذ|in progress
+مكتمل|completed
+مؤقت|temporary
+دائم|permanent
+أسرع|faster
+اسرع|faster
+لكنه|but;however
+لكن|but
+تحتاج|needs
+بالسيرفر|with the server
+مفتوحة|open
+المصدر|source
+مفتوحة المصدر|open source
+يستخدم|uses
+تعمل|works
+نفعل|we do
+أفعل|i do
+جيد|good
+جيدة|good
+أفضل|better;best
+الأفضل|the best
+أكثر|more
+أقل|less
+جدا|very
+جدًا|very
+عملت|i made;i did
+اعمل|i do;i make
+نعمل|we do;we make
+هعملها|i will do it
+هعملها لك|i will do it for you
+بنفس|with the same
+الشروط|the conditions
+شروط|conditions;terms
+المصادر|the sources
+مصادر|sources
+اعرف|know
+أعرف|know
+رايك|your opinion
+رأيك|your opinion
+رايه|his opinion
+رايهم|their opinion
+قسم البحث|the search section
+قسم التقارير|the reports section
+قسم المستخدمين|the users section
+محتاج مساعدة|i need help
+الخطه الجديده|the new plan
+الخطة الجديدة|the new plan
+خطه جديده|a new plan
+في الخطة|in the plan
+في الخطه|in the plan
+اعرف رايك|know your opinion
+عايز أعرف|i want to know
+محتاج اعرف|i need to know
+اقولك رايي|tell you my opinion
+اقولك رأيي|tell you my opinion
+ممكن تقولي|can you tell me
+ممكن تقول لي|can you tell me
+ممكن توضح|can you clarify
+ممكن توضح لي|can you clarify to me
+اشرح اكتر|explain more
+التفاصيل|the details
+تفاصيل|details
+التعليمات|the instructions
+تعليمات|instructions
+الاولويات|the priorities
+اولويات|priorities
+المهام|the tasks
+مهام|tasks
+توزيع المهام|task distribution
+توزيع|distribution
+المطورين|the developers
+مطورين|developers
+الفريق|the team
+العميل|the client
+الخادم|the server
+الخدمه|the service
+المشروع|the project
+الميزانيه|the budget
+ميزانيه|budget
+الجدول الزمني|the timeline
+الموعد النهائي|the deadline
+المراجعه|the review
+مراجعه|review
+الاختبار|the test
+اختبار|test
+الاختبارات|the tests
+الاداء|the performance
+الامان|the security
+الحمايه|the protection
+حمايه|protection
+الخصوصيه|the privacy
+الصلاحيات|the permissions
+الاعدادات|the settings
+الواجهه|the interface
+الخلفيه|the background
+المتصفح|the browser
+المتصفحات|the browsers
+الجهاز|the device
+الاجهزه|the devices
+الملفات|the files
+المجلدات|the folders
+المكتبات|the libraries
+الحزمه|the package
+الحزم|the packages
+الاصدار|the version
+النسخه|the version
+التحديث|the update
+التحديثات|the updates
+الخطة|the plan
+الخطه|the plan
+خطط|plans
+جديدة|new
+الجديدة|the new
+جديده|new
+الجديده|the new
+قديمة|old
+القديمة|the old

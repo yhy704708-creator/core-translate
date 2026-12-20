@@ -1,0 +1,48 @@
+{
+  "id": "ar-cs",
+  "from": "ar",
+  "to": "cs",
+  "title": "عربي ← التشيكية",
+  "language": "التشيكية",
+  "version": "3.0.0",
+  "runner": "core-translate",
+  "runner_min": "4.4.0",
+  "stage": "قاموس مُحاذى + محور إنجليزي",
+  "source": "OPUS: Tatoeba, QED, TED2020, WikiMatrix + قاموس عربي↔إنجليزي",
+  "license": "مفتوح المصدر حسب كل كوربوس (CC-BY / CC-BY-SA)",
+  "files": [
+    {
+      "name": "0-dict-00.txt",
+      "kind": "dict",
+      "priority": 0,
+      "bytes": 511995,
+      "brotli": 157032,
+      "entries": 29948,
+      "sha256": "80f8e32fabbf35a28712c3721238d0459cd5f147564d503f8bda0823eee97fc8"
+    },
+    {
+      "name": "0-dict-01.txt",
+      "kind": "dict",
+      "priority": 0,
+      "bytes": 295691,
+      "brotli": 95442,
+      "entries": 16930,
+      "sha256": "014b91528d1d416c3464f4a14fcdb1396b2b2f83d6ed8133fa4c71e76699e3d1"
+    }
+  ],
+  "totals": {
+    "files": 2,
+    "bytes": 807686,
+    "brotli": 252474,
+    "entries": 46878
+  },
+  "model_mb": 0.77,
+  "model_mb_compressed": 0.24,
+  "bundle": {
+    "name": "model.coremodel",
+    "bytes": 808275,
+    "mb": 0.77,
+    "sha256": "2988a2fbae5ee819ad940fc85d80e5db072642424d1682ad6066f06eb3ea354e"
+  },
+  "coverage": 90
+}

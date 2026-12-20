@@ -1,0 +1,180 @@
+مرحبا|bonjour
+صباح الخير|bonjour
+مساء الخير|bonsoir
+تصبح على خير|bonne nuit
+شكرا|merci
+من فضلك|s'il vous plaît
+آسف|désolé
+نعم|oui
+لا|non
+ربما|peut-être
+كيف حالك|comment allez-vous
+بخير|bien
+اسمي|je m'appelle
+ما اسمك|comment vous appelez-vous
+لا أفهم|je ne comprends pas
+أفهم|je comprends
+أريد|je veux
+أحتاج|j'ai besoin
+أحبك|je t'aime
+ساعدني|aidez-moi
+ما هذا|qu'est-ce que c'est
+تشرفت بلقائك|enchanté
+مبروك|félicitations
+أهلا وسهلا|bienvenue
+إلى اللقاء|au revoir
+أين|où
+متى|quand
+لماذا|pourquoi
+كيف|comment
+كم|combien
+من|qui
+ماذا|quoi
+هنا|ici
+هناك|là
+الآن|maintenant
+اليوم|aujourd'hui
+غدا|demain
+أمس|hier
+دائما|toujours
+أبدا|jamais
+كثير|beaucoup
+قليل|peu
+جدا|très
+أيضا|aussi
+لكن|mais
+لأن|parce que
+مع|avec
+بدون|sans
+قبل|avant
+بعد|après
+واحد|un
+اثنان|deux
+ثلاثة|trois
+أربعة|quatre
+خمسة|cinq
+ستة|six
+سبعة|sept
+ثمانية|huit
+تسعة|neuf
+عشرة|dix
+مئة|cent
+ألف|mille
+كتاب|livre
+ماء|eau
+خبز|pain
+بيت|maison
+مدرسة|école
+جامعة|université
+معلم|professeur
+طالب|étudiant
+مدينة|ville
+دولة|pays
+طريق|route
+سيارة|voiture
+يوم|jour
+ليل|nuit
+صباح|matin
+مساء|soir
+وقت|temps
+سنة|année
+شهر|mois
+أسبوع|semaine
+مال|argent
+عمل|travail
+طعام|nourriture
+اسم|nom
+صديق|ami
+عائلة|famille
+أم|mère
+أب|père
+أخ|frère
+أخت|sœur
+طفل|enfant
+رجل|homme
+امرأة|femme
+ناس|gens
+عالم|monde
+لغة|langue
+كلمة|mot
+جملة|phrase
+سؤال|question
+جواب|réponse
+خبر|nouvelle
+صحة|santé
+دواء|médicament
+طبيب|médecin
+مستشفى|hôpital
+حاسوب|ordinateur
+هاتف|téléphone
+إنترنت|internet
+برنامج|programme
+بيانات|données
+شركة|entreprise
+سوق|marché
+سعر|prix
+كبير|grand
+صغير|petit
+جديد|nouveau
+قديم|ancien
+جيد|bon
+سيئ|mauvais
+جميل|beau
+صعب|difficile
+سهل|facile
+سريع|rapide
+بطيء|lent
+حار|chaud
+بارد|froid
+طويل|long
+قصير|court
+مهم|important
+صحيح|correct
+خطأ|faux
+مجاني|gratuit
+غالي|cher
+رخيص|pas cher
+أحمر|rouge
+أزرق|bleu
+أخضر|vert
+أصفر|jaune
+أسود|noir
+أبيض|blanc
+الاثنين|lundi
+الثلاثاء|mardi
+الأربعاء|mercredi
+الخميس|jeudi
+الجمعة|vendredi
+السبت|samedi
+الأحد|dimanche
+في|dans
+إلى|à
+على|sur
+عن|de
+أن|que
+أنا|je
+أنت|tu
+هو|il
+هي|elle
+نحن|nous
+هم|ils
+هذا|ceci
+هذه|cette
+ذلك|cela
+كل|tout
+بعض|quelques
+كان|était
+يكون|être
+ليس|n'est pas
+عند|chez
+لي|pour moi
+لك|pour toi
+له|pour lui
+أيضا هناك|il y a
+يا|ô
+أكون|suis
+هو يكون|est
+هم يكونون|sont
+لدي|j'ai
+يريد|veut
+أستطيع|je peux

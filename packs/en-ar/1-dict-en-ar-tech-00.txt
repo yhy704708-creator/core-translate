@@ -1,0 +1,125 @@
+application|التطبيق
+applications|التطبيقات
+store|يخزن
+stores|يخزن
+stored|مخزنة
+frequently|بكثرة
+requested|المطلوبة
+request|الطلب
+requests|الطلبات
+cache|ذاكرة تخزين مؤقت
+cached|المخزنة مؤقتاً
+caching|التخزين المؤقت
+temporarily|مؤقتاً
+return|يرجع
+returns|يرجع
+previous|السابقة
+results|النتائج
+interrupting|مقاطعة
+interrupt|يقاطع
+users|المستخدمون
+experience|تجربة
+provider|مزود الخدمة
+providers|مزودو الخدمة
+architecture|هندسة معمارية
+fallback|الاحتياطي
+backup|الاحتياطي
+services|الخدمات
+primary|الأساسي
+matrix|المصفوفة
+proxy|البروكسي
+proxies|البروكسيات
+programming|البرمجة
+instructions|التعليمات
+functions|الدوال
+error|الخطأ
+errors|الأخطاء
+log|السجل
+logs|السجلات
+response|الاستجابة
+network|الشبكة
+system|النظام
+interface|الواجهة
+memory|الذاكرة
+performance|الأداء
+security|الأمان
+test|الاختبار
+tests|الاختبارات
+files|الملفات
+pages|الصفحات
+site|الموقع
+browser|المتصفح
+device|الجهاز
+email|البريد
+password|كلمة المرور
+notification|الإشعار
+install|التثبيت
+message|الرسالة
+content|المحتوى
+dictionary|القاموس
+paragraph|الفقرة
+context|السياق
+quality|الجودة
+coverage|التغطية
+engine|المحرك
+layer|الطبقة
+layers|الطبقات
+stage|المرحلة
+stages|المراحل
+retry|إعادة المحاولة
+timeout|انتهاء المهلة
+queue|الطابور
+worker|العامل
+token|الرمز
+session|الجلسة
+cookie|الكوكي
+header|الترويسة
+endpoint|نقطة النهاية
+bug|الخلل
+deploy|النشر
+automatically|تلقائياً
+immediately|فوراً
+quickly|بسرعة
+slowly|ببطء
+correctly|بشكل صحيح
+incorrectly|بشكل خاطئ
+rarely|نادراً
+finally|أخيراً
+therefore|لذلك
+although|رغم أن
+while|بينما
+unless|إلا إذا
+according|وفقاً
+available|متاح
+unavailable|غير متاح
+successful|ناجح
+failed|فاشل
+running|يعمل
+stopped|متوقف
+enabled|مفعّل
+disabled|معطّل
+default|الافتراضي
+custom|مخصص
+internal|داخلي
+external|خارجي
+temporary|مؤقت
+permanent|دائم
+secure|آمن
+large|كبير
+want to|أريد أن
+wants to|يريد أن
+because it|لأنه
+because he|لأنه
+because she|لأنها
+because they|لأنهم
+in the city|في المدينة
+in the middle of|في وسط
+longest|الأطول
+largest|الأكبر
+oldest|الأقدم
+highest|الأعلى
+lowest|الأدنى
+best|الأفضل
+worst|الأسوأ
+greatest|الأعظم
+most important|الأهم

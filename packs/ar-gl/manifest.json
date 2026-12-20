@@ -1,0 +1,48 @@
+{
+  "id": "ar-gl",
+  "from": "ar",
+  "to": "gl",
+  "title": "عربي ← الجاليسية",
+  "language": "الجاليسية",
+  "version": "3.0.0",
+  "runner": "core-translate",
+  "runner_min": "4.4.0",
+  "stage": "قاموس مُحاذى + محور إنجليزي",
+  "source": "OPUS: Tatoeba, QED, TED2020, WikiMatrix + قاموس عربي↔إنجليزي",
+  "license": "مفتوح المصدر حسب كل كوربوس (CC-BY / CC-BY-SA)",
+  "files": [
+    {
+      "name": "0-dict-00.txt",
+      "kind": "dict",
+      "priority": 0,
+      "bytes": 511995,
+      "brotli": 150130,
+      "entries": 30706,
+      "sha256": "2738cde970163b65cb9cb5bc0d620ad9ab1e7c2e14a42c8a585e43ae93918a2f"
+    },
+    {
+      "name": "0-dict-01.txt",
+      "kind": "dict",
+      "priority": 0,
+      "bytes": 322246,
+      "brotli": 99102,
+      "entries": 18700,
+      "sha256": "cfa7d3d219f6d6d9799e22e3947f645e70636afa4bd96fd858e5a33521ee3cf8"
+    }
+  ],
+  "totals": {
+    "files": 2,
+    "bytes": 834241,
+    "brotli": 249232,
+    "entries": 49406
+  },
+  "model_mb": 0.8,
+  "model_mb_compressed": 0.24,
+  "bundle": {
+    "name": "model.coremodel",
+    "bytes": 834832,
+    "mb": 0.8,
+    "sha256": "de82a13d83d4ec20c09439fa5e2525d07e23d61218d391e030dd56bc2dad8d9d"
+  },
+  "coverage": 90
+}

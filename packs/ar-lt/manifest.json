@@ -1,0 +1,48 @@
+{
+  "id": "ar-lt",
+  "from": "ar",
+  "to": "lt",
+  "title": "عربي ← الليتوانية",
+  "language": "الليتوانية",
+  "version": "3.0.0",
+  "runner": "core-translate",
+  "runner_min": "4.4.0",
+  "stage": "قاموس مُحاذى + محور إنجليزي",
+  "source": "OPUS: Tatoeba, QED, TED2020, WikiMatrix + قاموس عربي↔إنجليزي",
+  "license": "مفتوح المصدر حسب كل كوربوس (CC-BY / CC-BY-SA)",
+  "files": [
+    {
+      "name": "0-dict-00.txt",
+      "kind": "dict",
+      "priority": 0,
+      "bytes": 511999,
+      "brotli": 146199,
+      "entries": 31127,
+      "sha256": "7f2354f9b29da3b9637b153d51076f5d4a0ee4a8dcf3c83cca8cc37473a447a7"
+    },
+    {
+      "name": "0-dict-01.txt",
+      "kind": "dict",
+      "priority": 0,
+      "bytes": 296333,
+      "brotli": 88840,
+      "entries": 17377,
+      "sha256": "056c15fb11ad781342606e8f1004acbbb1a2d2537431a249a9a1517ba88ddfae"
+    }
+  ],
+  "totals": {
+    "files": 2,
+    "bytes": 808332,
+    "brotli": 235039,
+    "entries": 48504
+  },
+  "model_mb": 0.77,
+  "model_mb_compressed": 0.22,
+  "bundle": {
+    "name": "model.coremodel",
+    "bytes": 808925,
+    "mb": 0.77,
+    "sha256": "c51f34ccb048885068d1e0ef704981250610359a4b6f82a564b327465ce4b10c"
+  },
+  "coverage": 90
+}

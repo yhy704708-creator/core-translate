@@ -1,0 +1,48 @@
+{
+  "id": "ar-et",
+  "from": "ar",
+  "to": "et",
+  "title": "عربي ← الإستونية",
+  "language": "الإستونية",
+  "version": "3.0.0",
+  "runner": "core-translate",
+  "runner_min": "4.4.0",
+  "stage": "قاموس مُحاذى + محور إنجليزي",
+  "source": "OPUS: Tatoeba, QED, TED2020, WikiMatrix + قاموس عربي↔إنجليزي",
+  "license": "مفتوح المصدر حسب كل كوربوس (CC-BY / CC-BY-SA)",
+  "files": [
+    {
+      "name": "0-dict-00.txt",
+      "kind": "dict",
+      "priority": 0,
+      "bytes": 511997,
+      "brotli": 145348,
+      "entries": 31960,
+      "sha256": "593780078afa310635e66878ac96f45f4c56bc056429145b1145099404e74399"
+    },
+    {
+      "name": "0-dict-01.txt",
+      "kind": "dict",
+      "priority": 0,
+      "bytes": 274128,
+      "brotli": 81647,
+      "entries": 16465,
+      "sha256": "e1e706f2d6af5b951fdcd8aa4bd1578f3681e2960404abfb547b90a0d360d604"
+    }
+  ],
+  "totals": {
+    "files": 2,
+    "bytes": 786125,
+    "brotli": 226995,
+    "entries": 48425
+  },
+  "model_mb": 0.75,
+  "model_mb_compressed": 0.22,
+  "bundle": {
+    "name": "model.coremodel",
+    "bytes": 786716,
+    "mb": 0.75,
+    "sha256": "becfc5ec234609df3a58de07c7d068216139aa7d4239122f09f756e9582dcb71"
+  },
+  "coverage": 90
+}

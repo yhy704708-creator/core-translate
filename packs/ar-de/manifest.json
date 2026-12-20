@@ -1,0 +1,57 @@
+{
+  "id": "ar-de",
+  "from": "ar",
+  "to": "de",
+  "title": "عربي ← الألمانية",
+  "language": "الألمانية",
+  "version": "3.0.0",
+  "runner": "core-translate",
+  "runner_min": "4.4.0",
+  "stage": "قاموس مُحاذى + محور إنجليزي",
+  "source": "OPUS: Tatoeba, QED, TED2020, WikiMatrix + قاموس عربي↔إنجليزي",
+  "license": "مفتوح المصدر حسب كل كوربوس (CC-BY / CC-BY-SA)",
+  "files": [
+    {
+      "name": "0-dict-00.txt",
+      "kind": "dict",
+      "priority": 0,
+      "bytes": 511991,
+      "brotli": 151975,
+      "entries": 29516,
+      "sha256": "5ee6df99022cfeb3ded09ee83f5f6f2d842dee51816c726605ef64d3207c5079"
+    },
+    {
+      "name": "0-dict-01.txt",
+      "kind": "dict",
+      "priority": 0,
+      "bytes": 440968,
+      "brotli": 134243,
+      "entries": 24735,
+      "sha256": "630e7570f67e8828f62b89bd583f88fa19394a6766bfa570b8082228e9187ff1"
+    },
+    {
+      "name": "1-sent-00.txt",
+      "kind": "sentence",
+      "priority": 1,
+      "bytes": 274249,
+      "brotli": 65259,
+      "entries": 3000,
+      "sha256": "da18c4f2442c1d08b690ac6cc2c23d4e33008a7f92a1b731ee6d0336e1298466"
+    }
+  ],
+  "totals": {
+    "files": 3,
+    "bytes": 1227208,
+    "brotli": 351477,
+    "entries": 57251
+  },
+  "model_mb": 1.17,
+  "model_mb_compressed": 0.34,
+  "bundle": {
+    "name": "model.coremodel",
+    "bytes": 1227888,
+    "mb": 1.17,
+    "sha256": "dc52100822ab79485770552843fc0be394177bf81f43b0657380b4b399329c2f"
+  },
+  "coverage": 94
+}

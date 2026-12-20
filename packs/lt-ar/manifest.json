@@ -1,0 +1,38 @@
+{
+  "id": "lt-ar",
+  "from": "lt",
+  "to": "ar",
+  "title": "الليتوانية ← عربي",
+  "language": "الليتوانية",
+  "version": "3.0.0",
+  "runner": "core-translate",
+  "runner_min": "4.4.0",
+  "stage": "قاموس مُحاذى + محور إنجليزي",
+  "source": "OPUS: Tatoeba, QED, TED2020, WikiMatrix + قاموس عربي↔إنجليزي",
+  "license": "مفتوح المصدر حسب كل كوربوس (CC-BY / CC-BY-SA)",
+  "files": [
+    {
+      "name": "0-dict-00.txt",
+      "kind": "dict",
+      "priority": 0,
+      "bytes": 44563,
+      "brotli": 17806,
+      "entries": 1999,
+      "sha256": "815bcac99b36f8e36edc85b27a9d43842f767f3205f639dad4b9f7e6ccb602e8"
+    }
+  ],
+  "totals": {
+    "files": 1,
+    "bytes": 44563,
+    "brotli": 17806,
+    "entries": 1999
+  },
+  "model_mb": 0.04,
+  "model_mb_compressed": 0.02,
+  "bundle": {
+    "name": "model.coremodel",
+    "bytes": 45068,
+    "mb": 0.04,
+    "sha256": "2644fc3fcdff6bdaa1628243822f051248a68c49d21de25369b82015d4e51db7"
+  }
+}

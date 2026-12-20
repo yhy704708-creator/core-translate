@@ -1,0 +1,136 @@
+{
+ "version": "1.0.0",
+ "note": "sense table for the context engine; cues are scored against the sentence and the paragraph topic",
+ "en": [
+  { "w": "bank", "pos": "noun", "senses": [
+    { "ar": "البنك", "domain": "finance", "cues": ["money", "account", "deposit", "loan", "works", "credit", "cash", "payment"] },
+    { "ar": "ضفة", "domain": "geography", "cues": ["river", "water", "sat", "shore", "stream", "nile", "edge"] } ] },
+  { "w": "light", "pos": "noun", "senses": [
+    { "ar": "الضوء", "domain": "physics", "cues": ["turn", "on", "off", "room", "bulb", "lamp", "bright", "dark", "sun"] },
+    { "ar": "خفيف", "domain": "weight", "cues": ["bag", "very", "heavy", "weight", "easy", "lightweight", "feather"] } ] },
+  { "w": "charge", "pos": "noun", "senses": [
+    { "ar": "رسوم", "domain": "finance", "cues": ["service", "price", "fee", "cost", "high", "pay", "bill", "monthly"] },
+    { "ar": "يشحن", "domain": "technology", "cues": ["battery", "phone", "power", "cable", "charger", "electric"] },
+    { "ar": "اتهام", "domain": "law", "cues": ["theft", "accused", "court", "crime", "police", "guilty"] } ] },
+  { "w": "run", "pos": "verb", "senses": [
+    { "ar": "يدير", "domain": "business", "cues": ["company", "business", "shop", "team", "organization", "project"] },
+    { "ar": "يجري", "domain": "sport", "cues": ["morning", "fast", "race", "mile", "park", "marathon"] },
+    { "ar": "يشغّل", "domain": "technology", "cues": ["program", "software", "server", "code", "application"] } ] },
+  { "w": "set", "pos": "verb", "senses": [
+    { "ar": "جهّز", "domain": "daily", "cues": ["table", "dinner", "ready", "breakfast"] },
+    { "ar": "عيّن", "domain": "technology", "cues": ["password", "value", "option", "flag", "timer", "alarm"] },
+    { "ar": "طقم", "domain": "objects", "cues": ["a", "of", "tools", "keys", "dishes"] } ] },
+  { "w": "spring", "pos": "noun", "senses": [
+    { "ar": "الربيع", "domain": "time", "cues": ["season", "summer", "winter", "autumn", "flowers"] },
+    { "ar": "نبع", "domain": "geography", "cues": ["water", "hot", "river", "source", "mountain"] } ] },
+  { "w": "match", "pos": "noun", "senses": [
+    { "ar": "مباراة", "domain": "sport", "cues": ["football", "team", "goal", "play", "score", "won"] },
+    { "ar": "تطابق", "domain": "logic", "cues": ["exact", "pattern", "found", "search", "data"] } ] },
+  { "w": "current", "pos": "adj", "senses": [
+    { "ar": "الحالي", "domain": "time", "cues": ["year", "month", "situation", "state", "version", "now"] },
+    { "ar": "تيار", "domain": "physics", "cues": ["electric", "water", "sea", "flow", "ocean"] } ] },
+  { "w": "issue", "pos": "noun", "senses": [
+    { "ar": "مشكلة", "domain": "general", "cues": ["problem", "fix", "solve", "bug", "concern", "report"] },
+    { "ar": "عدد", "domain": "publishing", "cues": ["magazine", "newspaper", "published", "journal", "volume"] } ] },
+  { "w": "order", "pos": "noun", "senses": [
+    { "ar": "طلب", "domain": "commerce", "cues": ["placed", "shipping", "delivery", "buy", "cart", "online"] },
+    { "ar": "أمر", "domain": "authority", "cues": ["court", "gave", "command", "military", "direct"] },
+    { "ar": "ترتيب", "domain": "sequence", "cues": ["alphabetical", "correct", "sorted", "sequence", "list"] } ] },
+  { "w": "case", "pos": "noun", "senses": [
+    { "ar": "حالة", "domain": "general", "cues": ["in", "this", "special", "emergency", "worst"] },
+    { "ar": "قضية", "domain": "law", "cues": ["court", "lawyer", "judge", "trial", "police"] } ] },
+  { "w": "point", "pos": "noun", "senses": [
+    { "ar": "نقطة", "domain": "general", "cues": ["main", "key", "important", "score", "decimal"] },
+    { "ar": "وجهة نظر", "domain": "opinion", "cues": ["made", "good", "agree", "view", "argument"] } ] },
+  { "w": "fine", "pos": "adj", "senses": [
+    { "ar": "بخير", "domain": "general", "cues": ["i", "am", "feel", "thanks", "okay"] },
+    { "ar": "غرامة", "domain": "law", "cues": ["pay", "traffic", "court", "penalty", "parking"] } ] },
+  { "w": "mean", "pos": "verb", "senses": [
+    { "ar": "يعني", "domain": "general", "cues": ["what", "does", "word", "you", "this"] },
+    { "ar": "بخيل", "domain": "character", "cues": ["person", "he", "very", "money", "stingy"] } ] },
+  { "w": "state", "pos": "noun", "senses": [
+    { "ar": "الدولة", "domain": "politics", "cues": ["government", "country", "law", "official", "public"] },
+    { "ar": "حالة", "domain": "general", "cues": ["current", "mental", "physical", "condition", "solid"] } ] },
+  { "w": "plant", "pos": "noun", "senses": [
+    { "ar": "نبات", "domain": "biology", "cues": ["green", "water", "grow", "leaves", "flower", "soil"] },
+    { "ar": "مصنع", "domain": "industry", "cues": ["factory", "workers", "production", "industrial", "steel"] } ] },
+  { "w": "board", "pos": "noun", "senses": [
+    { "ar": "لوحة", "domain": "objects", "cues": ["white", "key", "wooden", "write", "black"] },
+    { "ar": "مجلس الإدارة", "domain": "business", "cues": ["directors", "members", "meeting", "company", "decision"] } ] },
+  { "w": "note", "pos": "noun", "senses": [
+    { "ar": "ملاحظة", "domain": "general", "cues": ["take", "important", "please", "read", "write"] },
+    { "ar": "ورقة نقدية", "domain": "finance", "cues": ["bank", "currency", "cash", "five", "pound", "dollar"] } ] },
+  { "w": "check", "pos": "verb", "senses": [
+    { "ar": "تحقق", "domain": "general", "cues": ["please", "again", "result", "status", "email"] },
+    { "ar": "شيك", "domain": "finance", "cues": ["bank", "pay", "amount", "write", "cash"] } ] },
+  { "w": "right", "pos": "adj", "senses": [
+    { "ar": "صحيح", "domain": "logic", "cues": ["answer", "correct", "you", "absolutely", "wrong"] },
+    { "ar": "يمين", "domain": "direction", "cues": ["turn", "left", "side", "hand", "straight"] } ] },
+  { "w": "left", "pos": "adj", "senses": [
+    { "ar": "يسار", "domain": "direction", "cues": ["turn", "right", "side", "hand"] },
+    { "ar": "ترك", "domain": "action", "cues": ["he", "she", "home", "ago", "already"] } ] },
+  { "w": "free", "pos": "adj", "senses": [
+    { "ar": "مجاني", "domain": "commerce", "cues": ["price", "cost", "download", "trial", "account"] },
+    { "ar": "حر", "domain": "general", "cues": ["man", "speech", "country", "will", "time"] } ] },
+  { "w": "power", "pos": "noun", "senses": [
+    { "ar": "الطاقة", "domain": "physics", "cues": ["electric", "solar", "energy", "plant", "consumption"] },
+    { "ar": "السلطة", "domain": "politics", "cues": ["government", "political", "authority", "president"] } ] },
+  { "w": "figure", "pos": "noun", "senses": [
+    { "ar": "رقم", "domain": "math", "cues": ["number", "sales", "data", "percent", "statistics"] },
+    { "ar": "شخصية", "domain": "people", "cues": ["public", "historical", "leader", "important"] } ] },
+  { "w": "term", "pos": "noun", "senses": [
+    { "ar": "مصطلح", "domain": "language", "cues": ["technical", "word", "meaning", "define", "search"] },
+    { "ar": "فترة", "domain": "time", "cues": ["long", "short", "year", "contract", "period"] } ] },
+  { "w": "company", "pos": "noun", "senses": [
+    { "ar": "شركة", "domain": "business", "cues": ["works", "employees", "business", "ceo", "profit"] },
+    { "ar": "رفقة", "domain": "social", "cues": ["good", "keep", "alone", "people"] } ] },
+  { "w": "practice", "pos": "noun", "senses": [
+    { "ar": "ممارسة", "domain": "general", "cues": ["in", "best", "daily", "training"] },
+    { "ar": "عيادة", "domain": "medicine", "cues": ["doctor", "medical", "clinic", "dentist"] } ] },
+  { "w": "scale", "pos": "noun", "senses": [
+    { "ar": "مقياس", "domain": "measurement", "cues": ["large", "small", "measuring", "rating", "balance"] },
+    { "ar": "نطاق", "domain": "general", "cues": ["global", "full", "wide", "project", "operation"] } ] }
+ ],
+ "ar": [
+  { "w": "بنك", "senses": [
+    { "en": "bank", "domain": "finance", "cues": ["مال", "حساب", "رصيد", "قرض", "إيداع", "دفع"] } ] },
+  { "w": "ضفة", "senses": [
+    { "en": "bank", "domain": "geography", "cues": ["نهر", "ماء", "جلس", "شاطئ", "النيل"] } ] },
+  { "w": "ضوء", "senses": [
+    { "en": "light", "domain": "physics", "cues": ["غرفة", "أطفأ", "أشعل", "مصباح", "شمس"] } ] },
+  { "w": "خفيف", "senses": [
+    { "en": "light", "domain": "weight", "cues": ["وزن", "حقيبة", "ثقيل", "سهل"] } ] },
+  { "w": "رسوم", "senses": [
+    { "en": "fee", "domain": "finance", "cues": ["خدمة", "سعر", "تكلفة", "مرتفع", "دفع", "شهر"] } ] },
+  { "w": "يشحن", "senses": [
+    { "en": "charge", "domain": "technology", "cues": ["هاتف", "بطارية", "كهرباء", "ليل"] } ] },
+  { "w": "اتهام", "senses": [
+    { "en": "charge", "domain": "law", "cues": ["سرقة", "محكمة", "شرطة", "قاض", "جريمة"] } ] },
+  { "w": "يدير", "senses": [
+    { "en": "runs", "domain": "business", "cues": ["شركة", "مشروع", "فريق", "عمل"] } ] },
+  { "w": "يجري", "senses": [
+    { "en": "runs", "domain": "sport", "cues": ["صباح", "سريع", "سباق", "ملعب"] } ] },
+  { "w": "طقم", "senses": [
+    { "en": "set", "domain": "objects", "cues": ["أدوات", "مفاتيح", "أطباق"] } ] },
+  { "w": "مباراة", "senses": [
+    { "en": "match", "domain": "sport", "cues": ["فريق", "هدف", "ملعب", "كرة", "فوز"] } ] },
+  { "w": "تيار", "senses": [
+    { "en": "current", "domain": "physics", "cues": ["كهرباء", "ماء", "بحر", "تدفق"] } ] },
+  { "w": "مشكلة", "senses": [
+    { "en": "issue", "domain": "general", "cues": ["حل", "خطأ", "تقرير", "خلل"] } ] },
+  { "w": "طلب", "senses": [
+    { "en": "order", "domain": "commerce", "cues": ["شراء", "توصيل", "سلة", "دفع"] } ] },
+  { "w": "قضية", "senses": [
+    { "en": "case", "domain": "law", "cues": ["محكمة", "قاض", "محامي", "جريمة"] } ] },
+  { "w": "مصنع", "senses": [
+    { "en": "plant", "domain": "industry", "cues": ["عمال", "إنتاج", "صناعة", "حديد"] } ] },
+  { "w": "نبات", "senses": [
+    { "en": "plant", "domain": "biology", "cues": ["أوراق", "زرع", "تربة", "زهرة", "ماء"] } ] },
+  { "w": "نقطة", "senses": [
+    { "en": "point", "domain": "general", "cues": ["رئيسية", "مهمة", "درجة"] } ] },
+  { "w": "حر", "senses": [
+    { "en": "free", "domain": "general", "cues": ["كلام", "دولة", "إرادة", "وقت"] } ] },
+  { "w": "مجاني", "senses": [
+    { "en": "free", "domain": "commerce", "cues": ["سعر", "تحميل", "تكلفة", "حساب"] } ] }
+ ]
+}

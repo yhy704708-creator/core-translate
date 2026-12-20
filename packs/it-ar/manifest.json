@@ -1,0 +1,38 @@
+{
+  "id": "it-ar",
+  "from": "it",
+  "to": "ar",
+  "title": "الإيطالية ← عربي",
+  "language": "الإيطالية",
+  "version": "3.0.0",
+  "runner": "core-translate",
+  "runner_min": "4.4.0",
+  "stage": "قاموس مُحاذى + محور إنجليزي",
+  "source": "OPUS: Tatoeba, QED, TED2020, WikiMatrix + قاموس عربي↔إنجليزي",
+  "license": "مفتوح المصدر حسب كل كوربوس (CC-BY / CC-BY-SA)",
+  "files": [
+    {
+      "name": "0-dict-00.txt",
+      "kind": "dict",
+      "priority": 0,
+      "bytes": 48688,
+      "brotli": 18548,
+      "entries": 2133,
+      "sha256": "5533fa5a2392cf362cf5c59e77429bbb4c945351f42eb34e5698543f2efdf44f"
+    }
+  ],
+  "totals": {
+    "files": 1,
+    "bytes": 48688,
+    "brotli": 18548,
+    "entries": 2133
+  },
+  "model_mb": 0.05,
+  "model_mb_compressed": 0.02,
+  "bundle": {
+    "name": "model.coremodel",
+    "bytes": 49191,
+    "mb": 0.05,
+    "sha256": "810e108cef867aadba7aa5812563e20116f84bc1ce9ef2c2dccd519d136d73b9"
+  }
+}

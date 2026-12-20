@@ -1,0 +1,47 @@
+{
+  "id": "tr-ar",
+  "from": "tr",
+  "to": "ar",
+  "title": "التركية ← عربي",
+  "language": "التركية",
+  "version": "3.0.0",
+  "runner": "core-translate",
+  "runner_min": "4.4.0",
+  "stage": "قاموس مُحاذى + محور إنجليزي",
+  "source": "OPUS: Tatoeba, QED, TED2020, WikiMatrix + قاموس عربي↔إنجليزي",
+  "license": "مفتوح المصدر حسب كل كوربوس (CC-BY / CC-BY-SA)",
+  "files": [
+    {
+      "name": "0-dict-00.txt",
+      "kind": "dict",
+      "priority": 0,
+      "bytes": 199671,
+      "brotli": 66535,
+      "entries": 10174,
+      "sha256": "e558fe9246c1fd4d542c71bac8bce70bf074c060c44a5f2bb39d26a76383984b"
+    },
+    {
+      "name": "1-sent-00.txt",
+      "kind": "sentence",
+      "priority": 1,
+      "bytes": 272954,
+      "brotli": 59416,
+      "entries": 3000,
+      "sha256": "be813c93d143e05ecb06777eb075bbc0bfa3a4601cf616945aee6da879877f0b"
+    }
+  ],
+  "totals": {
+    "files": 2,
+    "bytes": 472625,
+    "brotli": 125951,
+    "entries": 13174
+  },
+  "model_mb": 0.45,
+  "model_mb_compressed": 0.12,
+  "bundle": {
+    "name": "model.coremodel",
+    "bytes": 473216,
+    "mb": 0.45,
+    "sha256": "d840835d7b710b1f12a05e787835dd9006a7048445466b83524c3ddfea9347b6"
+  }
+}

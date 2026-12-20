@@ -1,0 +1,38 @@
+{
+  "id": "uk-ar",
+  "from": "uk",
+  "to": "ar",
+  "title": "الأوكرانية ← عربي",
+  "language": "الأوكرانية",
+  "version": "3.0.0",
+  "runner": "core-translate",
+  "runner_min": "4.4.0",
+  "stage": "قاموس مُحاذى + محور إنجليزي",
+  "source": "OPUS: Tatoeba, QED, TED2020, WikiMatrix + قاموس عربي↔إنجليزي",
+  "license": "مفتوح المصدر حسب كل كوربوس (CC-BY / CC-BY-SA)",
+  "files": [
+    {
+      "name": "0-dict-00.txt",
+      "kind": "dict",
+      "priority": 0,
+      "bytes": 59204,
+      "brotli": 20111,
+      "entries": 2040,
+      "sha256": "321854e646698eb0e8161c7bc5f382051ff4048bdc546426874da2a0b1326952"
+    }
+  ],
+  "totals": {
+    "files": 1,
+    "bytes": 59204,
+    "brotli": 20111,
+    "entries": 2040
+  },
+  "model_mb": 0.06,
+  "model_mb_compressed": 0.02,
+  "bundle": {
+    "name": "model.coremodel",
+    "bytes": 59709,
+    "mb": 0.06,
+    "sha256": "85d7fc160a2fe45d1b9b24631c4293d33864c6c247915ed9ae35fcf0d34cba0b"
+  }
+}

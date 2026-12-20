@@ -1,0 +1,38 @@
+{
+  "id": "fi-ar",
+  "from": "fi",
+  "to": "ar",
+  "title": "الفنلندية ← عربي",
+  "language": "الفنلندية",
+  "version": "3.0.0",
+  "runner": "core-translate",
+  "runner_min": "4.4.0",
+  "stage": "قاموس مُحاذى + محور إنجليزي",
+  "source": "OPUS: Tatoeba, QED, TED2020, WikiMatrix + قاموس عربي↔إنجليزي",
+  "license": "مفتوح المصدر حسب كل كوربوس (CC-BY / CC-BY-SA)",
+  "files": [
+    {
+      "name": "0-dict-00.txt",
+      "kind": "dict",
+      "priority": 0,
+      "bytes": 52696,
+      "brotli": 20338,
+      "entries": 2213,
+      "sha256": "6a2386df280a87fc048a4fbc162cb06be8de45bb716a5b4ac7c090f786767d28"
+    }
+  ],
+  "totals": {
+    "files": 1,
+    "bytes": 52696,
+    "brotli": 20338,
+    "entries": 2213
+  },
+  "model_mb": 0.05,
+  "model_mb_compressed": 0.02,
+  "bundle": {
+    "name": "model.coremodel",
+    "bytes": 53199,
+    "mb": 0.05,
+    "sha256": "fbc178b28694fc062c09e7a99b9c5fd6c992fabc4f81bd7b12f14bed3cfe7710"
+  }
+}

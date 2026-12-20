@@ -1,0 +1,227 @@
+i|أنا
+you|أنت
+he|هو
+she|هي
+we|نحن
+they|هم
+want|أريد
+need|أحتاج
+go|أذهب
+come|تعال
+take|خذ
+give|أعط
+see|أرى
+know|أعرف
+say|أقول
+work|أعمل
+home|البيت
+house|بيت
+car|سيارة
+money|مال
+phone|هاتف
+time|وقت
+day|يوم
+night|ليل
+morning|صباح
+good|جيد
+bad|سيئ
+big|كبير
+small|صغير
+new|جديد
+old|قديم
+now|الآن
+later|لاحقاً
+today|اليوم
+tomorrow|غداً
+yesterday|أمس
+friend|صديق
+game|لعبة
+file|ملف
+internet|الإنترنت
+open|افتح
+fast|سريع
+slow|بطيء
+easy|سهل
+hard|صعب
+beautiful|جميل
+happy|سعيد
+sad|حزين
+please|من فضلك
+thanks|شكراً
+sorry|آسف
+yes|نعم
+no|لا
+why|لماذا
+where|أين
+when|متى
+how|كيف
+what|ماذا
+who|من
+because|لأن
+but|لكن
+also|أيضاً
+very|جداً
+with|مع
+without|بدون
+from|من
+to|إلى
+in|في
+on|على
+about|عن
+the|ال
+and|و
+or|أو
+not|ليس
+this|هذا
+that|ذلك
+my|لي
+your|لك
+let's|يلا
+let us|دعنا
+okay|تمام
+alright|تمام
+gonna|هحاول
+gotta|لازم
+wanna|عايز
+kinda|نوعا ما
+yeah|أيوب
+nope|لأ
+dude|يا صاحبي
+bro|يا صاحبي
+buddy|يا صاحبي
+mate|يا صاحبي
+hey|يا
+hi|أهلاً
+hello|أهلاً
+bye|سلام
+see you|أشوفك بعدين
+good morning|صباح الخير
+good night|تصبح على خير
+thank you|شكراً
+thanks a lot|شكراً جزيلاً
+you're welcome|العفو
+no problem|مفيش مشكلة
+excuse me|لو سمحت
+i'm sorry|أنا آسف
+how are you|إزيك
+what's up|إيه الأخبار
+i don't know|أنا مش عارف
+i think|أنا أظن
+i guess|أنا أفترض
+maybe|ممكن
+of course|طبعاً
+sure|أكيد
+exactly|بالظبط
+right now|دلوقتي
+later|بعدين
+soon|قريباً
+always|دايماً
+never|أبداً
+sometimes|ساعات
+usually|غالباً
+a lot|كتير
+a little|شوية
+very|قوي
+too much|كتير أوي
+enough|خلاص كفاية
+let's go|يلا بينا
+let's start|يلا نبدأ
+wait|استنى
+come here|تعالى هنا
+go there|روح هناك
+look|بص
+listen|اسمع
+tell me|قولي
+show me|وريني
+help me|ساعدني
+give me|هاتلي
+send me|ابعتلي
+call me|كلمني
+i need help|محتاج مساعدة
+can you help me|ممكن تساعدني
+can you explain|ممكن تشرح
+i understand|فهمت
+i don't understand|مش فاهم
+repeat please|كرر لو سمحت
+say it again|قول تاني
+what do you mean|تقصد إيه
+what is this|ده إيه
+where is it|فينه
+how much|بكام
+how many|كام واحد
+why not|ليه لأ
+because|عشان
+but|بس
+also|كمان
+however|بس
+so|فـ
+then|بعدين
+after that|بعد كده
+before that|قبل كده
+first|أول حاجة
+second|تاني حاجة
+last|آخر حاجة
+problem|مشكلة
+solution|حل
+idea|فكرة
+plan|خطة
+step|خطوة
+goal|هدف
+result|نتيجة
+example|مثال
+question|سؤال
+answer|إجابة
+work|شغل
+time|وقت
+money|فلوس
+people|ناس
+world|دنيا
+life|حياة
+day|يوم
+week|أسبوع
+month|شهر
+year|سنة
+server|سيرفر
+website|موقع
+page|صفحة
+app|تطبيق
+file|ملف
+folder|فولدر
+image|صورة
+video|فيديو
+link|رابط
+code|كود
+developer|مطور
+user|مستخدم
+account|حساب
+settings|إعدادات
+search|بحث
+filter|فلتر
+data|بيانات
+database|قاعدة بيانات
+section|قسم
+part|جزء
+feature|خاصية
+function|وظيفة
+version|نسخة
+update|تحديث
+download|تحميل
+upload|رفع
+open|افتح
+close|اقفل
+start|ابدأ
+stop|وقف
+continue|كمل
+try|جرب
+fix|صلح
+build|ابني
+make|اعمل
+do|اعمل
+use|استخدم
+need|محتاج
+want|عايز
+can|ممكن
+must|لازم
+should|لازم
+will|هـ
+would|كان هـ

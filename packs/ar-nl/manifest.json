@@ -1,0 +1,48 @@
+{
+  "id": "ar-nl",
+  "from": "ar",
+  "to": "nl",
+  "title": "عربي ← الهولندية",
+  "language": "الهولندية",
+  "version": "3.0.0",
+  "runner": "core-translate",
+  "runner_min": "4.4.0",
+  "stage": "قاموس مُحاذى + محور إنجليزي",
+  "source": "OPUS: Tatoeba, QED, TED2020, WikiMatrix + قاموس عربي↔إنجليزي",
+  "license": "مفتوح المصدر حسب كل كوربوس (CC-BY / CC-BY-SA)",
+  "files": [
+    {
+      "name": "0-dict-00.txt",
+      "kind": "dict",
+      "priority": 0,
+      "bytes": 511985,
+      "brotli": 155881,
+      "entries": 29767,
+      "sha256": "8783eea9fc15659311637465405c42526f80c4853b4f78bc300ab97274f6783e"
+    },
+    {
+      "name": "0-dict-01.txt",
+      "kind": "dict",
+      "priority": 0,
+      "bytes": 281791,
+      "brotli": 90480,
+      "entries": 16113,
+      "sha256": "8091e6625d74eca08e93831b67f31cad5616bf50b088bb807483432db3b2b751"
+    }
+  ],
+  "totals": {
+    "files": 2,
+    "bytes": 793776,
+    "brotli": 246361,
+    "entries": 45880
+  },
+  "model_mb": 0.76,
+  "model_mb_compressed": 0.23,
+  "bundle": {
+    "name": "model.coremodel",
+    "bytes": 794367,
+    "mb": 0.76,
+    "sha256": "a558683e84f2520d3e13d15ae52a8993a666a24ac2f6a4a25787799a1aaa1874"
+  },
+  "coverage": 90
+}

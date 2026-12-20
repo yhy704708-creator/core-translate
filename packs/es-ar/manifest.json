@@ -1,0 +1,47 @@
+{
+  "id": "es-ar",
+  "from": "es",
+  "to": "ar",
+  "title": "الإسبانية ← عربي",
+  "language": "الإسبانية",
+  "version": "3.0.0",
+  "runner": "core-translate",
+  "runner_min": "4.4.0",
+  "stage": "قاموس مُحاذى + محور إنجليزي",
+  "source": "OPUS: Tatoeba, QED, TED2020, WikiMatrix + قاموس عربي↔إنجليزي",
+  "license": "مفتوح المصدر حسب كل كوربوس (CC-BY / CC-BY-SA)",
+  "files": [
+    {
+      "name": "0-dict-00.txt",
+      "kind": "dict",
+      "priority": 0,
+      "bytes": 187741,
+      "brotli": 63809,
+      "entries": 9615,
+      "sha256": "dfbfa94279e60d04014b9eff836ba0cf6910344e5a43ea35c430a332e577422c"
+    },
+    {
+      "name": "1-sent-00.txt",
+      "kind": "sentence",
+      "priority": 1,
+      "bytes": 266663,
+      "brotli": 55655,
+      "entries": 3000,
+      "sha256": "2c3752de52e7baa2d2bb9f6fd8ba52eb0cc5f4985d2eb77b344672ba263ccbc2"
+    }
+  ],
+  "totals": {
+    "files": 2,
+    "bytes": 454404,
+    "brotli": 119464,
+    "entries": 12615
+  },
+  "model_mb": 0.43,
+  "model_mb_compressed": 0.11,
+  "bundle": {
+    "name": "model.coremodel",
+    "bytes": 454999,
+    "mb": 0.43,
+    "sha256": "620f822a65d5068106eeee9da9167fefc0041e353a7a71e58c6dbea6451a17ec"
+  }
+}

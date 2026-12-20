@@ -1,0 +1,38 @@
+{
+  "id": "sv-ar",
+  "from": "sv",
+  "to": "ar",
+  "title": "السويدية ← عربي",
+  "language": "السويدية",
+  "version": "3.0.0",
+  "runner": "core-translate",
+  "runner_min": "4.4.0",
+  "stage": "قاموس مُحاذى + محور إنجليزي",
+  "source": "OPUS: Tatoeba, QED, TED2020, WikiMatrix + قاموس عربي↔إنجليزي",
+  "license": "مفتوح المصدر حسب كل كوربوس (CC-BY / CC-BY-SA)",
+  "files": [
+    {
+      "name": "0-dict-00.txt",
+      "kind": "dict",
+      "priority": 0,
+      "bytes": 76119,
+      "brotli": 29332,
+      "entries": 3411,
+      "sha256": "d40faefdacf49220b819d635e48ac0a1019806491098d1aeb00adb1912ccde02"
+    }
+  ],
+  "totals": {
+    "files": 1,
+    "bytes": 76119,
+    "brotli": 29332,
+    "entries": 3411
+  },
+  "model_mb": 0.07,
+  "model_mb_compressed": 0.03,
+  "bundle": {
+    "name": "model.coremodel",
+    "bytes": 76620,
+    "mb": 0.07,
+    "sha256": "6f87b64afaddb66f22adc9f356fbcb1096722a7d15b0ea85a14156b6da416eba"
+  }
+}

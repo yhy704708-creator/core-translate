@@ -1,0 +1,150 @@
+{
+ "en2ar": [
+  [
+   "The book is on the table.",
+   "الكتاب على الطاولة"
+  ],
+  [
+   "Their house is near the school.",
+   "بيتهم"
+  ],
+  [
+   "Our teacher gave us a book.",
+   "معلمنا"
+  ],
+  [
+   "I saw him at the market.",
+   "رأيته"
+  ],
+  [
+   "She will come tomorrow.",
+   "ستأتي"
+  ],
+  [
+   "We were there yesterday.",
+   "كنا هناك"
+  ],
+  [
+   "The book is not on the table.",
+   "ليس"
+  ],
+  [
+   "I saw the man.",
+   "رأيت الرجل"
+  ],
+  [
+   "The house is big but the room is small.",
+   "البيت كبير لكن الغرفة صغيرة"
+  ],
+  [
+   "The government announced a new plan yesterday.",
+   "الحكومة أعلنت خطة جديدة أمس"
+  ],
+  [
+   "I want to learn English because it is important.",
+   "أريد أن أتعلم"
+  ],
+  [
+   "Science does not need money.",
+   "لا يحتاج"
+  ],
+  [
+   "He said that the plan will work.",
+   "قال"
+  ],
+  [
+   "They will build a new school next year.",
+   "سيبني"
+  ],
+  [
+   "The city is famous for its old market.",
+   "مشهورة"
+  ],
+  [
+   "The school is near the house.",
+   "قريب من"
+  ],
+  [
+   "Set the table.",
+   "جهّز الطاولة"
+  ],
+  [
+   "Set a password.",
+   "كلمة مرور"
+  ],
+  [
+   "A set of tools.",
+   "طقم أدوات"
+  ],
+  [
+   "She wrote a letter.",
+   "كتبت رسالة"
+  ],
+  [
+   "He runs a company.",
+   "يدير شركة"
+  ],
+  [
+   "We must take into account the cost.",
+   "يجب أن"
+  ],
+  [
+   "They wrote a letter.",
+   "كتبوا رسالة"
+  ]
+ ],
+ "ar2en": [
+  [
+   "البيت كبير ولكن الغرفة صغيرة.",
+   "house is big"
+  ],
+  [
+   "لم أذهب إلى المدرسة أمس.",
+   "didn't go"
+  ],
+  [
+   "القاهرة هي عاصمة جمهورية مصر العربية.",
+   "capital of the Arab Republic of Egypt"
+  ],
+  [
+   "يعمل في شركة كبيرة في وسط المدينة.",
+   "company"
+  ],
+  [
+   "تُشكِّلُ اليوم إسبانيا والبرتغال جزءاً من أوروبا.",
+   "Spain"
+  ],
+  [
+   "ذهبت إلى السوق واشتريت خبزا.",
+   "went to the market"
+  ],
+  [
+   "الطالب يقرأ الكتاب في المكتبة.",
+   "student"
+  ],
+  [
+   "سوف نسافر غدا إلى الإسكندرية.",
+   "Alexandria"
+  ],
+  [
+   "هذا الكتاب مفيد جدا.",
+   "book"
+  ],
+  [
+   "لا يوجد وقت كاف.",
+   "time"
+  ],
+  [
+   "يذهب الطلاب إلى المدرسة.",
+   "Students go to school"
+  ],
+  [
+   "ذهبت إلى المستشفيات.",
+   "I went to hospitals"
+  ],
+  [
+   "يدرس الطلاب في الجامعة.",
+   "university"
+  ]
+ ]
+}

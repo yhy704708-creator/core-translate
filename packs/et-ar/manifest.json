@@ -1,0 +1,38 @@
+{
+  "id": "et-ar",
+  "from": "et",
+  "to": "ar",
+  "title": "الإستونية ← عربي",
+  "language": "الإستونية",
+  "version": "3.0.0",
+  "runner": "core-translate",
+  "runner_min": "4.4.0",
+  "stage": "قاموس مُحاذى + محور إنجليزي",
+  "source": "OPUS: Tatoeba, QED, TED2020, WikiMatrix + قاموس عربي↔إنجليزي",
+  "license": "مفتوح المصدر حسب كل كوربوس (CC-BY / CC-BY-SA)",
+  "files": [
+    {
+      "name": "0-dict-00.txt",
+      "kind": "dict",
+      "priority": 0,
+      "bytes": 36429,
+      "brotli": 14792,
+      "entries": 1684,
+      "sha256": "6d1d9912510ce9389a61ec85fa612a2fb069c351247e18730cf36cbe5f5f6269"
+    }
+  ],
+  "totals": {
+    "files": 1,
+    "bytes": 36429,
+    "brotli": 14792,
+    "entries": 1684
+  },
+  "model_mb": 0.03,
+  "model_mb_compressed": 0.01,
+  "bundle": {
+    "name": "model.coremodel",
+    "bytes": 36932,
+    "mb": 0.04,
+    "sha256": "991356f055fa506b3117fd92705a18e05b64347688500d44559366605617ab8e"
+  }
+}

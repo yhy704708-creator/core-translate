@@ -1,0 +1,116 @@
+in a local cache|في ذاكرة تخزين مؤقت محلية
+frequently requested data|البيانات المطلوبة بكثرة
+the application should store|يجب أن يخزن التطبيق
+the previous cached result|النتيجة السابقة المخزنة مؤقتاً
+the user's experience|تجربة المستخدم
+without interrupting|دون مقاطعة
+the provider|مزود الخدمة
+proxy fails|فشل البروكسي
+local cache|ذاكرة التخزين المؤقت المحلية
+cache provider|مزود التخزين المؤقت
+service provider|مزود الخدمة
+backup services|الخدمات الاحتياطية
+temporarily return|يرجع مؤقتاً
+in the middle of the city|في وسط المدينة
+I want to learn|أريد أن أتعلم
+want to learn|أن أتعلم
+because it is important|لأنه مهم
+the old market|السوق القديم
+famous for|مشهور بـ
+a set of|طقم من
+a set of tools|طقم أدوات
+set the table|جهّز الطاولة
+set a password|عيّن كلمة مرور
+set a date|حدّد موعداً
+take into account|يأخذ في الاعتبار
+in order to|من أجل أن
+as well as|وكذلك
+on the other hand|من ناحية أخرى
+in addition to|بالإضافة إلى
+instead of|بدلاً من
+due to|بسبب
+must take into account|يجب أن يأخذ في الاعتبار
+we must|يجب أن
+doesn't need|لا يحتاج إلى
+science does not need|العلم لا يحتاج إلى
+to her friend|إلى صديقتها
+to his friend|إلى صديقه
+the longest river|أطول نهر
+is famous for its old market|مشهورة بسوقها القديم
+famous for its|مشهورة بـ
+its old market|سوقها القديم
+for its old market|بسوقها القديم
+carry out|نفذ
+carried out|نفذ
+carrying out|تنفيذ
+find out|اكتشف
+give up|استسلم
+look for|بحث عن
+put off|أجّل
+take off|أقلع
+turn on|شغّل
+turn off|أوقف
+set up|أعدّ
+break down|انهار
+bring up|ربّى
+come up|ظهر
+get up|استيقظ
+go on|استمر
+hold on|انتظر
+keep on|واصل
+pick up|التقط
+point out|أشار إلى
+run out|نفد
+show up|حضر
+work out|تمرّن
+write down|دوّن
+deal with|تعامل مع
+depend on|اعتمد على
+look after|اعتنى بـ
+look forward to|تطلع إلى
+make up|شكّل
+take care of|اعتنى بـ
+take part in|شارك في
+for example|على سبيل المثال
+in fact|في الواقع
+at least|على الأقل
+at all|على الإطلاق
+so far|حتى الآن
+as soon as|بمجرد أن
+in case|في حال
+by the way|بالمناسبة
+first of all|أولا
+most of|معظم
+a lot of|الكثير من
+more than|أكثر من
+less than|أقل من
+as long as|طالما
+even though|على الرغم من أن
+next to|بجانب
+far from|بعيد عن
+thanks to|بفضل
+operating system|نظام تشغيل
+operating systems|أنظمة التشغيل
+user interface|واجهة المستخدم
+before you start|قبل أن تبدأ
+contact us|تواصل معنا
+for more information|لمزيد من المعلومات
+read more|اقرأ المزيد
+learn more|اعرف المزيد
+sign in|تسجيل الدخول
+sign up|إنشاء حساب
+log in|تسجيل الدخول
+log out|تسجيل الخروج
+looking forward to|يتطلع إلى
+looking forward|يتطلع
+made a decision|اتخذ قرارًا
+make a decision|يتخذ قرارًا
+saw her|رآها
+working with us|العمل معنا
+work with us|العمل معنا
+accept returns|قبول الإرجاع
+do not accept|لا نقبل
+contact me|تواصل معي
+open the file|افتح الملف
+save the document|احفظ المستند
+close the file|أغلق الملف

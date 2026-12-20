@@ -1,0 +1,48 @@
+{
+  "id": "ar-ta",
+  "from": "ar",
+  "to": "ta",
+  "title": "عربي ← التاميلية",
+  "language": "التاميلية",
+  "version": "3.0.0",
+  "runner": "core-translate",
+  "runner_min": "4.4.0",
+  "stage": "قاموس مُحاذى + محور إنجليزي",
+  "source": "OPUS: Tatoeba, QED, TED2020, WikiMatrix + قاموس عربي↔إنجليزي",
+  "license": "مفتوح المصدر حسب كل كوربوس (CC-BY / CC-BY-SA)",
+  "files": [
+    {
+      "name": "0-dict-00.txt",
+      "kind": "dict",
+      "priority": 0,
+      "bytes": 511993,
+      "brotli": 156180,
+      "entries": 29253,
+      "sha256": "173f9f23a6cbc70a19ea46d4d27968c9f546ed7f03566aa198c1c44339f11575"
+    },
+    {
+      "name": "0-dict-01.txt",
+      "kind": "dict",
+      "priority": 0,
+      "bytes": 334907,
+      "brotli": 106810,
+      "entries": 18569,
+      "sha256": "0bfc774b2bdb4bce74e077182dc6f9daee30d06cbc047ac48bc74313afebf92c"
+    }
+  ],
+  "totals": {
+    "files": 2,
+    "bytes": 846900,
+    "brotli": 262990,
+    "entries": 47822
+  },
+  "model_mb": 0.81,
+  "model_mb_compressed": 0.25,
+  "bundle": {
+    "name": "model.coremodel",
+    "bytes": 847491,
+    "mb": 0.81,
+    "sha256": "421c436b6aa2c0cc58e57ee9088f8a91563dd22e15bb53c236d85b24b8b11e33"
+  },
+  "coverage": 90
+}

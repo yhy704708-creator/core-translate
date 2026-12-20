@@ -1,0 +1,134 @@
+{
+ "en2ar": [
+  [
+   "He works at the bank.",
+   "البنك"
+  ],
+  [
+   "They sat on the river bank.",
+   "ضفة"
+  ],
+  [
+   "Turn on the light.",
+   "الضوء"
+  ],
+  [
+   "This bag is very light.",
+   "خفيف"
+  ],
+  [
+   "The charge for the service is high.",
+   "رسوم"
+  ],
+  [
+   "They charge the battery at night.",
+   "يشحن"
+  ],
+  [
+   "He was charged with theft.",
+   "اتهام"
+  ],
+  [
+   "She runs a small company.",
+   "دير"
+  ],
+  [
+   "He runs every morning.",
+   "يجري"
+  ],
+  [
+   "Please set the table.",
+   "جهّز"
+  ],
+  [
+   "I set a password yesterday.",
+   "كلمة مرور"
+  ],
+  [
+   "A set of tools is in the box.",
+   "طقم"
+  ],
+  [
+   "The light is on in the room.",
+   "الضوء"
+  ],
+  [
+   "She gave up smoking.",
+   "تخلى"
+  ],
+  [
+   "We look up the word in the dictionary.",
+   "نبحث"
+  ],
+  [
+   "They carried out the plan.",
+   "نفذ"
+  ],
+  [
+   "The machine learning model is fast.",
+   "تعلم الآلة"
+  ],
+  [
+   "Artificial intelligence changes work.",
+   "الذكاء الاصطناعي"
+  ],
+  [
+   "Cloud computing reduces cost.",
+   "الحوسبة السحابية"
+  ],
+  [
+   "The user interface is simple.",
+   "واجهة المستخدم"
+  ]
+ ],
+ "ar2en": [
+  [
+   "ذهب إلى البنك صباحاً.",
+   "bank"
+  ],
+  [
+   "جلس على ضفة النهر.",
+   "bank"
+  ],
+  [
+   "أطفأ الضوء في الغرفة.",
+   "light"
+  ],
+  [
+   "هذه الحقيبة خفيفة جداً.",
+   "light"
+  ],
+  [
+   "الرسوم مرتفعة هذا الشهر.",
+   "Fees"
+  ],
+  [
+   "يشحن الهاتف كل ليلة.",
+   "charge"
+  ],
+  [
+   "يدير شركة صغيرة.",
+   "runs"
+  ],
+  [
+   "يجري كل صباح.",
+   "runs"
+  ],
+  [
+   "جهّز الطاولة قبل العشاء.",
+   "set"
+  ],
+  [
+   "تعلم الآلة يغير العالم.",
+   "machine learning"
+  ],
+  [
+   "الذكاء الاصطناعي يتطور بسرعة.",
+   "artificial intelligence"
+  ],
+  [
+   "واجهة المستخدم بسيطة.",
+   "user interface"
+  ]
+ ]
+}

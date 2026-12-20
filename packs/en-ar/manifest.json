@@ -1,0 +1,187 @@
+{
+  "id": "en-ar",
+  "from": "en",
+  "to": "ar",
+  "title": "إنجليزي ← عربي",
+  "version": "1.0.0",
+  "runner": "core-translate",
+  "runner_min": "4.3.0",
+  "shard_target_bytes": 512000,
+  "files": [
+    {
+      "name": "0-dict-core-bilingual-00.txt",
+      "kind": "dict",
+      "priority": 0,
+      "label": "ثنائي عالي الثقة",
+      "source": "core-bilingual.tsv",
+      "bytes": 10076,
+      "brotli": 3794,
+      "entries": 569,
+      "sha256": "fe2a12f06d269808"
+    },
+    {
+      "name": "0-dict-en-core-00.txt",
+      "kind": "dict",
+      "priority": 0,
+      "label": "نواة الكلمات الوظيفية",
+      "source": "en-core.txt",
+      "bytes": 9910,
+      "brotli": 3832,
+      "entries": 559,
+      "sha256": "b58ab5102c9ddc9c"
+    },
+    {
+      "name": "1-dict-en-ar-curated-00.txt",
+      "kind": "dict",
+      "priority": 1,
+      "label": "مُنتقى يدويًا",
+      "source": "en-ar-curated.txt",
+      "bytes": 2761,
+      "brotli": 1171,
+      "entries": 154,
+      "sha256": "8cc18cac2901a70c"
+    },
+    {
+      "name": "1-dict-en-ar-dict-00.txt",
+      "kind": "dict",
+      "priority": 1,
+      "label": "قاموس أساسي",
+      "source": "en-ar-dict.txt",
+      "bytes": 2491,
+      "brotli": 996,
+      "entries": 161,
+      "sha256": "0dd156b9ff4ca107"
+    },
+    {
+      "name": "1-dict-en-ar-extra-00.txt",
+      "kind": "dict",
+      "priority": 1,
+      "label": "إضافات منسقة",
+      "source": "en-ar-extra.tsv",
+      "bytes": 1754,
+      "brotli": 766,
+      "entries": 100,
+      "sha256": "b997131aea5ff2a5"
+    },
+    {
+      "name": "1-dict-en-ar-tech-00.txt",
+      "kind": "dict",
+      "priority": 1,
+      "label": "تقني",
+      "source": "en-ar-tech.txt",
+      "bytes": 2860,
+      "brotli": 993,
+      "entries": 125,
+      "sha256": "5a68805311a4e8fe"
+    },
+    {
+      "name": "2-dict-en-ar-big-00.txt",
+      "kind": "dict",
+      "priority": 2,
+      "label": "موسّع",
+      "source": "en-ar-big.txt",
+      "bytes": 21982,
+      "brotli": 7133,
+      "entries": 871,
+      "sha256": "0d837d3a3d597316"
+    },
+    {
+      "name": "2-dict-en-ar-modern-00.txt",
+      "kind": "dict",
+      "priority": 2,
+      "label": "حديث/تقني/أعلام",
+      "source": "en-ar-modern.txt",
+      "bytes": 1853,
+      "brotli": 824,
+      "entries": 67,
+      "sha256": "8dd892bcacbac933"
+    },
+    {
+      "name": "2-dict-en-ar-trained-00.txt",
+      "kind": "dict",
+      "priority": 2,
+      "label": "مدرّب",
+      "source": "en-ar-trained.txt",
+      "bytes": 53487,
+      "brotli": 17426,
+      "entries": 1852,
+      "sha256": "9103ea81e618f3f9"
+    },
+    {
+      "name": "2-phrase-en-ar-phrases-00.txt",
+      "kind": "phrase",
+      "priority": 2,
+      "label": "عبارات",
+      "source": "en-ar-phrases.txt",
+      "bytes": 3749,
+      "brotli": 1304,
+      "entries": 116,
+      "sha256": "78e1d7453a9df181"
+    },
+    {
+      "name": "3-dict-en-ar-fb-00.txt",
+      "kind": "dict",
+      "priority": 3,
+      "label": "احتياطي معكوس",
+      "source": "en-ar-fb.txt",
+      "bytes": 406836,
+      "brotli": 147719,
+      "entries": 19458,
+      "sha256": "e04e8115ca6428de"
+    },
+    {
+      "name": "3-sentence-derived-00.txt",
+      "kind": "sentence",
+      "priority": 3,
+      "label": "ذاكرة جمل معكوسة من العربي — جزء 1",
+      "bytes": 511955,
+      "brotli": 131924,
+      "entries": 8550,
+      "sha256": "cc4dae44b0781e3a"
+    },
+    {
+      "name": "3-sentence-derived-01.txt",
+      "kind": "sentence",
+      "priority": 3,
+      "label": "ذاكرة جمل معكوسة من العربي — جزء 2",
+      "bytes": 253592,
+      "brotli": 70825,
+      "entries": 2279,
+      "sha256": "4f34966e0317e0d9"
+    },
+    {
+      "name": "4-dict-derived-00.txt",
+      "kind": "dict",
+      "priority": 4,
+      "label": "مشتق من الطبقات العربية الموثوقة (توسيع)",
+      "bytes": 59353,
+      "brotli": 16601,
+      "entries": 1806,
+      "sha256": "6ee8207cee178679"
+    },
+    {
+      "name": "5-dict-derived-00.txt",
+      "kind": "dict",
+      "priority": 5,
+      "label": "مشتق موسّع من القاموس العربي الكبير",
+      "bytes": 89461,
+      "brotli": 34149,
+      "entries": 4370,
+      "sha256": "ac3fe65f26cde247"
+    }
+  ],
+  "totals": {
+    "bytes": 1432120,
+    "brotli": 439457,
+    "entries": 41037,
+    "files": 15
+  },
+  "bundle": {
+    "name": "model.coremodel",
+    "bytes": 1433815,
+    "mb": 1.37,
+    "sha256": "69288115a90cc7a3ffa235ceb4a6fc4ea0b1a610e6d5e44a2c21a6af2b0a659f"
+  },
+  "model_mb": 1.37,
+  "model_mb_compressed": 0.42
+}

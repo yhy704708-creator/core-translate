@@ -1,0 +1,207 @@
+application|التطبيق
+applications|التطبيقات
+should|يجب
+must|يجب
+store|يخزن
+stores|يخزن
+stored|مخزنة
+frequently|بكثرة
+requested|المطلوبة
+request|الطلب
+requests|الطلبات
+data|البيانات
+local|محلية
+cache|ذاكرة تخزين مؤقت
+cached|المخزنة مؤقتاً
+caching|التخزين المؤقت
+may|يمكن
+temporarily|مؤقتاً
+return|يرجع
+returns|يرجع
+previous|السابقة
+result|النتيجة
+results|النتائج
+without|دون
+interrupting|مقاطعة
+interrupt|يقاطع
+user|المستخدم
+users|المستخدمون
+experience|تجربة
+provider|مزود الخدمة
+providers|مزودو الخدمة
+architecture|هندسة معمارية
+fallback|الاحتياطي
+backup|الاحتياطي
+services|الخدمات
+service|الخدمة
+primary|الأساسي
+matrix|المصفوفة
+proxy|البروكسي
+proxies|البروكسيات
+programming|البرمجة
+instructions|التعليمات
+code|الكود
+function|الدالة
+functions|الدوال
+error|الخطأ
+errors|الأخطاء
+log|السجل
+logs|السجلات
+server|الخادم
+response|الاستجابة
+network|الشبكة
+system|النظام
+interface|الواجهة
+database|قاعدة البيانات
+memory|الذاكرة
+performance|الأداء
+security|الأمان
+test|الاختبار
+tests|الاختبارات
+version|الإصدار
+file|الملف
+files|الملفات
+page|الصفحة
+pages|الصفحات
+site|الموقع
+browser|المتصفح
+device|الجهاز
+account|الحساب
+email|البريد
+password|كلمة المرور
+notification|الإشعار
+update|التحديث
+install|التثبيت
+download|التنزيل
+upload|الرفع
+settings|الإعدادات
+search|البحث
+image|الصورة
+video|الفيديو
+link|الرابط
+message|الرسالة
+content|المحتوى
+language|اللغة
+translation|الترجمة
+dictionary|القاموس
+sentence|الجملة
+sentences|الجمل
+paragraph|الفقرة
+word|الكلمة
+words|الكلمات
+meaning|المعنى
+context|السياق
+quality|الجودة
+coverage|التغطية
+engine|المحرك
+layer|الطبقة
+layers|الطبقات
+stage|المرحلة
+stages|المراحل
+retry|إعادة المحاولة
+timeout|انتهاء المهلة
+queue|الطابور
+worker|العامل
+cloud|السحابة
+client|العميل
+token|الرمز
+session|الجلسة
+cookie|الكوكي
+header|الترويسة
+endpoint|نقطة النهاية
+bug|الخلل
+fix|الإصلاح
+deploy|النشر
+build|البناء
+automatically|تلقائياً
+immediately|فوراً
+quickly|بسرعة
+slowly|ببطء
+correctly|بشكل صحيح
+incorrectly|بشكل خاطئ
+exactly|بالضبط
+usually|عادة
+rarely|نادراً
+finally|أخيراً
+however|لكن
+therefore|لذلك
+because|لأن
+although|رغم أن
+while|بينما
+unless|إلا إذا
+during|خلال
+according|وفقاً
+required|المطلوب
+available|متاح
+unavailable|غير متاح
+successful|ناجح
+failed|فاشل
+running|يعمل
+stopped|متوقف
+enabled|مفعّل
+disabled|معطّل
+default|الافتراضي
+custom|مخصص
+public|عام
+private|خاص
+internal|داخلي
+external|خارجي
+temporary|مؤقت
+permanent|دائم
+simple|بسيط
+complex|معقد
+safe|آمن
+secure|آمن
+fast|سريع
+slow|بطيء
+large|كبير
+small|صغير
+many|كثير
+few|قليل
+every|كل
+all|كل
+some|بعض
+only|فقط
+also|أيضاً
+always|دائماً
+never|أبداً
+now|الآن
+later|لاحقاً
+before|قبل
+after|بعد
+but|لكن
+is|يكون
+are|يكون
+was|كان
+were|كانوا
+the|ال
+of|من
+and|و
+returns|يرجع
+return|يرجع
+yesterday|أمس
+tomorrow|غداً
+today|اليوم
+new|جديد
+famous|مشهور
+want to|أريد أن
+wants to|يريد أن
+because it|لأنه
+because he|لأنه
+because she|لأنها
+because they|لأنهم
+in the city|في المدينة
+in the middle of|في وسط
+the city centre|وسط المدينة
+near|قريب من
+build|يبني
+next|القادم
+longest|الأطول
+largest|الأكبر
+oldest|الأقدم
+highest|الأعلى
+lowest|الأدنى
+best|الأفضل
+worst|الأسوأ
+greatest|الأعظم
+most important|الأهم

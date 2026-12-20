@@ -1,0 +1,67 @@
+metropolitan|الحضري
+superseded|حلّت محل
+longstanding|طويل الأمد
+preponderance|الغلبة
+trigonometry|علم المثلثات
+agronomy|الهندسة الزراعية
+principalities|إمارات
+capability|قدرة
+problem-solving|حل المشكلات
+decision-making|صنع القرار
+maximize|يعظّم
+chatbots|روبوتات المحادثة
+cybercrime|الجريمة الإلكترونية
+optimization|التحسين
+north-flowing|شمالي الجريان
+northeast|الشمال الشرقي
+northwest|الشمال الغربي
+southeast|الجنوب الشرقي
+southwest|الجنوب الغربي
+headwaters|المنابع
+geologically|جيولوجيًا
+downstream|أسفل المجرى
+upstream|أعلى المجرى
+demography|الديموغرافيا
+autobiography|سيرة ذاتية
+interacted|تفاعل
+traditionalist|تقليدي
+historiography|التأريخ
+romanised|مكتوب بالحروف اللاتينية
+reconquista|الاسترداد
+successively|على التوالي
+empties|يفرغ
+eleven|أحد عشر
+best-known|الأشهر
+a.i.|الذكاء الاصطناعي
+agi|الذكاء العام
+mi|ميل
+e.g.|مثلًا
+i.e.|أي
+c.|حوالي
+etc.|إلخ
+timurid|تيموري
+ayyubid|أيوبي
+tamerlane|تيمورلنك
+khaldun|خالدون
+khaldūn|خالدون
+muqaddimah|المقدمة
+prolegomena|المقدمة
+niccolò|نيكولو
+giambattista|جيامباتيستا
+al-azhar|الأزهر
+al-walid|الوليد
+al-zarqali|الزرقالي
+al-zahrawi|الزهراوي
+abu'l-khayr|أبو الخير
+al-ishbili|الإشبيلي
+egypt's|مصر
+cairo's|القاهرة
+openai|أوبن إيه آي
+deepmind|ديب مايند
+pre-dynastic|قبل الأسرات
+early-dynastic|أوائل الأسرات
+kâtip|كاتب
+çelebi|جلبي
+cevdet|جودت
+zuhr|الزهر
+khaldun's|خالدون

@@ -1,0 +1,179 @@
+مرحبا|merhaba
+صباح الخير|günaydın
+مساء الخير|iyi akşamlar
+تصبح على خير|iyi geceler
+شكرا|teşekkürler
+من فضلك|lütfen
+آسف|üzgünüm
+نعم|evet
+لا|hayır
+ربما|belki
+كيف حالك|nasılsın
+بخير|iyi
+اسمي|benim adım
+ما اسمك|adın ne
+لا أفهم|anlamıyorum
+أفهم|anlıyorum
+أريد|istiyorum
+أحتاج|ihtiyacım var
+أحبك|seni seviyorum
+ساعدني|bana yardım et
+ما هذا|bu nedir
+تشرفت بلقائك|tanıştığımıza memnun oldum
+مبروك|tebrikler
+أهلا وسهلا|hoş geldiniz
+إلى اللقاء|görüşürüz
+أين|nerede
+متى|ne zaman
+لماذا|neden
+كيف|nasıl
+كم|ne kadar
+من|kim
+ماذا|ne
+هنا|burada
+هناك|orada
+الآن|şimdi
+اليوم|bugün
+غدا|yarın
+أمس|dün
+دائما|her zaman
+أبدا|asla
+كثير|çok
+قليل|az
+جدا|çok
+أيضا|ayrıca
+لكن|ama
+لأن|çünkü
+مع|ile
+بدون|olmadan
+قبل|önce
+بعد|sonra
+واحد|bir
+اثنان|iki
+ثلاثة|üç
+أربعة|dört
+خمسة|beş
+ستة|altı
+سبعة|yedi
+ثمانية|sekiz
+تسعة|dokuz
+عشرة|on
+مئة|yüz
+ألف|bin
+كتاب|kitap
+ماء|su
+خبز|ekmek
+بيت|ev
+مدرسة|okul
+جامعة|üniversite
+معلم|öğretmen
+طالب|öğrenci
+مدينة|şehir
+دولة|ülke
+طريق|yol
+سيارة|araba
+يوم|gün
+ليل|gece
+صباح|sabah
+مساء|akşam
+وقت|zaman
+سنة|yıl
+شهر|ay
+أسبوع|hafta
+مال|para
+عمل|iş
+طعام|yemek
+اسم|isim
+صديق|arkadaş
+عائلة|aile
+أم|anne
+أب|baba
+أخ|kardeş
+أخت|kız kardeş
+طفل|çocuk
+رجل|adam
+امرأة|kadın
+ناس|insanlar
+عالم|dünya
+لغة|dil
+كلمة|kelime
+جملة|cümle
+سؤال|soru
+جواب|cevap
+خبر|haber
+صحة|sağlık
+دواء|ilaç
+طبيب|doktor
+مستشفى|hastane
+حاسوب|bilgisayar
+هاتف|telefon
+إنترنت|internet
+برنامج|program
+بيانات|veri
+شركة|şirket
+سوق|pazar
+سعر|fiyat
+كبير|büyük
+صغير|küçük
+جديد|yeni
+قديم|eski
+جيد|iyi
+سيئ|kötü
+جميل|güzel
+صعب|zor
+سهل|kolay
+سريع|hızlı
+بطيء|yavaş
+حار|sıcak
+بارد|soğuk
+طويل|uzun
+قصير|kısa
+مهم|önemli
+صحيح|doğru
+خطأ|yanlış
+مجاني|ücretsiz
+غالي|pahalı
+رخيص|ucuz
+أحمر|kırmızı
+أزرق|mavi
+أخضر|yeşil
+أصفر|sarı
+أسود|siyah
+أبيض|beyaz
+الاثنين|pazartesi
+الثلاثاء|salı
+الأربعاء|çarşamba
+الخميس|perşembe
+الجمعة|cuma
+السبت|cumartesi
+الأحد|pazar
+في|içinde
+إلى|e
+على|üzerinde
+عن|hakkında
+أن|ki
+أنا|ben
+أنت|sen
+هو|o
+هي|o
+نحن|biz
+هم|onlar
+هذا|bu
+هذه|bu
+ذلك|şu
+كل|her
+بعض|bazı
+كان|idi
+يكون|olmak
+ليس|değil
+عند|yanında
+لي|benim için
+لك|senin için
+له|onun için
+يا|ey
+أكون|im
+هو يكون|dir
+هم يكونون|dir
+لدي|var
+يريد|istiyor
+أستطيع|yapabilirim

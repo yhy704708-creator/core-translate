@@ -1,0 +1,1725 @@
+Nile|النيل
+Arab|عربي
+Arabic|عربي
+Caliphate|الخلافة
+Organization|منظمة
+Muslim|مسلم
+major|رئيسي
+urban|حضري
+ancient|قديم
+centre|مركز
+center|مركز
+political|سياسي
+history|التاريخ
+historian|مؤرخ
+sociologist|عالم اجتماع
+civilization|حضارة
+culture|ثقافة
+society|مجتمع
+population|السكان
+area|مساحة
+capital|عاصمة
+city|مدينة
+country|دولة
+government|حكومة
+president|رئيس
+minister|وزير
+king|ملك
+prince|أمير
+empire|إمبراطورية
+kingdom|مملكة
+dynasty|سلالة
+tribe|قبيلة
+army|جيش
+war|حرب
+peace|سلام
+treaty|معاهدة
+revolution|ثورة
+independence|استقلال
+freedom|حرية
+justice|عدالة
+law|قانون
+court|محكمة
+police|شرطة
+election|انتخابات
+parliament|برلمان
+party|حزب
+economy|اقتصاد
+market|سوق
+trade|تجارة
+company|شركة
+factory|مصنع
+production|إنتاج
+industry|صناعة
+agriculture|زراعة
+investment|استثمار
+bank|بنك
+money|مال
+price|سعر
+profit|ربح
+loss|خسارة
+tax|ضريبة
+budget|ميزانية
+export|تصدير
+import|استيراد
+education|تعليم
+school|مدرسة
+university|جامعة
+student|طالب
+teacher|معلم
+professor|أستاذ
+lesson|درس
+exam|امتحان
+degree|درجة
+research|بحث
+science|علم
+scientist|عالم
+knowledge|معرفة
+library|مكتبة
+book|كتاب
+author|مؤلف
+writer|كاتب
+article|مقالة
+newspaper|صحيفة
+magazine|مجلة
+news|أخبار
+report|تقرير
+information|معلومات
+data|بيانات
+question|سؤال
+answer|جواب
+problem|مشكلة
+solution|حل
+idea|فكرة
+opinion|رأي
+reason|سبب
+result|نتيجة
+goal|هدف
+plan|خطة
+project|مشروع
+work|عمل
+job|وظيفة
+worker|عامل
+manager|مدير
+engineer|مهندس
+doctor|طبيب
+nurse|ممرض
+patient|مريض
+hospital|مستشفى
+medicine|دواء
+disease|مرض
+treatment|علاج
+health|صحة
+body|جسم
+head|رأس
+hand|يد
+eye|عين
+heart|قلب
+mind|عقل
+life|حياة
+death|موت
+birth|ولادة
+family|أسرة
+father|أب
+mother|أم
+son|ابن
+daughter|ابنة
+brother|أخ
+sister|أخت
+friend|صديق
+child|طفل
+man|رجل
+woman|امرأة
+people|الناس
+person|شخص
+world|العالم
+earth|الأرض
+sky|سماء
+sun|الشمس
+moon|القمر
+star|نجم
+planet|كوكب
+space|فضاء
+sea|بحر
+ocean|محيط
+river|نهر
+lake|بحيرة
+mountain|جبل
+desert|صحراء
+forest|غابة
+tree|شجرة
+plant|نبات
+animal|حيوان
+bird|طائر
+fish|سمك
+water|ماء
+air|هواء
+fire|نار
+land|أرض
+weather|طقس
+rain|مطر
+wind|ريح
+snow|ثلج
+heat|حرارة
+cold|برد
+summer|الصيف
+winter|الشتاء
+spring|الربيع
+autumn|الخريف
+year|سنة
+month|شهر
+week|أسبوع
+day|يوم
+hour|ساعة
+minute|دقيقة
+morning|صباح
+evening|مساء
+night|ليل
+time|وقت
+past|ماضي
+present|حاضر
+future|مستقبل
+today|اليوم
+yesterday|أمس
+tomorrow|غداً
+now|الآن
+always|دائماً
+never|أبداً
+often|غالباً
+sometimes|أحياناً
+usually|عادةً
+again|مرة أخرى
+already|بالفعل
+still|لا يزال
+soon|قريباً
+early|مبكر
+late|متأخر
+new|جديد
+old|قديم
+young|شاب
+big|كبير
+small|صغير
+long|طويل
+short|قصير
+high|مرتفع
+low|منخفض
+good|جيد
+bad|سيئ
+great|عظيم
+important|مهم
+difficult|صعب
+easy|سهل
+fast|سريع
+slow|بطيء
+strong|قوي
+weak|ضعيف
+rich|غني
+poor|فقير
+happy|سعيد
+sad|حزين
+beautiful|جميل
+ugly|قبيح
+clean|نظيف
+dirty|قذر
+safe|آمن
+dangerous|خطير
+famous|مشهور
+strange|غريب
+normal|عادي
+private|خاص
+public|عام
+local|محلي
+international|دولي
+global|عالمي
+national|وطني
+official|رسمي
+personal|شخصي
+real|حقيقي
+main|رئيسي
+full|كامل
+empty|فارغ
+open|مفتوح
+closed|مغلق
+free|حر
+available|متاح
+possible|ممكن
+impossible|مستحيل
+necessary|ضروري
+useful|مفيد
+correct|صحيح
+wrong|خطأ
+clear|واضح
+simple|بسيط
+complex|معقد
+modern|حديث
+traditional|تقليدي
+historical|تاريخي
+cultural|ثقافي
+social|اجتماعي
+economic|اقتصادي
+military|عسكري
+religious|ديني
+scientific|علمي
+technical|تقني
+natural|طبيعي
+human|بشري
+build|يبني
+create|ينشئ
+develop|يطور
+produce|ينتج
+increase|يزيد
+decrease|ينقص
+reduce|يقلل
+change|يغير
+improve|يحسن
+start|يبدأ
+finish|ينتهي
+continue|يستمر
+stop|يتوقف
+help|يساعد
+support|يدعم
+protect|يحمي
+attack|يهاجم
+defend|يدافع
+win|يفوز
+lose|يخسر
+find|يجد
+search|يبحث
+discover|يكتشف
+learn|يتعلم
+teach|يعلم
+study|يدرس
+read|يقرأ
+write|يكتب
+speak|يتحدث
+listen|يستمع
+hear|يسمع
+see|يرى
+watch|يشاهد
+look|ينظر
+think|يفكر
+believe|يعتقد
+know|يعرف
+understand|يفهم
+remember|يتذكر
+forget|ينسى
+want|يريد
+need|يحتاج
+use|يستخدم
+make|يصنع
+take|يأخذ
+give|يعطي
+send|يرسل
+receive|يستقبل
+buy|يشتري
+sell|يبيع
+pay|يدفع
+eat|يأكل
+drink|يشرب
+sleep|ينام
+travel|يسافر
+return|يعود
+arrive|يصل
+leave|يغادر
+live|يعيش
+die|يموت
+grow|ينمو
+carry|يحمل
+hold|يمسك
+put|يضع
+bring|يجلب
+keep|يحفظ
+show|يعرض
+explain|يشرح
+describe|يصف
+mean|يعني
+call|ينادي
+ask|يسأل
+answer|يجيب
+agree|يوافق
+refuse|يرفض
+allow|يسمح
+prevent|يمنع
+cause|يسبب
+affect|يؤثر
+depend|يعتمد
+include|يشمل
+contain|يحتوي
+represent|يمثل
+become|يصبح
+remain|يبقى
+seem|يبدو
+appear|يظهر
+happen|يحدث
+occur|يحدث
+i|أنا
+we|نحن
+you|أنت
+he|هو
+she|هي
+they|هم
+spain|إسبانيا
+portugal|البرتغال
+europe|أوروبا
+france|فرنسا
+germany|ألمانيا
+italy|إيطاليا
+britain|بريطانيا
+america|أمريكا
+egypt|مصر
+saudi arabia|السعودية
+the emirates|الإمارات
+kuwait|الكويت
+qatar|قطر
+bahrain|البحرين
+jordan|الأردن
+lebanon|لبنان
+syria|سوريا
+iraq|العراق
+palestine|فلسطين
+morocco|المغرب
+algeria|الجزائر
+tunisia|تونس
+libya|ليبيا
+sudan|السودان
+yemen|اليمن
+turkey|تركيا
+iran|إيران
+china|الصين
+japan|اليابان
+india|الهند
+russia|روسيا
+canada|كندا
+australia|أستراليا
+brazil|البرازيل
+mexico|المكسيك
+cairo|القاهرة
+alexandria|الإسكندرية
+riyadh|الرياض
+mecca|مكة
+jerusalem|القدس
+damascus|دمشق
+baghdad|بغداد
+beirut|بيروت
+dubai|دبي
+abu dhabi|أبوظبي
+doha|الدوحة
+khartoum|الخرطوم
+rabat|الرباط
+tripoli|طرابلس
+amman|عمّان
+sanaa|صنعاء
+muscat|مسقط
+manama|المنامة
+london|لندن
+paris|باريس
+berlin|برلين
+rome|روما
+madrid|مدريد
+moscow|موسكو
+beijing|بكين
+tokyo|طوكيو
+new delhi|نيودلهي
+washington|واشنطن
+new york|نيويورك
+istanbul|إسطنبول
+form|تشكل
+republic|جمهورية
+the arab republic|الجمهورية العربية
+the arab republic of egypt|جمهورية مصر العربية
+the kingdom of saudi arabia|المملكة العربية السعودية
+the united states|الولايات المتحدة
+the united kingdom|المملكة المتحدة
+the european union|الاتحاد الأوروبي
+the united nations|الأمم المتحدة
+the middle east|الشرق الأوسط
+north africa|شمال إفريقيا
+south asia|جنوب آسيا
+north america|أمريكا الشمالية
+south america|أمريكا الجنوبية
+the atlantic ocean|المحيط الأطلسي
+the mediterranean sea|البحر المتوسط
+the red sea|البحر الأحمر
+the nile|نهر النيل
+plain|سهل
+valley|وادي
+island|جزيرة
+peninsula|شبه الجزيرة
+village|قرية
+town|بلدة
+million|مليون
+billion|مليار
+thousand|ألف
+hundred|مئة
+inhabitant|نسمة
+density|كثافة
+growth|نمو
+development|تنمية
+politics|سياسة
+ministry|وزارة
+constitution|دستور
+elections|انتخابات
+judiciary|قضاء
+rights|حقوق
+duties|واجبات
+battle|معركة
+occupation|احتلال
+alliance|تحالف
+diplomacy|دبلوماسية
+embassy|سفارة
+ambassador|سفير
+college|كلية
+lecture|محاضرة
+certificate|شهادة
+loan|قرض
+debt|دين
+exports|صادرات
+imports|واردات
+goods|بضاعة
+service|خدمة
+client|عميل
+contract|عقد
+agreement|اتفاق
+surgery|جراحة
+epidemic|وباء
+vaccine|لقاح
+immunity|مناعة
+nutrition|تغذية
+sport|رياضة
+match|مباراة
+team|فريق
+player|لاعب
+stadium|ملعب
+championship|بطولة
+victory|فوز
+art|فن
+painting|رسم
+music|موسيقى
+song|أغنية
+film|فيلم
+theatre|مسرح
+novel|رواية
+story|قصة
+poetry|شعر
+poet|شاعر
+director|مخرج
+actor|ممثل
+festival|مهرجان
+exhibition|معرض
+photography|تصوير
+design|تصميم
+colour|لون
+image|صورة
+video|فيديو
+sound|صوت
+light|ضوء
+darkness|ظلام
+nature|طبيعة
+cloud|سحاب
+soil|تراب
+young man|شاب
+girl|فتاة
+grandfather|جد
+grandmother|جدة
+husband|زوج
+wife|زوجة
+neighbour|جار
+house|بيت
+room|غرفة
+door|باب
+window|نافذة
+table|طاولة
+chair|كرسي
+bed|سرير
+kitchen|مطبخ
+bathroom|حمام
+street|شارع
+road|طريق
+car|سيارة
+train|قطار
+aircraft|طائرة
+ship|سفينة
+bicycle|دراجة
+bus|حافلة
+airport|مطار
+station|محطة
+port|ميناء
+bridge|جسر
+shop|متجر
+restaurant|مطعم
+hotel|فندق
+mosque|مسجد
+church|كنيسة
+museum|متحف
+garden|حديقة
+building|مبنى
+tower|برج
+palace|قصر
+castle|قلعة
+wall|سور
+gate|بوابة
+second|ثانية
+noon|ظهر
+before|قبل
+after|بعد
+here|هنا
+there|هناك
+above|فوق
+below|تحت
+in front of|أمام
+behind|خلف
+between|بين
+inside|داخل
+outside|خارج
+right|يمين
+left|شمال
+near|قريب من
+far|بعيد
+smart|ذكي
+stupid|غبي
+unclear|غامض
+harmful|ضار
+regional|إقليمي
+fictional|خيالي
+golden|ذهبي
+silver|فضي
+red|أحمر
+blue|أزرق
+green|أخضر
+yellow|أصفر
+white|أبيض
+black|أسود
+brown|بني
+grey|رمادي
+orange|برتقالي
+purple|بنفسجي
+first|أول
+third|ثالث
+fourth|رابع
+fifth|خامس
+sixth|سادس
+seventh|سابع
+eighth|ثامن
+ninth|تاسع
+tenth|عاشر
+one|واحد
+two|اثنان
+three|ثلاثة
+four|أربعة
+five|خمسة
+six|ستة
+seven|سبعة
+eight|ثمانية
+nine|تسعة
+ten|عشرة
+twenty|عشرون
+thirty|ثلاثون
+forty|أربعون
+fifty|خمسون
+sixty|ستون
+seventy|سبعون
+eighty|ثمانون
+ninety|تسعون
+sunday|الأحد
+monday|الاثنين
+tuesday|الثلاثاء
+wednesday|الأربعاء
+thursday|الخميس
+friday|الجمعة
+saturday|السبت
+january|يناير
+february|فبراير
+march|مارس
+april|أبريل
+may|مايو
+june|يونيو
+july|يوليو
+august|أغسطس
+september|سبتمبر
+october|أكتوبر
+november|نوفمبر
+december|ديسمبر
+the city|المدينة
+medina|المدينة المنورة
+oman|عُمان
+middle|وسط
+the city centre|وسط المدينة
+because of|بسبب
+say|يقول
+said|قال
+go|يذهب
+went|ذهب
+come|يأتي
+came|جاء
+wanted|أراد
+can|يستطيع
+must|يجب
+needed|احتاج
+knew|عرف
+understood|فهم
+wrote|كتب
+do|يفعل
+did|فعل
+be|يكون
+was|كان
+became|أصبح
+remained|بقي
+included|شمل
+represented|مثل
+announce|يعلن
+announced|أعلن
+explained|شرح
+add|يضيف
+added|أضاف
+rise|يرتفع
+rose|ارتفع
+fall|ينخفض
+fell|انخفض
+grew|نما
+reach|يصل
+reached|وصل
+extend|يمتد
+extended|امتد
+changed|تغير
+separate|ينفصل
+separated|انفصل
+lived|عاش
+died|مات
+begin|يبدأ
+began|بدأ
+continued|استمر
+allowed|سمح
+require|يتطلب
+required|تطلب
+contained|احتوى
+produced|أنتج
+created|أنشأ
+developed|طور
+increased|زاد
+reduced|قلل
+supported|دعم
+manage|يدير
+managed|أدار
+process|يعالج
+processed|عالج
+compute|يحسب
+computed|حسب
+for|لأجل
+built|بنى
+next|القادم
+next year|السنة القادمة
+gave|أعطى
+took|أخذ
+andalusia|الأندلس
+ibn khaldun|ابن خلدون
+the pharaohs|الفراعنة
+pharaoh|فرعون
+nanometre|نانومتر
+artificial intelligence|الذكاء الاصطناعي
+intelligence|الذكاء
+artificial|الاصطناعي
+industrial|الصناعي
+also|أيضا
+longer|أطول
+and ranks|وتحتل
+africa|أفريقيا
+in africa|أفريقيًا
+and the seventh|والسابع
+globally|عالميًا
+and the homeland|والوطن
+especially|خصوصًا
+and the arab|والعربي
+and the islamic|والإسلامي
+region|إقليم
+and a civilization|وحضارة
+islamic|إسلامية
+medieval|قروسطية
+the western|الغربية
+specifically|وتحديدًا
+the iberian|الأيبيرية
+iberia|أيبيريا
+and portugal|والبرتغال
+that|أن
+is meant|يقصد
+the muslims|المسلمون
+the caliphate|الخلافة
+and the small states|والدويلات
+the small states|الدويلات
+and the emirates|والإمارات
+its regions|ربوعها
+and separated|وانفصلت
+the authority|السلطة
+central|المركزية
+then|ثم
+since|منذ
+until|حتى
+the latins|اللاتين
+the franks|الإفرنج
+when|حينما
+noting that|علمًا
+throughout|طيلة
+its borders|حدودها
+so it shrinks|فتتقلص
+expands|تتوسع
+returns|تعود
+based on|استنادًا
+results|نتائج
+the war|الحرب
+and the largest|وأكبر
+the largest|أكبر
+and the most important|وأهم
+its cities|مدنها
+is considered|تعد
+the arab|العربية
+where|حيث
+the population|السكان
+and the area|والمساحة
+the rank|المركز
+part|جزء
+agglomeration|تجمع
+the greater|الكبرى
+the second|الثانية
+the world|العالم
+reaches|يبلغ
+its population|سكانها
+according to|حسب
+statistics|إحصائيات
+they represent|يمثلون
+the total|إجمالي
+more|أكثر
+known|المعروفة
+the discourse|الخطاب
+popular|الشعبي
+as|باسم
+or|أو
+it is|هي
+arose|قامت
+the peninsula|شبه الجزيرة
+the lands|الأراضي
+the peak|ذروة
+its glory|مجدها
+and its power|وقوتها
+during|خلال
+the century|القرن
+the eighth|الثامن
+ad|الميلادي
+reaching|وصولًا
+south|جنوب
+contemporary|المعاصرة
+the name|التسمية
+with it|بها
+only|فقط
+the reference|الإشارة
+conquered it|فتحها
+and remained|وبقيت
+under|تحت
+the shadow|ظل
+the many|الكثيرة
+by the hand of|بيد
+expelled|أخرج
+from it|منها
+the period|الفترة
+it shrinks|فتتقلص
+and so on|وهكذا
+computational|الحاسوبية
+the systems|الأنظمة
+performing|أداء
+tasks|مهام
+are linked|ترتبط
+such as|مثل
+learning|التعلم
+reasoning|الاستدلال
+solving|حل
+problems|المشكلات
+perception|الإدراك
+making|اتخاذ
+the decision|القرار
+computing|الحوسبة
+algorithms|الخوارزميات
+the networks|الشبكات
+neural|العصبية
+the data|البيانات
+the algorithm|الخوارزمية
+the model|النموذج
+training|التدريب
+memory|الذاكرة
+the processor|المعالج
+programming|البرمجة
+computer|الكمبيوتر
+the internet|الإنترنت
+the cloud|السحابة
+encryption|التشفير
+privacy|الخصوصية
+robot|الروبوت
+robots|الروبوتات
+energy|الطاقة
+the atom|الذرة
+the molecule|الجزيء
+the cell|الخلية
+genes|الجينات
+physics|الفيزياء
+chemistry|الكيمياء
+biology|الأحياء
+mathematics|الرياضيات
+engineering|الهندسة
+geography|الجغرافيا
+philosophy|الفلسفة
+literature|الأدب
+the empire|الإمبراطورية
+the kingdom|المملكة
+the republic|الجمهورية
+the revolution|الثورة
+the world war|الحرب العالمية
+the treaty|المعاهدة
+the occupation|الاحتلال
+septimania|سبتمانيا
+the sevillian|الإشبيلي
+practiced|امتهن
+lived in their time|عاصرهم
+its reservoir|مستجمعه
+the sciences|العلوم
+the study|الدراسة
+the theory|النظرية
+the hypothesis|الفرضية
+the experiment|التجربة
+the result|النتيجة
+the analysis|التحليل
+the method|المنهج
+the source|المصدر
+the author|المؤلف
+the writer|الكاتب
+the publisher|الناشر
+the edition|الطبعة
+the page|الصفحة
+the chapter|الفصل
+the volume|المجلد
+the encyclopedia|الموسوعة
+the article|المقالة
+scientific research|البحث العلمي
+the university|الجامعة
+the faculty|الكلية
+the department|القسم
+the student|الطالب
+the professor|الأستاذ
+the lecture|المحاضرة
+the exam|الامتحان
+the certificate|الشهادة
+the degree|الدرجة
+logic|المنطق
+ethics|الأخلاق
+metaphysics|الميتافيزيقا
+existence|الوجود
+consciousness|الوعي
+the mind|العقل
+the soul|الروح
+identity|الهوية
+traditions|التقاليد
+customs|العادات
+the arabic language|اللغة العربية
+arabic literature|الأدب العربي
+arabic poetry|الشعر العربي
+prose|النثر
+the novel|الرواية
+the short story|القصة القصيرة
+cinema|السينما
+sculpture|النحت
+architecture|العمارة
+arabic music|الموسيقى العربية
+algebra|الجبر
+geometry|الهندسة الرياضية
+calculus|التفاضل
+probability|الاحتمال
+mechanics|الميكانيكا
+electromagnetism|الكهرومغناطيسية
+solar energy|الطاقة الشمسية
+electricity|الكهرباء
+the magnetic field|المجال المغناطيسي
+the element|العنصر
+the compound|المركب
+the reaction|التفاعل
+the solution|المحلول
+acids|الأحماض
+alkalis|القلويات
+the nucleus|النواة
+dna|الحمض النووي
+protein|البروتين
+genetics|الوراثة
+evolution|التطور
+the organism|الكائن الحي
+the plant|النبات
+the animal|الحيوان
+the human|الإنسان
+the disease|المرض
+the treatment|العلاج
+the medicine|الدواء
+diagnosis|التشخيص
+the virus|الفيروس
+bacteria|البكتيريا
+the machine|الآلة
+the engine|المحرك
+the turbine|التوربين
+the bridge|الجسر
+the dam|السد
+the aircraft|الطائرة
+the car|السيارة
+the train|القطار
+the ship|السفينة
+the rocket|الصاروخ
+the satellite|القمر الصناعي
+the probe|المسبار
+the planet|الكوكب
+the star|النجم
+the galaxy|المجرة
+the sun|الشمس
+the moon|القمر
+the earth|الأرض
+mars|المريخ
+saturn|زحل
+jupiter|المشتري
+mercury|عطارد
+venus|الزهرة
+neptune|نبتون
+uranus|أورانوس
+asteroids|الكويكبات
+the black hole|الثقب الأسود
+gravity|الجاذبية
+relativity|النسبية
+the quantum|الكم
+the electron|الإلكترون
+proton|البروتون
+neutron|النيوترون
+laser|الليزر
+semiconductors|أشباه الموصلات
+nano|النانو
+technology|التقنية
+digitization|الرقمنة
+big data|البيانات الضخمة
+machine learning|تعلم الآلة
+deep learning|التعلم العميق
+the neural network|الشبكة العصبية
+code|الشفرة
+the program|البرنامج
+the system|النظام
+the server|الخادم
+the database|قاعدة البيانات
+cloud computing|الحوسبة السحابية
+cybersecurity|الأمن السيبراني
+human intelligence|الذكاء البشري
+the self-driving car|السيارة ذاتية القيادة
+virtual reality|الواقع الافتراضي
+augmented reality|الواقع المعزز
+the metaverse|الميتافيرس
+the pyramids|الأهرامات
+the great pyramid|الهرم الأكبر
+the sphinx|أبو الهول
+the pharaonic dynasty|الأسرة الفرعونية
+ramesses|رمسيس
+tutankhamun|توت عنخ آمون
+cleopatra|كليوباترا
+akhenaten|أخناتون
+hieroglyphic writing|الكتابة الهيروغليفية
+the mummy|المومياء
+the temple|المعبد
+the tomb|المقبرة
+the inscriptions|النقوش
+the babylonians|البابليون
+the sumerians|السومريون
+the assyrians|الآشوريون
+hammurabi|حمورابي
+the ancient library|المكتبة القديمة
+the romans|الرومان
+greece|اليونان
+the greeks|الإغريق
+plato|أفلاطون
+aristotle|أرسطو
+socrates|سقراط
+the roman empire|الإمبراطورية الرومانية
+the byzantines|البيزنطيون
+the islamic conquest|الفتح الإسلامي
+the umayyads|الأمويون
+the abbasids|العباسيون
+the fatimids|الفاطميون
+the ayyubids|الأيوبيون
+the mamluks|المماليك
+the ottomans|العثمانيون
+saladin|صلاح الدين
+the house of wisdom|بيت الحكمة
+avicenna|ابن سينا
+averroes|ابن رشد
+al-khwarizmi|الخوارزمي
+ibn al-haytham|ابن الهيثم
+al-jahiz|الجاحظ
+al-mutanabbi|المتنبي
+al-farabi|الفارابي
+al-ghazali|الغزالي
+ibn battuta|ابن بطوطة
+al-masudi|المسعودي
+al-tabari|الطبري
+proxy|بروكسي
+the proxy|البروكسي
+proxies|بروكسيات
+the proxies|البروكسيات
+matrix|مصفوفة
+the matrix|المصفوفة
+matrices|مصفوفات
+the matrices|المصفوفات
+primary matrix|مصفوفة اساسية
+the primary matrix|المصفوفة الاساسية
+fallback matrix|مصفوفة احتياطية
+the fallback matrix|المصفوفة الاحتياطية
+fallback|احتياطي
+the fallback|الاحتياطي
+primary|اساسي
+the primary|الاساسي
+stage|مرحله
+the stage|المرحله
+stages|مراحل
+the stages|المراحل
+first stage|مرحله اولي
+the first stage|المرحله الاولي
+second stage|مرحله تانيه
+the second stage|المرحله التانيه
+final stage|مرحله اخيره
+the final stage|المرحله الاخيره
+order|ترتيب
+the order|الترتيب
+stage order|ترتيب المراحل
+sequence|تسلسل
+the sequence|التسلسل
+fallback sequence|تسلسل احتياطي
+failure|فشل
+the failure|الفشل
+fails|يفشل
+failed|فشلت
+retry|اعاده المحاوله
+attempt|محاوله
+the attempt|المحاوله
+attempts|محاولات
+try|حاول
+tries|يحاول
+will try|هيحاول
+redirect|تحويل
+the redirect|التحويل
+request redirect|تحويل الطلب
+request|طلب
+the request|الطلب
+requests|طلبات
+response|استجابه
+the response|الاستجابه
+error|خطا
+the error|الخطا
+errors|اخطاء
+error code|كود الخطا
+case|حاله
+the status|الحاله
+cases|حالات
+condition|شرط
+the conditions|الشروط
+a primary condition|شرط اساسي
+running|تشغيل
+the operation|التشغيل
+operating conditions|ظروف التشغيل
+log|سجل
+the log|السجل
+logging|تسجيل
+logs|يسجل
+attempt log|سجل المحاولات
+connection|اتصال
+the connection|الاتصال
+connection check|فحص الاتصال
+check|فحص
+the check|الفحص
+inspect|فحص
+timeout|مهله
+the duration|المده
+resend|اعاده الارسال
+the service|الخدمه
+services|خدمات
+the services|الخدمات
+structure|بنيه
+the structure|البنيه
+the architecture|الهندسه
+system architecture|هندسه معماريه
+system|نظام
+systems|انظمه
+path|مسار
+the pipeline|المسار
+pipelines|مسارات
+pipeline|خط انتاج
+chain|سلسله
+the chain|السلسله
+the reason|السبب
+therefore|بالتالي
+and therefore|ولذلك
+as a result of|نتيجه لـ
+in case of|في حاله
+if|لو
+in case of failure|في حالة فشل
+otherwise|غير كده
+after a failure|بعد فشل
+before declaring|قبل الاعلان
+declares|يعلن
+declaration|اعلان
+automatically|تلقائيا
+automatic|تلقائي
+manually|يدويا
+default|افتراضي
+the default|الافتراضي
+value|قيمه
+the value|القيمه
+values|قيم
+configuration|اعداد
+the configuration|الاعداد
+the variable|المتغير
+variables|متغيرات
+alternative path|مسار بديل
+alternative|بديل
+the alternative|البديل
+alternatives|بدائل
+version|نسخه
+the version|النسخه
+release|اصدار
+the release|الاصدار
+version number|رقم الاصدار
+interface|واجهه
+the interface|الواجهه
+the design|التصميم
+design instructions|تعليمات التصميم
+colors|الوان
+the colors|الالوان
+icons|ايقونات
+the icons|الايقونات
+do not change|ماتغيرش
+do not change them|ماتغيروش
+do not do|ماتعملش
+do not move|متحركش
+do not delete|متمسحش
+do not forget|ماتنساش
+don't forget|ماتنساش
+be careful|خلي بالك
+focus|ركّز
+stick to|التزم
+with the same|بنفس
+same|نفس
+exactly|بالظبط
+as they are|زي ما هي
+as it is|زي ما هو
+without|من غير
+addition|اضافه
+in addition|بالاضافه
+most important|اهم
+the most important|الاهم
+very important|مهم جدا
+firstly|اولا
+secondly|ثانيا
+thirdly|ثالثا
+finally|اخيرا
+at first|في الاول
+to the proxy|للبروكسي
+with the proxy|بالبروكسي
+and the proxy|والبروكسي
+and the proxies|والبروكسيات
+i want you to|عايزك
+i want you to make|عايزك تعمل
+to make|تعمل
+you will make|هتعمل
+and finally|وفي الاخر
+logs the attempt|يسجل المحاوله
+then it tries|بعدين يحاول
+goes|يروح
+goes to the proxy|يروح للبروكسي
+if it returns|لو رجع
+do not change the colors|ماتغيرش الالوان
+the same colors|نفس الالوان
+the same version|نفس الاصدار
+the same icons|نفس الايقونات
+after you finish|بعد ما تخلص
+send me|ابعتلي
+the sources|المصادر
+the primary proxy|البروكسي الأساسي
+the fallback proxy|البروكسي الاحتياطي
+section|قسم
+sections|أقسام
+linked|مرتبط
+with the engine|بمحرك
+engine|محرك
+search engine|محرك البحث
+filter|فلتر
+filters|فلاتر
+features|خصائص
+feature|خاصية
+functions|وظائف
+function|وظيفة
+interfaces|واجهات
+database|قاعدة بيانات
+databases|قواعد بيانات
+user|مستخدم
+users|مستخدمين
+account|حساب
+accounts|حسابات
+settings|إعدادات
+options|خيارات
+option|خيار
+page|صفحة
+pages|صفحات
+website|موقع
+app|تطبيق
+apps|تطبيقات
+platform|منصة
+platforms|منصات
+projects|مشاريع
+programmer|مبرمج
+developer|مطور
+update|تحديث
+download|تحميل
+upload|رفع
+link|رابط
+links|روابط
+file|ملف
+files|ملفات
+folder|مجلد
+images|صور
+text|نص
+texts|نصوص
+languages|لغة
+translation|ترجمة
+translator|مترجم
+word|كلمة
+words|كلمات
+sentence|جملة
+sentences|جمل
+paragraph|فقرة
+paragraphs|فقرات
+meaning|معنى
+context|سياق
+grammar|قواعد
+rule|قاعدة
+accurate|دقيق
+accuracy|دقة
+speed|سرعة
+performance|أداء
+quality|جودة
+internal search engine|محرك بحث داخلي
+we will make|هنعمل
+i will do|هعمل
+will be|هيكون
+he will come|هيجي
+she will come|هتيجي
+i will go|هروح
+i will say|هقول
+we will ask|هنسأل
+we will try|هنجرب
+will stay|هتفضل
+basic|أساسي
+advanced|متقدم
+paid|مدفوع
+online|أونلاين
+offline|أوفلاين
+internet|انترنت
+network|شبكة
+security|أمان
+permission|صلاحية
+registration|تسجيل
+login|دخول
+logout|خروج
+password|كلمة المرور
+email|بريد
+notification|إشعار
+alert|تنبيه
+list|قائمة
+reports|تقارير
+date|تاريخ
+number|عدد
+percentage|نسبة
+example|مثال
+examples|أمثلة
+explanation|شرح
+research paper|بحث علمي
+neural network|شبكة عصبية
+neural networks|شبكات عصبية
+model|نموذج
+models|نماذج
+training data|بيانات تدريب
+algorithm|خوارزمية
+variable|متغير
+array|مصفوفة
+object|كائن
+loop|حلقة
+package|حزمة
+api|واجهة برمجة
+server|سيرفر
+hosting|استضافة
+domain|نطاق
+backup|نسخ احتياطي
+high performance|أداء عالي
+open source|مفتوح المصدر
+ready|جاهز
+in progress|قيد التنفيذ
+completed|مكتمل
+temporary|مؤقت
+permanent|دائم
+faster|أسرع
+but|لكنه
+needs|يحتاج
+with the server|بالسيرفر
+source|المصدر
+uses|يستخدم
+works|يعمل
+does|يفعل
+we do|نفعل
+i do|أفعل
+better|أفضل
+the best|الأفضل
+less|أقل
+very|جدا
+i made|عملت
+made|عمل
+i will do it|هعملها
+i will do it for you|هعملها لك
+thing|حاجة
+things|حاجات
+conditions|شروط
+sources|مصادر
+your opinion|رايك
+his opinion|رايه
+their opinion|رايهم
+my opinion|رايي
+the search section|قسم البحث
+the reports section|قسم التقارير
+the users section|قسم المستخدمين
+i need help|محتاج مساعده
+the new plan|الخطه الجديده
+a new plan|خطه جديده
+in the plan|في الخطة
+know your opinion|اعرف رايك
+i want to know|عايز اعرف
+i need to know|محتاج اعرف
+tell you my opinion|اقولك رايي
+can you tell me|ممكن تقولي
+can you clarify|ممكن توضح
+can you clarify to me|ممكن توضح لي
+explain more|اشرح اكتر
+the details|التفاصيل
+details|تفاصيل
+the instructions|التعليمات
+instructions|تعليمات
+the priorities|الاولويات
+priorities|اولويات
+the tasks|المهام
+task distribution|توزيع المهام
+distribution|توزيع
+the developers|المطورين
+developers|مطورين
+the team|الفريق
+the client|العميل
+the project|المشروع
+the budget|الميزانيه
+the timeline|الجدول الزمني
+the deadline|الموعد النهائي
+the review|المراجعه
+review|مراجعه
+the test|الاختبار
+test|اختبار
+the tests|الاختبارات
+the performance|الاداء
+the security|الامان
+the protection|الحمايه
+protection|حمايه
+the privacy|الخصوصيه
+the permissions|الصلاحيات
+the settings|الاعدادات
+the background|الخلفيه
+the browser|المتصفح
+the browsers|المتصفحات
+the device|الجهاز
+the devices|الاجهزه
+the files|الملفات
+the folders|المجلدات
+the libraries|المكتبات
+the package|الحزمه
+the packages|الحزم
+the update|التحديث
+the updates|التحديثات
+the plan|الخطة
+plans|خطط
+the new|الجديدة
+the old|القديمة
+layer|طبقة
+the layer|الطبقة
+layers|طبقات
+distributed|موزعة
+responsibilities|المسؤوليات
+responsibility|مسؤولية
+receiving|استقبال
+routing them|توجيهها
+routing|توجيه
+appropriate|المناسبة
+keeping|الاحتفاظ
+with a log|بسجل
+responsible|مسؤولة
+execution|تنفيذ
+the logic|المنطق
+business rules|قواعد العمل
+govern|تحكم
+operation|عملية
+storage|التخزين
+are stored|تُحفظ
+are copied|تُنسخ
+as a backup|احتياطيا
+switches|يتحول
+final|النهائي
+prevents|يمنع
+downtime|تعطل
+completely|بالكامل
+ensures|يضمن
+continuity|استمرار
+worst|أسوأ
+are logged|تُسجّل
+its time|وقتها
+its failure|فشلها
+reducing|تقليل
+reduces|يقلل
+the cost|التكلفة
+speeds up|يسرّع
+caching|التخزين المؤقت
+a copy|نسخة
+the most|الأكثر
+used|استخداما
+limits|حدود
+incorrect|غير صحيحة
+are updated|تُحدّث
+regularly|بانتظام
+policy|سياسة
+strict|صارمة
+we monitor|نراقب
+conflict|تعارض
+the copies|النسخ
+element|عنصر
+essential|أساسي
+communications|الاتصالات
+verification|التحقق
+restricting|تقييد
+permissions|الصلاحيات
+the role|الدور
+is enough|يكفي
+monitoring|مراقبة
+suspicious|المشبوهة
+alerting|تنبيه
+activity|نشاط
+experience|التجربة
+proved|أثبتت
+breaches|الاختراقات
+vulnerabilities|ثغرات
+old man|عجوز
+the old man|الرجل العجوز
+his seat|مقعده
+wooden|الخشبي
+was late|تأخرت
+remembers|يتذكر
+his days|أيامه
+the village|القرية
+dirt|ترابية
+each other|بعضهم
+by name|بالاسم
+stayed|بقي
+guards|يحرس
+his memories|ذكرياته
+refuses|يرفض
+his land|أرضه
+in a voice|بصوت
+calm|هادئ
+vanity|غرور
+forgets|تنسى
+quickly|بسرعة
+watered it|سقاها
+i asked him|سألته
+his children|أولاده
+he was silent|فصمت
+a little|قليلا
+traveled|سافروا
+all|جميعا
+blame them|ألومهم
+hard|صعبة
+waits|ينتظر
+message|رسالة
+reminds him|يذكره
+remember him|يتذكرونه
+stood|قام
+slowly|ببطء
+entered|دخل
+prepared|أعدّ
+a cup of tea|كوب شاي
+the window|النافذة
+writes|يكتب
+notebook|دفتر
+publish|ينشر
+is afraid|يخاف
+is not written|يتكتبش
+is lost|يضيع
+remembers them|يفتكرهم
+i left|خرجت
+thinking|أفكر
+his words|كلامه
+the road|الطريق
+children|أطفالا
+playing|يلعبون
+the street|الشارع
+their laughter|ضحكهم
+then i realized|فأدركت
+continues|تستمر
+stories|الحكايات
+carries them|يحملها
+is late|تأخر
+program|برنامج
+directed|موجه
+opportunities|فرصا
+my brother|أخي
+his school|مدرسته
+my book|كتابي
+our house|بيتنا
+Ibn|ابن
+Umayyad|الأموي
+Umayyads|الأمويون
+taifa|طائفة
+taifas|طوائف
+Córdoba|قرطبة
+Cordoba|قرطبة
+Seville|إشبيلية
+Granada|غرناطة
+Toledo|طليطلة
+Damascus|دمشق
+Baghdad|بغداد
+flows|يتدفق
+flow|تدفق
+refers|يشير
+refer|يشير
+various|متنوع
+territories|أراضي
+territory|إقليم
+existed|وُجد
+exist|يوجد
+headquarters|مقر
+empires|إمبراطوريات
+dynasties|سلالات
+historians|مؤرخون
+scholars|علماء
+poets|شعراء
+writers|كتاب
+artists|فنانون
+scientists|علماء
+philosophers|فلاسفة
+kings|ملوك
+rulers|حكام
+cities|مدن
+countries|دول
+states|دول
+nations|أمم
+peoples|شعوب
+villages|قرى
+rivers|أنهار
+mountains|جبال
+seas|بحار
+lakes|بحيرات
+islands|جزر
+regions|مناطق
+provinces|مقاطعات
+armies|جيوش
+wars|حروب
+battles|معارك
+books|كتب
+articles|مقالات
+languages|لغات
+words|كلمات
+sentences|جمل
+students|الطلاب
+teachers|المعلمون
+universities|الجامعات
+schools|المدارس
+libraries|المكتبات
+hospitals|المستشفيات
+companies|الشركات
+markets|الأسواق
+prices|الأسعار
+years|سنوات
+months|أشهر
+weeks|أسابيع
+days|أيام
+hours|ساعات
+minutes|دقائق
+centuries|قرون
+decades|عقود
+periods|فترات
+times|أوقات
+parts|أجزاء
+areas|مناطق
+levels|مستويات
+results|نتائج
+problems|مشاكل
+solutions|حلول
+ideas|أفكار
+opinions|آراء
+reasons|أسباب
+goals|أهداف
+plans|خطط
+projects|مشاريع
+works|أعمال
+jobs|وظائف
+workers|عمال
+managers|مديرون
+engineers|مهندسون
+doctors|أطباء
+patients|مرضى
+children|أطفال
+men|رجال
+women|نساء
+friends|أصدقاء
+families|أسر
+houses|بيوت
+buildings|مباني
+streets|شوارع
+roads|طرق
+cars|سيارات
+trains|قطارات
+ships|سفن
+planes|طائرات
+tools|أدوات
+machines|آلات
+computers|حاسبات
+programs|برامج
+systems|أنظمة
+networks|شبكات
+data|بيانات
+files|ملفات
+pages|صفحات
+images|صور
+videos|مقاطع فيديو
+considered|يُعتبر
+consider|يعتبر
+through|عبر
+Almoravid|المرابطي
+Almoravids|المرابطون
+Almohad|الموحدي
+Mediterranean|المتوسط
+al-Andalus|الأندلس
+Western|الغربي
+Eastern|الشرقي
+Northern|الشمالي
+Southern|الجنوبي
+Emirate|إمارة
+period|فترة
+Christian|مسيحي
+Muslims|المسلمون
+methods|طرق
+method|طريقة
+influence|تأثير
+developed|طور
+development|تطور
+trade routes|طرق التجارة
+economy|اقتصاد
+culture|ثقافة
+heritage|تراث
+monuments|معالم
+architecture|عمارة
+palaces|قصور
+mosques|مساجد
+garden|حديقة

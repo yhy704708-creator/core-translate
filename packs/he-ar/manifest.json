@@ -1,0 +1,38 @@
+{
+  "id": "he-ar",
+  "from": "he",
+  "to": "ar",
+  "title": "العبرية ← عربي",
+  "language": "العبرية",
+  "version": "3.0.0",
+  "runner": "core-translate",
+  "runner_min": "4.4.0",
+  "stage": "قاموس مُحاذى + محور إنجليزي",
+  "source": "OPUS: Tatoeba, QED, TED2020, WikiMatrix + قاموس عربي↔إنجليزي",
+  "license": "مفتوح المصدر حسب كل كوربوس (CC-BY / CC-BY-SA)",
+  "files": [
+    {
+      "name": "0-dict-00.txt",
+      "kind": "dict",
+      "priority": 0,
+      "bytes": 61951,
+      "brotli": 21409,
+      "entries": 2419,
+      "sha256": "cd44df465c9ab9a430c26a2f7695e581d727332a4cc87e7738cc2c8dfc7bbab9"
+    }
+  ],
+  "totals": {
+    "files": 1,
+    "bytes": 61951,
+    "brotli": 21409,
+    "entries": 2419
+  },
+  "model_mb": 0.06,
+  "model_mb_compressed": 0.02,
+  "bundle": {
+    "name": "model.coremodel",
+    "bytes": 62450,
+    "mb": 0.06,
+    "sha256": "88674b0a6fd85d15a98f11fab470500a0186583fa566dd0e79f4e0091612e151"
+  }
+}

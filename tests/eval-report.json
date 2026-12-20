@@ -1,0 +1,252 @@
+{
+ "date": "2026-12-19T21:53:21.053Z",
+ "version": "4.3.0",
+ "directions": {
+  "ar>en": {
+   "words": 1981,
+   "coverage": 99,
+   "paragraphs": 15
+  },
+  "en>ar": {
+   "words": 1307,
+   "coverage": 92,
+   "paragraphs": 15
+  }
+ },
+ "ref": {
+  "count": 20,
+  "chrf": 90.3,
+  "worst": [
+   {
+    "src": "الذكاء الاصطناعي يغير طريقة عملنا.",
+    "ref": "Artificial intelligence is changing the way we work.",
+    "got": "Artificial is intelligence change way our work.",
+    "score": 58.6
+   },
+   {
+    "src": "The students studied in the universities.",
+    "ref": "الطلاب درسوا في الجامعات.",
+    "got": "الطلاب يدرسون في الجامعات.",
+    "score": 65.9
+   },
+   {
+    "src": "ابن خلدون مؤرخ وعالم اجتماع عربي.",
+    "ref": "Ibn Khaldun was an Arab historian and sociologist.",
+    "got": "Ibn Khaldun was a historian sociologist Arab.",
+    "score": 72.2
+   },
+   {
+    "src": "The city is famous for its old market.",
+    "ref": "المدينة مشهورة بسوقها القديم.",
+    "got": "المدينة مشهورة بـ سوق قديم.",
+    "score": 73.8
+   },
+   {
+    "src": "Science does not need money.",
+    "ref": "العلم لا يحتاج إلى المال.",
+    "got": "العلم لا يحتاج إلى مال.",
+    "score": 78.1
+   },
+   {
+    "src": "نهر النيل أطول نهر في إفريقيا.",
+    "ref": "The Nile is the longest river in Africa.",
+    "got": "Nile is the longest river the in Africa.",
+    "score": 84.1
+   }
+  ]
+ },
+ "errors": {
+  "نفي ضائع": 10,
+  "كلمات عربية غير مترجمة": 9,
+  "كلمات إنجليزية غير مترجمة": 15,
+  "ترقيم مكسور": 4
+ },
+ "unknown": {
+  "ar>en": [
+   "الإفرنجيَّة (2)",
+   "تيمورلنك، (2)",
+   "الفرعونية (1)",
+   "مئذنة (1)",
+   "أندلوسيا، (1)",
+   "للتحاور (1)",
+   "طُليطلة (1)",
+   "نزح (1)",
+   "Artificial (1)",
+   "intelligence، (1)",
+   "AI) (1)",
+   "ⲫⲓⲁⲣⲟ، (1)",
+   "باللوغندية: (1)",
+   "Kiira، (1)",
+   "بالنوبية:Áman (1)",
+   "Dawū) (1)",
+   "/ (1)",
+   "برَع (1)",
+   "البرقوقية (1)",
+   "اضمحلال، (1)"
+  ],
+  "en>ar": [
+   "(e. (3)",
+   "g. (3)",
+   "– (3)",
+   "pre-dynastic (1)",
+   "early-dynastic (1)",
+   "c. (1)",
+   "longstanding (1)",
+   "preponderance (1)",
+   "Cairo's (1)",
+   "Al-Azhar (1)",
+   "الأَنْدَلُس, (1)",
+   "romanised: (1)",
+   "al-ʾAndalus) (1)",
+   "Reconquista, (1)",
+   "successively (1)",
+   "al-Walid (1)",
+   "(c. (1)",
+   "trigonometry (1)",
+   "(al-Zarqali), (1)",
+   "(al-Zahrawi), (1)",
+   "Zuhr), (1)",
+   "agronomy (1)",
+   "Abu'l-Khayr (1)",
+   "al-Ishbili). (1)",
+   "fragmented (1)",
+   "principalities, (1)",
+   "territorial (1)",
+   "intervened (1)",
+   "(AI) (1)",
+   "problem-solving, (1)",
+   "decision-making. (1)",
+   "chatbots, (1)",
+   "cybercrime. (1)",
+   "optimization, (1)",
+   "OpenAI, (1)",
+   "DeepMind, (1)",
+   "(AGI)—AI (1)",
+   "north-flowing (1)",
+   "northeast (1)",
+   "mi) (1)"
+  ]
+ },
+ "rows": [
+  {
+   "src": "الذكاء الاصطناعي يغير طريقة عملنا.",
+   "ref": "Artificial intelligence is changing the way we work.",
+   "got": "Artificial is intelligence change way our work.",
+   "score": 58.6
+  },
+  {
+   "src": "The students studied in the universities.",
+   "ref": "الطلاب درسوا في الجامعات.",
+   "got": "الطلاب يدرسون في الجامعات.",
+   "score": 65.9
+  },
+  {
+   "src": "ابن خلدون مؤرخ وعالم اجتماع عربي.",
+   "ref": "Ibn Khaldun was an Arab historian and sociologist.",
+   "got": "Ibn Khaldun was a historian sociologist Arab.",
+   "score": 72.2
+  },
+  {
+   "src": "The city is famous for its old market.",
+   "ref": "المدينة مشهورة بسوقها القديم.",
+   "got": "المدينة مشهورة بـ سوق قديم.",
+   "score": 73.8
+  },
+  {
+   "src": "Science does not need money.",
+   "ref": "العلم لا يحتاج إلى المال.",
+   "got": "العلم لا يحتاج إلى مال.",
+   "score": 78.1
+  },
+  {
+   "src": "نهر النيل أطول نهر في إفريقيا.",
+   "ref": "The Nile is the longest river in Africa.",
+   "got": "Nile is the longest river the in Africa.",
+   "score": 84.1
+  },
+  {
+   "src": "We must take into account the cost.",
+   "ref": "يجب أن نأخذ في الاعتبار التكلفة.",
+   "got": "يجب أن يأخذ في الاعتبار التكلفة.",
+   "score": 84.5
+  },
+  {
+   "src": "يذهب الطلاب إلى المدرسة كل صباح.",
+   "ref": "The students go to school every morning.",
+   "got": "Students go to school every morning.",
+   "score": 91.9
+  },
+  {
+   "src": "القاهرة هي عاصمة جمهورية مصر العربية وأكبر مدنها.",
+   "ref": "Cairo is the capital of the Arab Republic of Egypt and its largest city.",
+   "got": "Cairo is the capital of the Arab Republic of Egypt and its largest cities.",
+   "score": 97.5
+  },
+  {
+   "src": "تُشكِّلُ اليوم إسبانيا والبرتغال جزءاً من أوروبا.",
+   "ref": "Spain and Portugal form part of Europe today.",
+   "got": "Spain and Portugal form part of Europe today.",
+   "score": 100
+  },
+  {
+   "src": "يعمل في شركة كبيرة في وسط المدينة.",
+   "ref": "He works in a big company in the city centre.",
+   "got": "He works in a big company in the city centre.",
+   "score": 100
+  },
+  {
+   "src": "ذهبت إلى السوق واشتريت خبزا.",
+   "ref": "I went to the market and bought bread.",
+   "got": "I went to the market and bought bread.",
+   "score": 100
+  },
+  {
+   "src": "لم أذهب إلى المدرسة أمس.",
+   "ref": "I didn't go to school yesterday.",
+   "got": "I didn't go to school yesterday.",
+   "score": 100
+  },
+  {
+   "src": "البيت كبير ولكن الغرفة صغيرة.",
+   "ref": "The house is big but the room is small.",
+   "got": "The house is big but the room is small.",
+   "score": 100
+  },
+  {
+   "src": "The government announced a new plan yesterday.",
+   "ref": "الحكومة أعلنت خطة جديدة أمس.",
+   "got": "الحكومة أعلنت خطة جديدة أمس.",
+   "score": 100
+  },
+  {
+   "src": "She wrote a letter to her friend.",
+   "ref": "كتبت رسالة إلى صديقتها.",
+   "got": "كتبت رسالة إلى صديقتها.",
+   "score": 100
+  },
+  {
+   "src": "He runs a company in Cairo.",
+   "ref": "يدير شركة في القاهرة.",
+   "got": "يدير شركة في القاهرة.",
+   "score": 100
+  },
+  {
+   "src": "Their house is near the school.",
+   "ref": "بيتهم قريب من المدرسة.",
+   "got": "بيتهم قريب من المدرسة.",
+   "score": 100
+  },
+  {
+   "src": "She will come tomorrow.",
+   "ref": "ستأتي غداً.",
+   "got": "ستأتي غدا.",
+   "score": 100
+  },
+  {
+   "src": "A set of tools is on the table.",
+   "ref": "طقم أدوات على الطاولة.",
+   "got": "طقم أدوات على الطاولة.",
+   "score": 100
+  }
+ ]
+}

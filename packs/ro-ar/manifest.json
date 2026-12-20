@@ -1,0 +1,38 @@
+{
+  "id": "ro-ar",
+  "from": "ro",
+  "to": "ar",
+  "title": "الرومانية ← عربي",
+  "language": "الرومانية",
+  "version": "3.0.0",
+  "runner": "core-translate",
+  "runner_min": "4.4.0",
+  "stage": "قاموس مُحاذى + محور إنجليزي",
+  "source": "OPUS: Tatoeba, QED, TED2020, WikiMatrix + قاموس عربي↔إنجليزي",
+  "license": "مفتوح المصدر حسب كل كوربوس (CC-BY / CC-BY-SA)",
+  "files": [
+    {
+      "name": "0-dict-00.txt",
+      "kind": "dict",
+      "priority": 0,
+      "bytes": 37377,
+      "brotli": 14789,
+      "entries": 1617,
+      "sha256": "04f6543d9d70edb613944cdb8bbfad5fd441d77f34283e0b576967cbd75a8b08"
+    }
+  ],
+  "totals": {
+    "files": 1,
+    "bytes": 37377,
+    "brotli": 14789,
+    "entries": 1617
+  },
+  "model_mb": 0.04,
+  "model_mb_compressed": 0.01,
+  "bundle": {
+    "name": "model.coremodel",
+    "bytes": 37880,
+    "mb": 0.04,
+    "sha256": "cbf06b921b4f73293e9af7a6f14e9f00cdb95b5496267d1718fe1a596131533b"
+  }
+}

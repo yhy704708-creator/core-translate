@@ -1,0 +1,179 @@
+مرحبا|hola
+صباح الخير|buenos días
+مساء الخير|buenas tardes
+تصبح على خير|buenas noches
+شكرا|gracias
+من فضلك|por favor
+آسف|lo siento
+نعم|sí
+لا|no
+ربما|quizás
+كيف حالك|cómo estás
+بخير|bien
+اسمي|me llamo
+ما اسمك|cómo te llamas
+لا أفهم|no entiendo
+أفهم|entiendo
+أريد|quiero
+أحتاج|necesito
+أحبك|te quiero
+ساعدني|ayúdame
+ما هذا|qué es esto
+تشرفت بلقائك|encantado
+مبروك|felicidades
+أهلا وسهلا|bienvenido
+إلى اللقاء|adiós
+أين|dónde
+متى|cuándo
+لماذا|por qué
+كيف|cómo
+كم|cuánto
+من|quién
+ماذا|qué
+هنا|aquí
+هناك|allí
+الآن|ahora
+اليوم|hoy
+غدا|mañana
+أمس|ayer
+دائما|siempre
+أبدا|nunca
+كثير|mucho
+قليل|poco
+جدا|muy
+أيضا|también
+لكن|pero
+لأن|porque
+مع|con
+بدون|sin
+قبل|antes
+بعد|después
+واحد|uno
+اثنان|dos
+ثلاثة|tres
+أربعة|cuatro
+خمسة|cinco
+ستة|seis
+سبعة|siete
+ثمانية|ocho
+تسعة|nueve
+عشرة|diez
+مئة|cien
+ألف|mil
+كتاب|libro
+ماء|agua
+خبز|pan
+بيت|casa
+مدرسة|escuela
+جامعة|universidad
+معلم|profesor
+طالب|estudiante
+مدينة|ciudad
+دولة|país
+طريق|carretera
+سيارة|coche
+يوم|día
+ليل|noche
+صباح|mañana
+مساء|tarde
+وقت|tiempo
+سنة|año
+شهر|mes
+أسبوع|semana
+مال|dinero
+عمل|trabajo
+طعام|comida
+اسم|nombre
+صديق|amigo
+عائلة|familia
+أم|madre
+أب|padre
+أخ|hermano
+أخت|hermana
+طفل|niño
+رجل|hombre
+امرأة|mujer
+ناس|gente
+عالم|mundo
+لغة|idioma
+كلمة|palabra
+جملة|frase
+سؤال|pregunta
+جواب|respuesta
+خبر|noticia
+صحة|salud
+دواء|medicina
+طبيب|médico
+مستشفى|hospital
+حاسوب|computadora
+هاتف|teléfono
+إنترنت|internet
+برنامج|programa
+بيانات|datos
+شركة|empresa
+سوق|mercado
+سعر|precio
+كبير|grande
+صغير|pequeño
+جديد|nuevo
+قديم|viejo
+جيد|bueno
+سيئ|malo
+جميل|hermoso
+صعب|difícil
+سهل|fácil
+سريع|rápido
+بطيء|lento
+حار|caliente
+بارد|frío
+طويل|largo
+قصير|corto
+مهم|importante
+صحيح|correcto
+خطأ|incorrecto
+مجاني|gratis
+غالي|caro
+رخيص|barato
+أحمر|rojo
+أزرق|azul
+أخضر|verde
+أصفر|amarillo
+أسود|negro
+أبيض|blanco
+الاثنين|lunes
+الثلاثاء|martes
+الأربعاء|miércoles
+الخميس|jueves
+الجمعة|viernes
+السبت|sábado
+الأحد|domingo
+في|en
+إلى|a
+على|sobre
+عن|de
+أن|que
+أنا|yo
+أنت|tú
+هو|él
+هي|ella
+نحن|nosotros
+هم|ellos
+هذا|esto
+هذه|esta
+ذلك|eso
+كل|todo
+بعض|algunos
+كان|era
+يكون|ser
+ليس|no es
+عند|en casa de
+لي|para mí
+لك|para ti
+له|para él
+يا|oh
+أكون|soy
+هو يكون|es
+هم يكونون|son
+لدي|tengo
+يريد|quiere
+أستطيع|puedo

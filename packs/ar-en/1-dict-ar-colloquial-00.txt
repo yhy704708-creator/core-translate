@@ -1,0 +1,401 @@
+دلوقتي|now
+دلوقت|now
+النهاردة|today
+النهارده|today
+بكرة|tomorrow
+امبارح|yesterday
+عايز|want;need
+عاوز|want;need
+عايزة|want
+عاوزة|want
+عايزك|i want you
+عايزين|we want
+عاوزين|we want
+مش عايز|i do not want
+شوف|look;see;check
+بص|look;see
+يا|oh;hey
+معاك|with you
+معايا|with me
+معاه|with him
+معاها|with her
+معانا|with us
+ازيك|how are you
+ازيكم|how are you
+ايه|what
+ايه ده|what is this
+ايه دا|what is this
+ليه|why
+فين|where
+فينك|where are you
+امتى|when
+امتي|when
+ازاي|how
+ازاي كده|how come
+كده|like this;so
+كدة|like this;so
+كده كده|anyway
+كمان|also;too
+بس|but;only
+خلاص|done;enough;already
+يلا|let us go;come on
+يالا|let us go;come on
+يعني|means;i mean
+معلش|never mind;sorry
+حاجة|thing
+حاجات|things
+كتير|a lot;many
+شوية|a little;some
+زي|like;as
+زيك|like you
+عشان|because;for
+علشان|because;for
+برضو|also;too
+برضه|also;too
+بقى|then;already
+دي|this
+ده|this
+دا|this
+دول|these
+احنا|we
+انت|you
+انتو|you
+انا|i
+مش|not
+مفيش|there is no
+فيه|there is
+عندي|i have
+عندك|you have
+عنده|he has
+خالص|at all;completely
+اوي|very
+لسه|still;not yet
+تاني|again;second
+بعدين|later;then
+حلو|nice;good
+وحش|bad
+جامد|awesome;strong
+زحمة|crowded;traffic
+مشغول|busy
+تعبان|tired;sick
+مبسوط|happy
+زعلان|sad;upset
+خايف|afraid
+جوعان|hungry
+عطشان|thirsty
+نايم|asleep
+صاحي|awake
+رايح|going
+جاي|coming
+ماشي|okay;walking
+تمام|fine;okay
+طيب|okay
+اكيد|sure
+لازم|must;have to
+هروح|i will go
+هيجي|he will come
+هقول|i will say
+ينفع|possible;okay
+مين|who
+امال|then
+على طول|always;immediately
+بالراحة|slowly;take it easy
+بسرعة|quickly
+استنى|wait
+استني|wait
+تعالى|come
+تعال|come
+روح|go
+امشي|go;walk
+اقعد|sit
+قوم|get up
+هات|give me;bring
+خد|take
+سيب|leave;let
+بطل|stop
+كمل|continue
+ابدأ|start
+خلصت|i finished
+خلص|finished
+محتاج|need
+محتاجة|need
+بتاع|of;belonging to
+بتاعة|of
+بتوع|of
+حبيبي|my dear;buddy
+يا صاحبي|my friend;buddy
+يا اسطى|boss;mate
+يا معلم|boss;mate
+يا باشا|sir;boss
+يا ريس|boss;chief
+يا جماعة|guys;everyone
+كلمني|call me
+اتكلم|speak
+اسمع|listen
+فاهم|understand
+فاهمني|do you understand me
+مش فاهم|i do not understand
+عارف|know
+مش عارف|i do not know
+افتكر|remember
+نسيت|forgot
+قول|say;tell
+قلت|i said
+كلام|talk;words
+شغل|work;job
+عربية|car
+موبايل|mobile;phone
+فلوس|money
+فطار|breakfast
+عشا|dinner
+ماية|water
+مية|water
+اكل|food;eat
+شاي|tea
+قهوة|coffee
+وش|what
+وشو|what
+ليش|why
+وين|where
+وينك|where are you
+كيف|how
+كيفك|how are you
+الحين|now
+هالحين|right now
+كذا|like this
+مرة|very;once
+حيل|very
+شوي|a little
+زين|good;fine
+ماكو|there is none
+ما فيه|there is no
+ابغى|i want
+ابيك|i want you
+تبغى|you want
+ودي|i want
+عطني|give me
+خذه|take it
+يالله|let us go
+عساك بخير|hope you are well
+الله يعطيك العافية|thank you
+الله يسلمك|you are welcome
+يا هلا|welcome
+هلا|hi;hello
+هلا والله|welcome
+وش اخبارك|how are you
+اخبارك|how are you
+بخير|fine
+ان شاء الله|hopefully;god willing
+ما شاء الله|wow;good
+الحمد لله|thank god
+يا رب|oh god
+مشكور|thank you
+تسلم|thanks
+جزاك الله خير|thank you
+خلنا|let us
+هذا|this
+هذي|this
+هذول|these
+مو|not
+ما|not
+عشانك|for you
+وش رايك|what do you think
+ياخي|man;dude
+خوي|friend
+شغلة|thing
+شي|thing
+اشياء|things
+ماعندي|i do not have
+ابشر|okay;at your service
+حاضر|okay;ready
+انتبه|watch out
+ما اقدر|i cannot
+اقدر|i can
+تقدر|you can
+ما ادري|i do not know
+ادري|i know
+شو|what
+هلق|now
+هلا بيك|welcome
+منيح|good
+بدي|i want
+بدك|you want
+بدنا|we want
+عطيني|give me
+تعا|come
+يا زلمة|man;dude
+يعطيك العافية|thank you
+مرحبا|hello
+صباح الخير|good morning
+مساء الخير|good evening
+تصبح على خير|good night
+شو الاخبار|what is up
+كيف الحال|how are you
+صاحبي|my friend;buddy
+الاخبار|the news
+اخبار|news
+اللعبه|the game
+اللعبة|the game
+معين|certain;specific
+ماخوذه|taken
+مأخوذة|taken
+ازيك يا صاحبي|how are you my friend
+اخبارك ايه|how are you
+ايه الاخبار|what's new
+عامل ايه|how are you doing
+شغل عالي|great work
+تحفه|great
+زفت|terrible
+زهقان|bored
+جعان|hungry
+فاضي|free;empty
+جاهز|ready
+مستني|waiting
+هستنى|i will wait
+مفيش وقت|no time
+عندي وقت|i have time
+يلا نبدأ|let's start
+يلا بينا|let's go
+خلينا نبدأ|let's start
+تعالى نشوف|let's see
+هات نشوف|let's see
+وريني|show me
+قولي بصراحه|tell me honestly
+بصراحه|honestly
+بجد|really
+علي فكره|by the way
+على فكره|by the way
+ما علينا|never mind
+مش مهم|not important
+مش عادي|not normal
+مشاكل|problems
+حلها|solve it
+هحلها|i will solve it
+محتاج مساعده|i need help
+ساعدني|help me
+هساعدك|i will help you
+ممكن تساعدني|can you help me
+ممكن تشرحلي|can you explain to me
+اشرحلي|explain to me
+وضحلي|clarify to me
+فهمت|i understood
+فهمتني|did you understand me
+كريت|repeated
+كرر|repeat
+من تاني|again
+تاني مرة|a second time
+مرة تانيه|another time
+المره الجايه|next time
+المره اللي فاتت|last time
+بكره|tomorrow
+حالا|right away
+بسرعه|quickly
+على مهلك|slowly
+بالراحه|take it easy
+استنى شويه|wait a bit
+لحظة واحدة|one moment
+دقيقه|a minute
+ساعه|an hour
+اسبوع|a week
+سنه|a year
+كل يوم|every day
+كل اسبوع|every week
+كل شهر|every month
+دايما|always
+ابدا|never
+ساعات|sometimes
+تقريبا|almost
+بالظبط|exactly
+زي ما قلت|as i said
+زي ما اتفقنا|as we agreed
+حسب الاتفاق|as agreed
+على حسب|depending on
+عشان كده|that's why
+نتيجه لـ|as a result of
+بالاضافه لـ|in addition to
+كمان لازم|also must
+وكمان|and also
+اول حاجه|first thing
+تاني حاجه|second thing
+اخر حاجه|last thing
+قبل كده|before that
+بعد كده|after that
+في الاول|at first
+في الاخر|in the end
+خلاص كده|that's it
+خلصنا|we finished
+لسه مخلصتش|not finished yet
+هخلصه|i will finish it
+هبعته|i will send it
+هبعته لك|i will send it to you
+بعته|i sent it
+هيوصل|will arrive
+رجعت|i came back
+هاجي|i will come
+مش هاجي|i won't come
+مش هينفع|it won't work
+هينفع|it will work
+جرب|try
+جربت|i tried
+هجرب|i will try
+شغال|working
+مش شغال|not working
+وصلحته|and i fixed it
+صلحت|i fixed
+محتاج تصليح|needs fixing
+عايز اعرف|i want to know
+عايز افهم|i want to understand
+عايز اتعلم|i want to learn
+عايز اسال|i want to ask
+اسئله|questions
+اجابه|answer
+رد|reply
+هرد عليك|i will reply to you
+رديت|i replied
+هكلمك|i will call you
+ابعتلي|send me
+بعتلك|i sent you
+وصلني|reached me
+شوفته|i saw it
+شفته|i saw it
+هشوفه|i will see it
+مش شايفه|i don't see it
+فينه|where is it
+جنب|next to
+قدام|in front of
+ورا|behind
+جوه|inside
+بره|outside
+لوحدي|alone
+كله|all of it
+كلهم|all of them
+بعض|some
+حبه|a bit
+كتير قوي|very much
+قليل|few
+زياده|extra;increase
+ناقص|missing
+تمام كده|that's fine
+ماشي كده|that works
+موافق|agreed
+مش موافق|i disagree
+رايي|my opinion
+اقتراح|suggestion
+خطه|plan
+خطه كامله|a complete plan
+مرحله|stage;phase
+مراحل|stages
+اول مرحله|first stage
+المرحله الجايه|next stage
+هدف|goal
+اهداف|goals
+نتيجه|result
+نتايج|results
+تجربه|experiment;experience
+تجارب|experiments
+مشكله كبيره|a big problem
+حل بسيط|a simple solution
+فكره حلوه|a nice idea
+فكره جديده|a new idea
+شغل كتير|a lot of work
+وقت طويل|a long time

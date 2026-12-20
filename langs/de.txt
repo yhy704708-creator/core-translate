@@ -1,0 +1,179 @@
+مرحبا|hallo
+صباح الخير|guten Morgen
+مساء الخير|guten Abend
+تصبح على خير|gute Nacht
+شكرا|danke
+من فضلك|bitte
+آسف|entschuldigung
+نعم|ja
+لا|nein
+ربما|vielleicht
+كيف حالك|wie geht es dir
+بخير|gut
+اسمي|ich heiße
+ما اسمك|wie heißt du
+لا أفهم|ich verstehe nicht
+أفهم|ich verstehe
+أريد|ich will
+أحتاج|ich brauche
+أحبك|ich liebe dich
+ساعدني|hilf mir
+ما هذا|was ist das
+تشرفت بلقائك|freut mich
+مبروك|glückwunsch
+أهلا وسهلا|willkommen
+إلى اللقاء|auf Wiedersehen
+أين|wo
+متى|wann
+لماذا|warum
+كيف|wie
+كم|wie viel
+من|wer
+ماذا|was
+هنا|hier
+هناك|dort
+الآن|jetzt
+اليوم|heute
+غدا|morgen
+أمس|gestern
+دائما|immer
+أبدا|nie
+كثير|viel
+قليل|wenig
+جدا|sehr
+أيضا|auch
+لكن|aber
+لأن|weil
+مع|mit
+بدون|ohne
+قبل|vor
+بعد|nach
+واحد|eins
+اثنان|zwei
+ثلاثة|drei
+أربعة|vier
+خمسة|fünf
+ستة|sechs
+سبعة|sieben
+ثمانية|acht
+تسعة|neun
+عشرة|zehn
+مئة|hundert
+ألف|tausend
+كتاب|Buch
+ماء|Wasser
+خبز|Brot
+بيت|Haus
+مدرسة|Schule
+جامعة|Universität
+معلم|Lehrer
+طالب|Student
+مدينة|Stadt
+دولة|Land
+طريق|Straße
+سيارة|Auto
+يوم|Tag
+ليل|Nacht
+صباح|Morgen
+مساء|Abend
+وقت|Zeit
+سنة|Jahr
+شهر|Monat
+أسبوع|Woche
+مال|Geld
+عمل|Arbeit
+طعام|Essen
+اسم|Name
+صديق|Freund
+عائلة|Familie
+أم|Mutter
+أب|Vater
+أخ|Bruder
+أخت|Schwester
+طفل|Kind
+رجل|Mann
+امرأة|Frau
+ناس|Leute
+عالم|Welt
+لغة|Sprache
+كلمة|Wort
+جملة|Satz
+سؤال|Frage
+جواب|Antwort
+خبر|Nachricht
+صحة|Gesundheit
+دواء|Medikament
+طبيب|Arzt
+مستشفى|Krankenhaus
+حاسوب|Computer
+هاتف|Telefon
+إنترنت|Internet
+برنامج|Programm
+بيانات|Daten
+شركة|Firma
+سوق|Markt
+سعر|Preis
+كبير|groß
+صغير|klein
+جديد|neu
+قديم|alt
+جيد|gut
+سيئ|schlecht
+جميل|schön
+صعب|schwierig
+سهل|einfach
+سريع|schnell
+بطيء|langsam
+حار|heiß
+بارد|kalt
+طويل|lang
+قصير|kurz
+مهم|wichtig
+صحيح|richtig
+خطأ|falsch
+مجاني|kostenlos
+غالي|teuer
+رخيص|billig
+أحمر|rot
+أزرق|blau
+أخضر|grün
+أصفر|gelb
+أسود|schwarz
+أبيض|weiß
+الاثنين|Montag
+الثلاثاء|Dienstag
+الأربعاء|Mittwoch
+الخميس|Donnerstag
+الجمعة|Freitag
+السبت|Samstag
+الأحد|Sonntag
+في|in
+إلى|nach
+على|auf
+عن|über
+أن|dass
+أنا|ich
+أنت|du
+هو|er
+هي|sie
+نحن|wir
+هم|sie
+هذا|dies
+هذه|diese
+ذلك|das
+كل|alles
+بعض|einige
+كان|war
+يكون|sein
+ليس|ist nicht
+عند|bei
+لي|für mich
+لك|für dich
+له|für ihn
+يا|o
+أكون|bin
+هو يكون|ist
+هم يكونون|sind
+لدي|ich habe
+يريد|will
+أستطيع|ich kann

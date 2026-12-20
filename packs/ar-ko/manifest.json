@@ -1,0 +1,48 @@
+{
+  "id": "ar-ko",
+  "from": "ar",
+  "to": "ko",
+  "title": "عربي ← الكورية",
+  "language": "الكورية",
+  "version": "3.0.0",
+  "runner": "core-translate",
+  "runner_min": "4.4.0",
+  "stage": "قاموس مُحاذى + محور إنجليزي",
+  "source": "OPUS: Tatoeba, QED, TED2020, WikiMatrix + قاموس عربي↔إنجليزي",
+  "license": "مفتوح المصدر حسب كل كوربوس (CC-BY / CC-BY-SA)",
+  "files": [
+    {
+      "name": "0-dict-00.txt",
+      "kind": "dict",
+      "priority": 0,
+      "bytes": 511989,
+      "brotli": 153789,
+      "entries": 27221,
+      "sha256": "cdc2d16ad33f018b21f499310fbf76c64bcce50fb64c55dcbc647a9dffe2b614"
+    },
+    {
+      "name": "0-dict-01.txt",
+      "kind": "dict",
+      "priority": 0,
+      "bytes": 181768,
+      "brotli": 59314,
+      "entries": 9337,
+      "sha256": "54badd62f164c8e7564158f3e2a340f1bd5bb2ac6af654a33afc498195b2816d"
+    }
+  ],
+  "totals": {
+    "files": 2,
+    "bytes": 693757,
+    "brotli": 213103,
+    "entries": 36558
+  },
+  "model_mb": 0.66,
+  "model_mb_compressed": 0.2,
+  "bundle": {
+    "name": "model.coremodel",
+    "bytes": 694344,
+    "mb": 0.66,
+    "sha256": "d2e0f101e7841eb808e62aba73ee4fd756931f4c6a7cb68e753352f99664cc73"
+  },
+  "coverage": 89
+}
